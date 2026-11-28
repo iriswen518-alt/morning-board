@@ -1,11 +1,9 @@
 {
-  "news_date": "2026-11-28",
+  "news_date": "2026-11-29",
   "tldr": [
-    "台股週五收漲156點至39,308點，台積電反彈1.63%，假期量能清淡、週線收紅。",
-    "輝達暫停對東南亞四國出貨AI伺服器，台股半導體設備股則因獲利了結回檔。",
-    "金管會要求金融業年底前完成資安自評，並調高融券保證金成數以穩定市場。",
-    "美股黑色星期五半日交易大漲（道瓊漲592點），AI與晶片股回神，標普500繳出近19個月最佳單週表現。",
-    "市場已完全反映聯準會12月9日升息1碼，國際油價則因中東局勢升溫連4漲。"
+    "台股週五收漲156點至39,308點，單週勁揚3,274點（9.1%），國安基金進場敲進台積電對抗外資賣壓。",
+    "輝達在美方出口管制收緊下暫停對東南亞四國出貨AI伺服器，台廠矽品則獲數十億美元先進封裝大單。",
+    "金管會延續穩市措施（禁平盤下放空、融券保證金升至150%），並推出金融業資安韌性強化新規。"
   ],
   "sections": [
     {
@@ -13,20 +11,20 @@
       "section_zh": "股市行情",
       "items": [
         {
-          "title_zh": "台股翻紅收漲156點、守穩39,000點，台積電領軍",
-          "title_en": "Taiex ends up 156 points, holds above 39,000 as TSMC rebounds",
-          "summary_zh": "加權指數週五收在39,308.08點，上漲156.27點（0.40%）。早盤一度跌破38,900點後反彈，權值王台積電上漲1.63%、收2,180元，尾盤拉抬帶動指數翻紅。美股因感恩節休市、外資休假，全場成交量能明顯偏低。",
-          "summary_en": "Taiwan's benchmark Taiex closed Friday at 39,308.08, up 156.27 points (0.40%), clawing back from an early dip below 38,900. TSMC rose 1.63% to NT$2,180, lifting the index late in a thin session with U.S. markets shut for Thanksgiving.",
-          "source_name": "壹蘋新聞網",
-          "source_url": "https://news.nextapple.com/finance/20261127/3F7B6487899C5075434923B057193CBD"
+          "title_zh": "台股收漲156點至39,308點，單週勁揚3,274點",
+          "title_en": "Taiex rebounds 156 points to 39,308 for a 9% weekly surge",
+          "summary_zh": "加權指數週五收在39,308.08點，上漲156.27點（0.40%），因美股感恩節休市、量能縮至約6,660億元。台積電站穩年線，尾盤買盤帶動指數翻紅，統計全週反彈3,274點、漲幅9.09%，為近月最強單週回升，市場信心明顯回穩。",
+          "summary_en": "Taiwan's benchmark closed Friday at 39,308.08, up 156.27 points (0.40%) on thinned turnover near NT$666.1bn with U.S. markets shut for Thanksgiving. The index rebounded 3,274 points, or 9.09%, over the week, its sharpest recovery in months, as TSMC steadied above its yearly line and late buying flipped the close into the green.",
+          "source_name": "經濟日報",
+          "source_url": "https://money.udn.com/money/story/5612/9905958"
         },
         {
-          "title_zh": "外資賣超縮至296億、投信買超85億，量縮週線收紅",
-          "title_en": "Foreign selling narrows and local funds buy as turnover thins",
-          "summary_zh": "受假期影響，全日成交值量縮至約6,660億元。外資及陸資賣超縮小至296.28億元，投信則買超85.19億元，顯示內資承接力道。儘管量能清淡，加權指數週線仍收紅，主要受惠AI權值股回穩。",
-          "summary_en": "Trading value shrank to about NT$666 billion in the holiday-thinned session. Foreign and mainland investors cut net selling to NT$29.63 billion, while domestic investment trusts bought a net NT$8.52 billion. The Taiex still finished the week higher, supported by a rebound in AI-related heavyweights.",
-          "source_name": "墨新聞",
-          "source_url": "https://more-news.tw/780210/"
+          "title_zh": "國安基金敲進台積電，外資續賣翻紅作收",
+          "title_en": "National Stabilization Fund buys TSMC as foreigners keep selling",
+          "summary_zh": "外資及陸資週五再賣超296.2億元，其中調節台積電達188.8億元、連十賣。國安基金砸逾300億元鎖定權王台積電承接賣壓，力抗外資提款，最後一盤由黑翻紅，顯示政策護盤續扮演穩定市場的關鍵力量。",
+          "summary_en": "Overseas and mainland investors cut another NT$29.6bn from the market on Friday, trimming NT$18.9bn from TSMC alone and extending their selling streak to ten sessions. The National Stabilization Fund stepped in with over NT$30bn aimed at TSMC, absorbing the pressure and turning the index positive at the final auction.",
+          "source_name": "經濟日報",
+          "source_url": "https://money.udn.com/money/story/5607/9906793"
         }
       ]
     },
@@ -35,20 +33,20 @@
       "section_zh": "產業動態",
       "items": [
         {
-          "title_zh": "輝達暫停對東南亞4國AI伺服器出貨，供應鏈恐受波及",
-          "title_en": "Nvidia halts AI server shipments to four Southeast Asian nations",
-          "summary_zh": "外電報導，輝達已通知戴爾、美超微等伺服器廠，暫停對新加坡、馬來西亞、泰國、印尼出貨AI伺服器，恢復時間未定，被視為美方防堵中國取得AI算力的最新動作。此舉可能衝擊相關供應鏈出貨節奏與東南亞客戶布局。",
-          "summary_en": "Nvidia has told server makers including Dell and Supermicro to suspend shipments of AI servers to Singapore, Malaysia, Thailand and Indonesia, with no restart date, as Washington tightens curbs aimed at stopping China accessing AI compute. The move could ripple through supply chains and regional customers.",
-          "source_name": "今周刊",
-          "source_url": "https://businesstoday.com.tw/article/category/183025/post/202611270001"
+          "title_zh": "輝達暫停對東南亞四國出貨AI伺服器",
+          "title_en": "Nvidia suspends AI-server shipments to four Southeast Asian nations",
+          "summary_zh": "美方收緊防堵中國取得AI算力的新規下，輝達要求戴爾、美超微等夥伴暫停對新加坡、馬來西亞、泰國、印尼出貨AI伺服器，據報為臨時措施、恢復時間未定。此為黃仁勳重掌執行長後首項重磅政策，恐牽動區域供應鏈與代工廠出貨節奏。",
+          "summary_en": "Under new U.S. export rules targeting China's access to AI compute, Nvidia has asked partners including Dell and Supermicro to stop shipping AI servers to Singapore, Malaysia, Thailand and Indonesia, reportedly a temporary step with no restart date. The move—CEO Jensen Huang's first major policy since returning—could reshuffle regional supply-chain and ODM shipment schedules.",
+          "source_name": "經濟日報",
+          "source_url": "https://money.udn.com/money/story/5599/9904637"
         },
         {
-          "title_zh": "半導體設備股盤中重挫3.44%，資金短線調節",
-          "title_en": "Chip-equipment stocks tumble as traders book profits",
-          "summary_zh": "週五盤中半導體設備族群一度重挫約3.44%，部分高價強勢股遭獲利了結，拖累類股表現，但大盤仍收紅。法人認為此為短線籌碼調節，AI晶片與CoWoS先進封裝的長線需求結構依舊強勁，中長期展望不變。",
-          "summary_en": "Semiconductor-equipment names fell about 3.44% intraday Friday as investors trimmed high-priced winners, pressuring the sub-sector even as the broader index recovered. Analysts said the pullback was short-term positioning, with structural demand for AI chips and CoWoS advanced packaging still firm.",
-          "source_name": "CMoney",
-          "source_url": "https://www.cmoney.tw/notes/note-detail.aspx?nid=1300484"
+          "title_zh": "矽品獲輝達數十億美元大單，先進封裝拚倍增",
+          "title_en": "SPIL wins multi-billion-dollar Nvidia advanced-packaging order",
+          "summary_zh": "日月光旗下矽品（SPIL）取得輝達數十億美元先進封裝訂單，規劃2029年前將產能倍增至三倍。此案凸顯CoWoS級先進封裝的結構性需求強勁，即使出口管制雜音不斷，台灣在AI硬體供應鏈的關鍵地位仍受惠於長線擴產動能。",
+          "summary_en": "ASE unit Siliconware Precision Industries (SPIL) has secured a multi-billion-dollar order from Nvidia, with plans to double to triple its advanced-packaging capacity by 2029. The deal underscores resilient structural demand for CoWoS-class packaging that anchors Taiwan's position in the AI hardware chain even amid export-control noise.",
+          "source_name": "時報資訊",
+          "source_url": "https://www.chinatimes.com/realtimenews/20261118001572-260410"
         }
       ]
     },
@@ -57,20 +55,20 @@
       "section_zh": "金融業",
       "items": [
         {
-          "title_zh": "金管會要求金融業年底前完成14項資安自評並提報董事會",
-          "title_en": "FSC orders banks and insurers to self-assess cyber resilience by year-end",
-          "summary_zh": "金管會於11月26日發布「金融業資安防護強化措施」，要求各金融機構在今年底前完成14項資安自評事項，並提報最近一次董事會審議。此舉旨在強化金融體系數位防護韌性，督促業者將資安治理提升至董事會層級。",
-          "summary_en": "Taiwan's Financial Supervisory Commission on Nov. 26 unveiled measures requiring financial institutions to complete 14 cybersecurity self-assessment items and report them to their boards before the end of 2026, part of a push to harden the sector's digital defenses and lift cyber governance to board level.",
-          "source_name": "金管會",
-          "source_url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0&mcustomize=news_view.jsp&dataserno=202611260005&dtable=News"
+          "title_zh": "金管會延續穩市措施，融券保證金升至150%",
+          "title_en": "FSC extends market-stabilization package after sharp volatility",
+          "summary_zh": "金管會自11月23日起實施五項穩市措施，禁止平盤以下融券及借券賣出，並將最低融券保證金成數由130%調高至150%，同時暫停認售權證申請、鼓勵庫藏股。金管會表示新制上路後借券賣出金額大減逾九成，為睽違十年再度出重手穩定市場波動。",
+          "summary_en": "The Financial Supervisory Commission's five-point stabilization measures, effective Nov. 23, bar short sales and securities-lending sales below the prior close and lift the minimum short-selling margin from 130% to 150%, while pausing new put-warrant filings and encouraging buybacks. Regulators say securities-lending sale volumes have fallen more than 90% since the rules took hold.",
+          "source_name": "工商時報",
+          "source_url": "https://www.ctee.com.tw/news/20261121700649-430301"
         },
         {
-          "title_zh": "金管會祭穩定市場措施，融券保證金成數調高至150%",
-          "title_en": "Regulator tightens short-selling rules to steady the market",
-          "summary_zh": "因應台股波動加劇，金管會陸續推出穩定市場措施，包括「全面禁止平盤以下放空」，並自11月23日起將上市櫃有價證券最低融券保證金成數調高至150%，先前亦調降每日盤中借券賣出委託數量。金管會呼籲投資人理性因應。",
-          "summary_en": "Amid elevated volatility, the FSC rolled out market-stabilization steps, barring short sales below the prior close and raising the minimum margin ratio for short selling on listed securities to 150% (effective Nov. 23), after earlier cutting intraday securities-lending sell quotas. Officials urged investors to stay rational.",
-          "source_name": "金管會",
-          "source_url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202611060002&dtable=News"
+          "title_zh": "金管會強化資安韌性，擬將供應商納聯防",
+          "title_en": "Regulator tightens cyber-resilience rules, eyes supplier defense net",
+          "summary_zh": "金管會推出三大措施強化金融業資安韌性，要求約230家機構於年底前完成14項自評並提報董事會，並規劃將重要供應商納入聯防機制。主委彭金隆預計11月30日赴立法院財委會專題報告資安藍圖，象徵金融資安治理持續提升至董事會層級與供應鏈層次。",
+          "summary_en": "The FSC unveiled three measures to strengthen financial-sector cyber resilience, requiring about 230 institutions to complete 14 self-assessment items and report them to their boards before year-end, and planning to fold key vendors into a joint-defense mechanism. Chairman Peng Chin-lung is set to brief the Legislative Yuan's finance committee on the resilience roadmap on Nov. 30.",
+          "source_name": "經濟日報",
+          "source_url": "https://money.udn.com/money/story/5612/9906478"
         }
       ]
     },
@@ -79,128 +77,20 @@
       "section_zh": "財富管理",
       "items": [
         {
-          "title_zh": "中信銀個人信託服務升級，可配置境內ETF",
-          "title_en": "CTBC Bank expands personal trusts to include domestic ETFs",
-          "summary_zh": "中國信託銀行全面升級個人信託服務，將原本以境內外基金、債券為主的可運用標的，進一步擴充納入境內ETF。此舉讓高資產與傳承規劃客戶能在信託架構下更靈活布局ETF部位，深化財富管理與資產傳承的商品彈性。",
-          "summary_en": "CTBC Bank has upgraded its personal trust service, broadening eligible assets from mainly onshore and offshore funds and bonds to include domestically listed ETFs. The change gives high-net-worth and legacy-planning clients more flexibility to build ETF positions within a trust structure.",
+          "title_zh": "高資產財管續爆發，銀行券商爭搶富豪商機",
+          "title_en": "Banks race to court billionaire clients as high-asset AUM swells",
+          "summary_zh": "台灣高資產財富管理市場持續擴張，金管會統計已有21家銀行開辦、客戶數逾2.2萬人。配置以存款約44%居首，其次為基金16.5%、債券14%、保險11.8%。銀行與券商積極擴編私銀團隊，布局另類投資、私募股權與家族辦公室服務，搶攻超高資產客群的傳承與資產配置需求。",
+          "summary_en": "Taiwan's high-asset wealth-management market keeps expanding, with regulators reporting 21 approved banks and more than 22,000 high-net-worth clients. Allocations are led by deposits (about 44%), followed by funds (16.5%), bonds (14%) and insurance (11.8%), as banks and brokerages build out private-banking teams, alternative assets and family-office services to capture ultra-wealthy demand.",
           "source_name": "經濟日報",
-          "source_url": "https://money.udn.com/money/story/5636/9884628"
+          "source_url": "https://money.udn.com/money/story/12926/8775521"
         },
         {
-          "title_zh": "主動式ETF密集獲准成立，財管商品線再擴充",
-          "title_en": "Wave of actively managed ETFs wins approval",
-          "summary_zh": "10月至11月間，多檔主動式ETF陸續獲准成立，包括復華台灣新星主動式ETF（00418A）於11月3日核准成立，以及其他多檔主動式產品。新品接連問世，為財富管理客戶提供更多主動管理、可在交易所買賣的投資選擇。",
-          "summary_en": "A string of actively managed ETFs gained regulatory approval through October and November, including Fuh Hwa's Taiwan New Star Active ETF (00418A), approved on Nov. 3, alongside several other active products. The launches widen the menu for wealth-management clients seeking actively managed, exchange-traded exposure.",
-          "source_name": "元大證券財富管理中心",
-          "source_url": "https://wealth.yuanta.com.tw/"
-        }
-      ]
-    },
-    {
-      "section": "Tax & Regulations",
-      "section_zh": "稅務法規",
-      "items": [
-        {
-          "title_zh": "物價達門檻，遺產稅免稅額擬調高至1,492萬、贈與稅273萬",
-          "title_en": "Estate-tax exemption set to rise to NT$14.92m as inflation hits threshold",
-          "summary_zh": "因CPI累計漲幅達法定調整門檻，財政部估算115年度遺產稅免稅額可由1,333萬元調高159萬元至1,492萬元，贈與稅免稅額則由244萬元調至273萬元。財政部表示將於年底正式公告，實際金額以公告為準。此一調整將小幅減輕高資產族群的稅負與傳承成本。",
-          "summary_en": "With cumulative CPI gains crossing the statutory trigger, Taiwan's estate-tax exemption is expected to climb NT$1.59m to NT$14.92m, and the gift-tax exemption to rise from NT$2.44m to NT$2.73m, for the 2026 tax year. The Ministry of Finance says it will formalize the figures by year-end.",
-          "source_name": "自由財經",
-          "source_url": "https://ec.ltn.com.tw/article/breakingnews/5630601"
-        },
-        {
-          "title_zh": "遺贈稅修法上路：死亡前2年內贈與改按受贈比例分別課稅",
-          "title_en": "Estate & gift tax reform reshapes who pays on gifts made before death",
-          "summary_zh": "2026年修正的遺產及贈與稅法規定，被繼承人死亡前2年內贈與配偶及各順序繼承人的財產仍併入遺產總額計稅，但改由各受贈人依受贈財產占比分別負擔稅額、分別發單，源於憲法法庭判決。配偶剩餘財產差額分配扣除計算與分期繳納限制亦一併放寬，影響高資產家族傳承規劃。",
-          "summary_en": "Under 2026 amendments to the Estate and Gift Tax Act, property gifted to spouses and heirs within two years before death is still added back to the taxable estate, but the tax is now split among recipients in proportion to what each received—following a Constitutional Court ruling. Rules on spousal remainder claims and installment payments were also eased.",
-          "source_name": "客新聞",
-          "source_url": "https://hakkanews.tw/2026/09/11/302743/"
-        }
-      ]
-    },
-    {
-      "section": "Macro & Policy",
-      "section_zh": "總經政策",
-      "items": [
-        {
-          "title_zh": "10月CPI年增2.33%，連6月高於2%通膨警戒線",
-          "title_en": "October CPI at 2.33%, above the 2% alert line for a sixth month",
-          "summary_zh": "主計總處公布10月消費者物價指數年增2.33%，已連續6個月超過2%通膨警戒線，扣除蔬果能源的核心CPI年增2.23%。主計總處預估11月CPI仍將高於2%。通膨黏著度偏高，牽動央行後續貨幣政策,也影響實質購買力與定存、債券等理財配置考量。",
-          "summary_en": "Taiwan's consumer price index rose 2.33% year-on-year in October, staying above the central bank's 2% watch level for a sixth straight month, with core CPI up 2.23%. Statistics officials expect November inflation to stay above 2%, keeping pressure on the central bank's policy stance.",
+          "title_zh": "永豐璀璨豐享信託，整合投資、傳承與稅務規劃",
+          "title_en": "SinoPac's premium trust bundles investment, legacy and tax planning",
+          "summary_zh": "永豐銀行高資產信託方案結合信託架構與基金投資，鎖定追求資產傳承、稅務與退休規劃的高資產客戶，一站整合三大效益。其高資產方案並推出不受信用評等限制的外國債券，未來規劃引進另類投資、私募股權基金與ESG工具，反映業者朝客製化、跨世代財富管理方案深化布局的趨勢。",
+          "summary_en": "SinoPac Bank's high-asset trust offering, which pairs trust structures with fund investment, targets wealthy clients seeking succession, tax and retirement planning in one vehicle. Its high-asset program also features foreign bonds free of credit-rating limits, with plans to add alternatives, private-equity funds and ESG tools—part of a broader industry push into customized, cross-generational wealth solutions.",
           "source_name": "經濟日報",
-          "source_url": "https://money.udn.com/money/story/10869/9859986"
-        },
-        {
-          "title_zh": "進口物價創近50年最大漲幅，主計總處：無輸入性通膨",
-          "title_en": "Import prices post biggest jump in nearly 50 years, but no imported inflation, officials say",
-          "summary_zh": "主計總處指出，雖然10月進口物價指數漲幅創下近50年最大，但多數受影響產品以供出口為主，因此沒有輸入性通膨問題。惟專家提醒，新台幣貶值對輸入性物價的壓力將逐步升高，央行若有政策調整，預料將採漸進方式因應。",
-          "summary_en": "Taiwan's import price index recorded its largest increase in almost half a century, yet the statistics agency said there was no imported-inflation problem because most affected goods are re-exported. A weakening Taiwan dollar, however, is seen gradually adding to price pressure.",
-          "source_name": "華視新聞",
-          "source_url": "https://news.cts.com.tw/cna/money/202611/202611053097853.html"
-        }
-      ]
-    },
-    {
-      "section": "Global Markets",
-      "section_zh": "國際財經",
-      "items": [
-        {
-          "title_zh": "中東局勢升溫，油價連4漲、WTI重回86美元",
-          "title_en": "Oil rises for a fourth day as Middle East tensions flare",
-          "summary_zh": "國際原油11月27日連續第4個交易日上漲，WTI重回每桶約86美元、布蘭特約93美元。市場聚焦地緣風險升高：伊朗稱兩艘油輪在霍爾木茲海峽觸雷，先前並傳出沙烏地阿拉伯煉油設施遇襲。油價走高恐再添全球通膨與運輸成本壓力，牽動能源與航運等類股。",
-          "summary_en": "Crude extended a four-session rally on Nov. 27, with WTI back near US$86 a barrel and Brent around US$93, as geopolitical risk intensified. Iran said two tankers struck mines in the Strait of Hormuz, following reported attacks on Saudi refining facilities. The run-up adds to global inflation and transport-cost worries.",
-          "source_name": "Mitrade",
-          "source_url": "https://www.mitrade.com/zh/insights/commodity-analysis/oil/20261127A01"
-        },
-        {
-          "title_zh": "比特幣守穩6萬美元上方，仍較2025年高點腰斬",
-          "title_en": "Bitcoin steadies above US$60,000 after steep slide from 2025 peak",
-          "summary_zh": "比特幣11月27日在約6.1萬至6.2萬美元區間拉鋸，隨美股回穩守住6萬美元關卡。惟相較2025年10月的歷史高點，比特幣仍重挫約52%，反映本波避險情緒下加密資產的回檔幅度。價格劇烈波動，提醒投資人留意數位資產的高風險特性與部位控管。",
-          "summary_en": "Bitcoin was changing hands around US$61,000–62,000 on Nov. 27, holding above the US$60,000 mark as risk appetite returned to Wall Street. The token remains down roughly 52% from its October 2025 record high, underscoring how sharply crypto has retreated during the latest risk-off stretch.",
-          "source_name": "ChainCatcher",
-          "source_url": "https://www.chaincatcher.com/article/2308392"
-        }
-      ]
-    },
-    {
-      "section": "International",
-      "section_zh": "國際",
-      "items": [
-        {
-          "title_zh": "美股黑色星期五半日交易大漲（2026-11-27）",
-          "title_en": "US stocks surge in shortened Black Friday session (2026-11-27)",
-          "summary_zh": "感恩節後半日交易，前期遭重擊的AI與晶片股回神，帶動美股全面走高。道瓊上漲591.99點（1.18%）收50,774.94點，標普500漲1.60%收7,297.49點，那斯達克勁揚2.31%收24,129.50點，標普繳出近19個月最佳單週表現。",
-          "summary_en": "Wall Street rallied in a half-day post-Thanksgiving session as beaten-down AI and chip names rebounded. The Dow rose 591.99 points (1.18%) to 50,774.94, the S&P 500 added 1.60% to 7,297.49 and the Nasdaq jumped 2.31% to 24,129.50, giving the S&P its best week in 19 months.",
-          "source_name": "The Motley Fool",
-          "source_url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/",
-          "published": "2026-11-27"
-        },
-        {
-          "title_zh": "美債殖利率走升，市場幾乎篤定聯準會12月升息（2026-11-27）",
-          "title_en": "Treasury yields climb as markets price near-certain December Fed hike (2026-11-27)",
-          "summary_zh": "假期後清淡交易中，美國公債殖利率走高，2年期來到4.693%，10年期彈升7.4個基點至4.921%。期貨市場已完全反映12月9日會議升息1碼（25個基點），CME FedWatch顯示升息機率近98%，與市場年中以來的降息預期大幅逆轉。",
-          "summary_en": "US Treasury yields rose in thin post-holiday trade, with the two-year at 4.693% and the 10-year up 7.4 basis points to 4.921%. Futures now fully price a 25bp rate increase at the Dec. 9 meeting, with CME FedWatch putting the odds of a hike near 98%.",
-          "source_name": "Yahoo Finance",
-          "source_url": "https://finance.yahoo.com/markets/currencies/articles/u-treasury-yields-rise-shortened-094900410.html",
-          "published": "2026-11-27"
-        },
-        {
-          "title_zh": "黃金自15個月低點反彈，重上3,650美元（2026-11-27）",
-          "title_en": "Gold rebounds toward US$3,650 after touching a 15-month low (2026-11-27)",
-          "summary_zh": "黃金11月27日延續強勁反彈，即使美元與美債殖利率走堅，金價仍站上每盎司約3,650美元。此前金價一度跌至近15個月低點約3,427美元，隨風險偏好回溫與避險需求拉鋸而回升，顯示資金在股債金之間重新布局。",
-          "summary_en": "Gold extended a sharp bounce on Nov. 27, trading near US$3,650 an ounce even as the US dollar and Treasury yields firmed. The metal is recovering from a 15-month low near US$3,427 hit midweek, as returning risk appetite competes with safe-haven demand.",
-          "source_name": "FXStreet",
-          "source_url": "https://www.fxstreet.com/news/gold-defies-surging-us-dollar-and-treasury-yields-as-bulls-target-3-700-202611271819",
-          "published": "2026-11-27"
-        },
-        {
-          "title_zh": "關稅疑慮緩解，歐亞股市同步反彈（2026-11-27）",
-          "title_en": "European and Asian stocks rally as tariff fears ease (2026-11-27)",
-          "summary_zh": "隨美股走高、貿易關稅疑慮降溫，全球股市普遍反彈。亞洲早盤日本日經指數上漲約2.1%，南韓KOSPI勁揚逾4%；歐洲Stoxx 600指數上漲約1.5%，延續在震盪的11月後的回升走勢，顯示投資人風險胃納明顯回溫。",
-          "summary_en": "Global equities rebounded with Wall Street, as easing trade-tariff worries lifted sentiment. Japan's Nikkei climbed about 2.1% and South Korea's Kospi jumped over 4% in early Asian trade, while Europe's Stoxx 600 added roughly 1.5%, extending a broad recovery after a volatile November.",
-          "source_name": "Eurasia Business News",
-          "source_url": "https://eurasiabusinessnews.com/2026/11/27/stock-markets-today-november-26-2026-european-and-asian-stocks-rally-as-tariff-fears-ease/",
-          "published": "2026-11-27"
+          "source_url": "https://money.udn.com/money/story/5636/9180325"
         }
       ]
     }
