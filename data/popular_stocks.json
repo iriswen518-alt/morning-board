@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:35:26+08:00",
+  "generated_at": "2026-11-30T00:20:22+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -59,48 +59,6 @@
       "error": null
     },
     {
-      "symbol": "SNOW",
-      "name_zh": "Snowflake",
-      "kind": "US",
-      "price": 276.29,
-      "change_pct": 3.2,
-      "mtd_pct": -9.73,
-      "ytd_pct": 25.95,
-      "market_date": "2026-11-27",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SNOW.US",
-      "error": null
-    },
-    {
-      "symbol": "HOOD",
-      "name_zh": "Robinhood",
-      "kind": "US",
-      "price": 67.92,
-      "change_pct": 3.25,
-      "mtd_pct": -20.08,
-      "ytd_pct": -39.95,
-      "market_date": "2026-11-27",
-      "per": 30.8273,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=HOOD.US",
-      "error": null
-    },
-    {
-      "symbol": "ARKK",
-      "name_zh": "ARK Innovation ETF",
-      "kind": "US",
-      "price": 69.5,
-      "change_pct": 3.18,
-      "mtd_pct": -13.93,
-      "ytd_pct": -9.65,
-      "market_date": "2026-11-27",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ARKK.US",
-      "error": null
-    },
-    {
       "symbol": "BSP",
       "name_zh": "Bending Spoons S.p.A.",
       "kind": "US",
@@ -115,17 +73,45 @@
       "error": null
     },
     {
-      "symbol": "VKTX",
-      "name_zh": "Viking Therapeutics",
+      "symbol": "IOVA",
+      "name_zh": "Iovance Biotherapeutics",
       "kind": "US",
-      "price": 31.41,
-      "change_pct": 0.1,
-      "mtd_pct": 15.14,
-      "ytd_pct": -10.72,
+      "price": 7.12,
+      "change_pct": -0.14,
+      "mtd_pct": -16.04,
+      "ytd_pct": 160.81,
       "market_date": "2026-11-27",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=VKTX.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=IOVA.US",
+      "error": null
+    },
+    {
+      "symbol": "SOFI",
+      "name_zh": "SoFi",
+      "kind": "US",
+      "price": 13.37,
+      "change_pct": 2.3,
+      "mtd_pct": -20.23,
+      "ytd_pct": -48.93,
+      "market_date": "2026-11-27",
+      "per": 23.5168,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SOFI.US",
+      "error": null
+    },
+    {
+      "symbol": "APLD",
+      "name_zh": "Applied Digital",
+      "kind": "US",
+      "price": 12.99,
+      "change_pct": 5.7,
+      "mtd_pct": -27.08,
+      "ytd_pct": -47.02,
+      "market_date": "2026-11-27",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=APLD.US",
       "error": null
     },
     {
@@ -140,6 +126,34 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SLS.US",
+      "error": null
+    },
+    {
+      "symbol": "ARM",
+      "name_zh": "Arm",
+      "kind": "US",
+      "price": 171.55,
+      "change_pct": 6.22,
+      "mtd_pct": -16.71,
+      "ytd_pct": 56.94,
+      "market_date": "2026-11-27",
+      "per": 183.6064,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ARM.US",
+      "error": null
+    },
+    {
+      "symbol": "CRWV",
+      "name_zh": "CoreWeave",
+      "kind": "US",
+      "price": 44.15,
+      "change_pct": 3.71,
+      "mtd_pct": -19.54,
+      "ytd_pct": -38.35,
+      "market_date": "2026-11-27",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=CRWV.US",
       "error": null
     },
     {
@@ -224,6 +238,20 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=VOO.US",
+      "error": null
+    },
+    {
+      "symbol": "ARKK",
+      "name_zh": "ARK 創新 ETF",
+      "kind": "US",
+      "price": 69.5,
+      "change_pct": 3.18,
+      "mtd_pct": -13.93,
+      "ytd_pct": -9.65,
+      "market_date": "2026-11-27",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ARKK.US",
       "error": null
     },
     {
