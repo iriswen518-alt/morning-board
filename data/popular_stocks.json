@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:19:44+08:00",
+  "generated_at": "2026-11-30T13:48:06+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -17,20 +17,6 @@
       "error": null
     },
     {
-      "symbol": "SNDK",
-      "name_zh": "Sandisk",
-      "kind": "US",
-      "price": 85.36,
-      "change_pct": 15.96,
-      "mtd_pct": -34.38,
-      "ytd_pct": 218.12,
-      "market_date": "2026-11-19",
-      "per": 5.0029,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SNDK.US",
-      "error": null
-    },
-    {
       "symbol": "MCHP",
       "name_zh": "Microchip Technology Incorporat",
       "kind": "US",
@@ -45,6 +31,34 @@
       "error": null
     },
     {
+      "symbol": "SNDK",
+      "name_zh": "Sandisk",
+      "kind": "US",
+      "price": 85.36,
+      "change_pct": 15.96,
+      "mtd_pct": -34.38,
+      "ytd_pct": 218.12,
+      "market_date": "2026-11-19",
+      "per": 5.0029,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SNDK.US",
+      "error": null
+    },
+    {
+      "symbol": "DRAM",
+      "name_zh": "Roundhill Memory ETF",
+      "kind": "US",
+      "price": 37.57,
+      "change_pct": 7.87,
+      "mtd_pct": -21.75,
+      "ytd_pct": null,
+      "market_date": "2026-11-27",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DRAM.US",
+      "error": null
+    },
+    {
       "symbol": "RVTY",
       "name_zh": "Revvity",
       "kind": "US",
@@ -56,6 +70,20 @@
       "per": 66.6964,
       "per_kind": "trailing",
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=RVTY.US",
+      "error": null
+    },
+    {
+      "symbol": "SKHY",
+      "name_zh": "SK hynix",
+      "kind": "US",
+      "price": 119.5,
+      "change_pct": 7.52,
+      "mtd_pct": -19.91,
+      "ytd_pct": null,
+      "market_date": "2026-11-27",
+      "per": 3.9308,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SKHY.US",
       "error": null
     },
     {
@@ -87,20 +115,6 @@
       "error": null
     },
     {
-      "symbol": "SNOW",
-      "name_zh": "Snowflake",
-      "kind": "US",
-      "price": 276.29,
-      "change_pct": 3.2,
-      "mtd_pct": -9.73,
-      "ytd_pct": 25.95,
-      "market_date": "2026-11-27",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SNOW.US",
-      "error": null
-    },
-    {
       "symbol": "ULTA",
       "name_zh": "Ulta Beauty",
       "kind": "US",
@@ -126,48 +140,6 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ARQQ.US",
-      "error": null
-    },
-    {
-      "symbol": "OKTA",
-      "name_zh": "Okta",
-      "kind": "US",
-      "price": 207.46,
-      "change_pct": 2.82,
-      "mtd_pct": -0.37,
-      "ytd_pct": 139.92,
-      "market_date": "2026-11-27",
-      "per": 122.5281,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=OKTA.US",
-      "error": null
-    },
-    {
-      "symbol": "SKHY",
-      "name_zh": "SK hynix",
-      "kind": "US",
-      "price": 119.5,
-      "change_pct": 7.52,
-      "mtd_pct": -19.91,
-      "ytd_pct": null,
-      "market_date": "2026-11-27",
-      "per": 3.9308,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SKHY.US",
-      "error": null
-    },
-    {
-      "symbol": "VTV",
-      "name_zh": "Vanguard Morningstar Value ETF",
-      "kind": "US",
-      "price": 223.8,
-      "change_pct": 1.25,
-      "mtd_pct": -1.85,
-      "ytd_pct": 17.18,
-      "market_date": "2026-11-27",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=VTV.US",
       "error": null
     },
     {

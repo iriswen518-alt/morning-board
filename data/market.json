@@ -85,20 +85,20 @@
     {
       "name": "TAIEX 加權指數",
       "name_zh": null,
-      "close": 39308.078125,
-      "daily_pct": 0.4,
+      "close": 41119.55,
+      "daily_pct": 4.61,
       "mtd_pct": -13.06,
       "ytd_pct": 35.72,
-      "closing_date": "2026-11-27"
+      "closing_date": "2026-11-30"
     },
     {
       "name": "OTC 櫃買加權",
       "name_zh": null,
-      "close": null,
-      "daily_pct": null,
+      "close": 303.09,
+      "daily_pct": 6.06,
       "mtd_pct": null,
       "ytd_pct": null,
-      "closing_date": null
+      "closing_date": "2026-11-30"
     },
     {
       "name": "台指期(近月)",
@@ -139,7 +139,7 @@
     {
       "name": "CSI 300 滬深300",
       "name_zh": null,
-      "close": 4061.12109375,
+      "close": 4079.040771484375,
       "daily_pct": null,
       "mtd_pct": null,
       "ytd_pct": null,
@@ -157,11 +157,11 @@
     {
       "name": "S&P/ASX 200",
       "name_zh": null,
-      "close": 8833.599609375,
-      "daily_pct": 0.8,
+      "close": 8929.0,
+      "daily_pct": null,
       "mtd_pct": -0.84,
       "ytd_pct": 1.37,
-      "closing_date": "2026-11-27"
+      "closing_date": "2026-11-30"
     }
   ],
   "bonds": [
@@ -219,8 +219,8 @@
       "name": "DXY 美元指數",
       "close": 104.01000213623047,
       "daily_pct": 0.33,
-      "mtd_pct": 2.25,
-      "ytd_pct": 5.99,
+      "mtd_pct": 2.21,
+      "ytd_pct": 5.96,
       "closing_date": "2026-11-27"
     },
     {
@@ -275,35 +275,35 @@
   "commodities": [
     {
       "name": "黃金 (USD/oz)",
-      "close": 3694.699951171875,
-      "daily_pct": 1.51,
-      "mtd_pct": -5.24,
-      "ytd_pct": -14.89,
-      "closing_date": "2026-11-29"
+      "close": 3639.60009765625,
+      "daily_pct": 2.94,
+      "mtd_pct": -6.65,
+      "ytd_pct": -16.16,
+      "closing_date": "2026-11-27"
     },
     {
       "name": "白銀 (USD/oz)",
-      "close": 44.439998626708984,
-      "daily_pct": 2.95,
-      "mtd_pct": -9.49,
-      "ytd_pct": -36.64,
-      "closing_date": "2026-11-29"
+      "close": 43.16699981689453,
+      "daily_pct": 7.78,
+      "mtd_pct": -12.08,
+      "ytd_pct": -38.45,
+      "closing_date": "2026-11-27"
     },
     {
       "name": "WTI 原油 (USD/bbl)",
-      "close": 83.77999877929688,
-      "daily_pct": 0.84,
-      "mtd_pct": -19.54,
-      "ytd_pct": 45.91,
-      "closing_date": "2026-11-29"
+      "close": 83.08000183105469,
+      "daily_pct": -0.72,
+      "mtd_pct": -20.21,
+      "ytd_pct": 44.69,
+      "closing_date": "2026-11-27"
     },
     {
       "name": "布蘭特原油 (USD/bbl)",
-      "close": 91.4000015258789,
-      "daily_pct": -4.23,
-      "mtd_pct": -22.31,
-      "ytd_pct": 50.21,
-      "closing_date": "2026-11-29"
+      "close": 95.44000244140625,
+      "daily_pct": 0.88,
+      "mtd_pct": -18.87,
+      "ytd_pct": 56.84,
+      "closing_date": "2026-11-27"
     },
     {
       "name": "比特幣 (USD)",
@@ -394,10 +394,20 @@
     "yield_curve_10y2y": 0.25,
     "yield_curve_10y2y_bps": 25,
     "curve_shape": "正斜率",
-    "dxy": 104.1729965209961,
-    "dxy_daily_pct": 0.16,
+    "dxy": 104.01000213623047,
+    "dxy_daily_pct": 0.33,
     "closing_date": "2026-11-27"
   },
-  "fedwatch": [],
-  "summary": "11/27 PHLX Semiconductor +4.69%、11/27 KOSPI +4.34%、11/27 Shanghai 上證 +3.73% 領漲；11/27 Nifty 50 -1.07%、11/27 台指期(近月) -0.33% 走弱。"
+  "fedwatch": [
+    {
+      "label": "Dec 2026",
+      "fomc_date": "2026-12-16",
+      "implied_rate": 4.05,
+      "delta_rate": null,
+      "p_hike": null,
+      "p_cut": null,
+      "is_reference": true
+    }
+  ],
+  "summary": "11/30 OTC 櫃買加權 +6.06%、11/27 PHLX Semiconductor +4.69%、11/30 TAIEX 加權指數 +4.61% 領漲；11/27 Nifty 50 -1.07%、11/27 台指期(近月) -0.33% 走弱。"
 }
