@@ -1,5 +1,5 @@
 {
-  "closing_date": "2026-11-27",
+  "closing_date": "2026-11-30",
   "indices": [
     {
       "name": "S&P 500",
@@ -85,7 +85,7 @@
     {
       "name": "TAIEX 加權指數",
       "name_zh": null,
-      "close": 39308.08,
+      "close": 39308.078125,
       "daily_pct": 0.4,
       "mtd_pct": -13.06,
       "ytd_pct": 35.72,
@@ -94,11 +94,11 @@
     {
       "name": "OTC 櫃買加權",
       "name_zh": null,
-      "close": 285.77,
-      "daily_pct": -1.4,
+      "close": null,
+      "daily_pct": null,
       "mtd_pct": null,
       "ytd_pct": null,
-      "closing_date": "2026-11-27"
+      "closing_date": null
     },
     {
       "name": "台指期(近月)",
@@ -139,11 +139,11 @@
     {
       "name": "CSI 300 滬深300",
       "name_zh": null,
-      "close": 4063.06396484375,
+      "close": 4061.12109375,
       "daily_pct": null,
       "mtd_pct": null,
       "ytd_pct": null,
-      "closing_date": "2026-11-27"
+      "closing_date": "2026-11-30"
     },
     {
       "name": "Nifty 50",
@@ -158,7 +158,7 @@
       "name": "S&P/ASX 200",
       "name_zh": null,
       "close": 8833.599609375,
-      "daily_pct": 0.0,
+      "daily_pct": 0.8,
       "mtd_pct": -0.84,
       "ytd_pct": 1.37,
       "closing_date": "2026-11-27"
@@ -191,11 +191,11 @@
     },
     {
       "name": "Japan 10-Year",
-      "yield_pct": 2.7,
-      "daily_bps": -0.9,
-      "mtd_bps": -11.3,
-      "ytd_bps": 63.8,
-      "closing_date": "2026-11-26"
+      "yield_pct": 2.71,
+      "daily_bps": 0.5,
+      "mtd_bps": -10.8,
+      "ytd_bps": 64.3,
+      "closing_date": "2026-11-27"
     },
     {
       "name": "UK 10-Year",
@@ -219,8 +219,8 @@
       "name": "DXY 美元指數",
       "close": 104.01000213623047,
       "daily_pct": 0.33,
-      "mtd_pct": 2.09,
-      "ytd_pct": 5.83,
+      "mtd_pct": 2.25,
+      "ytd_pct": 5.99,
       "closing_date": "2026-11-27"
     },
     {
@@ -275,35 +275,35 @@
   "commodities": [
     {
       "name": "黃金 (USD/oz)",
-      "close": 3668.5,
-      "daily_pct": 3.75,
-      "mtd_pct": -5.91,
-      "ytd_pct": -15.49,
-      "closing_date": "2026-11-27"
+      "close": 3694.699951171875,
+      "daily_pct": 1.51,
+      "mtd_pct": -5.24,
+      "ytd_pct": -14.89,
+      "closing_date": "2026-11-29"
     },
     {
       "name": "白銀 (USD/oz)",
-      "close": 43.70199966430664,
-      "daily_pct": 9.11,
-      "mtd_pct": -10.99,
-      "ytd_pct": -37.69,
-      "closing_date": "2026-11-27"
+      "close": 44.439998626708984,
+      "daily_pct": 2.95,
+      "mtd_pct": -9.49,
+      "ytd_pct": -36.64,
+      "closing_date": "2026-11-29"
     },
     {
       "name": "WTI 原油 (USD/bbl)",
-      "close": 83.08000183105469,
-      "daily_pct": -0.72,
-      "mtd_pct": -20.21,
-      "ytd_pct": 44.69,
-      "closing_date": "2026-11-27"
+      "close": 83.77999877929688,
+      "daily_pct": 0.84,
+      "mtd_pct": -19.54,
+      "ytd_pct": 45.91,
+      "closing_date": "2026-11-29"
     },
     {
       "name": "布蘭特原油 (USD/bbl)",
-      "close": 90.83999633789062,
-      "daily_pct": -3.98,
-      "mtd_pct": -22.78,
-      "ytd_pct": 49.29,
-      "closing_date": "2026-11-27"
+      "close": 91.4000015258789,
+      "daily_pct": -4.23,
+      "mtd_pct": -22.31,
+      "ytd_pct": 50.21,
+      "closing_date": "2026-11-29"
     },
     {
       "name": "比特幣 (USD)",
@@ -394,20 +394,10 @@
     "yield_curve_10y2y": 0.25,
     "yield_curve_10y2y_bps": 25,
     "curve_shape": "正斜率",
-    "dxy": 104.01000213623047,
-    "dxy_daily_pct": 0.33,
+    "dxy": 104.1729965209961,
+    "dxy_daily_pct": 0.16,
     "closing_date": "2026-11-27"
   },
-  "fedwatch": [
-    {
-      "label": "Dec 2026",
-      "fomc_date": "2026-12-16",
-      "implied_rate": 4.05,
-      "delta_rate": null,
-      "p_hike": null,
-      "p_cut": null,
-      "is_reference": true
-    }
-  ],
-  "summary": "11/27 PHLX Semiconductor +4.69%、11/27 KOSPI +4.34%、11/27 Shanghai 上證 +3.73% 領漲；11/27 OTC 櫃買加權 -1.40%、11/27 Nifty 50 -1.07% 走弱。"
+  "fedwatch": [],
+  "summary": "11/27 PHLX Semiconductor +4.69%、11/27 KOSPI +4.34%、11/27 Shanghai 上證 +3.73% 領漲；11/27 Nifty 50 -1.07%、11/27 台指期(近月) -0.33% 走弱。"
 }
