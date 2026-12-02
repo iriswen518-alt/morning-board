@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:35:20+08:00",
+  "generated_at": "2026-12-02T13:47:53+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -101,6 +101,20 @@
       "error": null
     },
     {
+      "symbol": "LITE",
+      "name_zh": "Lumentum",
+      "kind": "US",
+      "price": 580.35,
+      "change_pct": 5.38,
+      "mtd_pct": 5.38,
+      "ytd_pct": 57.45,
+      "market_date": "2026-12-01",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=LITE.US",
+      "error": null
+    },
+    {
       "symbol": "ALAB",
       "name_zh": "Astera Labs",
       "kind": "US",
@@ -112,20 +126,6 @@
       "per": 83.0674,
       "per_kind": "trailing",
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ALAB.US",
-      "error": null
-    },
-    {
-      "symbol": "OMH",
-      "name_zh": "Ohmyhome",
-      "kind": "US",
-      "price": 11.22,
-      "change_pct": 162.15,
-      "mtd_pct": 162.15,
-      "ytd_pct": -72.23,
-      "market_date": "2026-12-01",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=OMH.US",
       "error": null
     },
     {
@@ -143,31 +143,17 @@
       "error": null
     },
     {
-      "symbol": "LITE",
-      "name_zh": "Lumentum",
+      "symbol": "OMH",
+      "name_zh": "Ohmyhome",
       "kind": "US",
-      "price": 580.35,
-      "change_pct": 5.38,
-      "mtd_pct": 5.38,
-      "ytd_pct": 57.45,
+      "price": 11.22,
+      "change_pct": 162.15,
+      "mtd_pct": 162.15,
+      "ytd_pct": -72.23,
       "market_date": "2026-12-01",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=LITE.US",
-      "error": null
-    },
-    {
-      "symbol": "NTAP",
-      "name_zh": "NetApp",
-      "kind": "US",
-      "price": 179.74,
-      "change_pct": 6.23,
-      "mtd_pct": 6.23,
-      "ytd_pct": 67.84,
-      "market_date": "2026-12-01",
-      "per": 23.4373,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=NTAP.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=OMH.US",
       "error": null
     },
     {
@@ -185,17 +171,17 @@
       "error": null
     },
     {
-      "symbol": "FRVO",
-      "name_zh": "Fervo Energy",
+      "symbol": "NTAP",
+      "name_zh": "NetApp",
       "kind": "US",
-      "price": 11.97,
-      "change_pct": 17.7,
-      "mtd_pct": 17.7,
-      "ytd_pct": null,
+      "price": 179.74,
+      "change_pct": 6.23,
+      "mtd_pct": 6.23,
+      "ytd_pct": 67.84,
       "market_date": "2026-12-01",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=FRVO.US",
+      "per": 23.4373,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=NTAP.US",
       "error": null
     },
     {
@@ -213,17 +199,31 @@
       "error": null
     },
     {
-      "symbol": "BOX",
-      "name_zh": "Box",
+      "symbol": "ASAN",
+      "name_zh": "Asana",
       "kind": "US",
-      "price": 45.67,
-      "change_pct": 3.42,
-      "mtd_pct": 3.42,
-      "ytd_pct": 52.69,
+      "price": 9.63,
+      "change_pct": 1.37,
+      "mtd_pct": 1.37,
+      "ytd_pct": -29.76,
       "market_date": "2026-12-01",
-      "per": 46.3596,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BOX.US",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ASAN.US",
+      "error": null
+    },
+    {
+      "symbol": "FRVO",
+      "name_zh": "Fervo Energy",
+      "kind": "US",
+      "price": 11.97,
+      "change_pct": 17.7,
+      "mtd_pct": 17.7,
+      "ytd_pct": null,
+      "market_date": "2026-12-01",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=FRVO.US",
       "error": null
     },
     {
