@@ -76,11 +76,11 @@
     {
       "name": "Nikkei 225",
       "name_zh": null,
-      "close": 60632.73046875,
-      "daily_pct": 0.46,
+      "close": 61609.8984375,
+      "daily_pct": 1.61,
       "mtd_pct": 0.94,
       "ytd_pct": 20.45,
-      "closing_date": "2026-12-02"
+      "closing_date": "2026-12-03"
     },
     {
       "name": "TAIEX 加權指數",
@@ -112,11 +112,11 @@
     {
       "name": "KOSPI",
       "name_zh": null,
-      "close": 5348.85986328125,
-      "daily_pct": 1.22,
+      "close": 5518.27001953125,
+      "daily_pct": 3.17,
       "mtd_pct": 2.45,
       "ytd_pct": 26.93,
-      "closing_date": "2026-12-02"
+      "closing_date": "2026-12-03"
     },
     {
       "name": "Hang Seng 恆生",
@@ -130,16 +130,16 @@
     {
       "name": "Shanghai 上證",
       "name_zh": null,
-      "close": 3667.7548828125,
-      "daily_pct": 0.4,
+      "close": 3664.021484375,
+      "daily_pct": -0.1,
       "mtd_pct": -0.18,
       "ytd_pct": -7.59,
-      "closing_date": "2026-12-02"
+      "closing_date": "2026-12-03"
     },
     {
       "name": "CSI 300 滬深300",
       "name_zh": null,
-      "close": 4051.244873046875,
+      "close": 4059.932373046875,
       "daily_pct": null,
       "mtd_pct": null,
       "ytd_pct": null,
@@ -219,8 +219,8 @@
       "name": "DXY 美元指數",
       "close": 104.83999633789062,
       "daily_pct": 0.11,
-      "mtd_pct": 0.61,
-      "ytd_pct": 6.87,
+      "mtd_pct": 0.6,
+      "ytd_pct": 6.86,
       "closing_date": "2026-12-02"
     },
     {
@@ -307,11 +307,11 @@
     },
     {
       "name": "比特幣 (USD)",
-      "close": 59621.58203125,
-      "daily_pct": 0.14,
-      "mtd_pct": 0.14,
-      "ytd_pct": -31.87,
-      "closing_date": "2026-12-01"
+      "close": 58867.9921875,
+      "daily_pct": -1.26,
+      "mtd_pct": -1.12,
+      "ytd_pct": -32.73,
+      "closing_date": "2026-12-02"
     }
   ],
   "bond_etfs": [
@@ -402,12 +402,12 @@
     {
       "label": "Dec 2026",
       "fomc_date": "2026-12-16",
-      "implied_rate": 4.07,
+      "implied_rate": 4.08,
       "delta_rate": null,
       "p_hike": null,
       "p_cut": null,
       "is_reference": true
     }
   ],
-  "summary": "12/3 OTC 櫃買加權 +4.50%、12/3 TAIEX 加權指數 +1.92%、12/2 CAC 40 +1.72% 領漲；12/2 PHLX Semiconductor -2.59%、12/2 台指期(近月) -0.91% 走弱。"
+  "summary": "12/3 OTC 櫃買加權 +4.50%、12/3 KOSPI +3.17%、12/3 TAIEX 加權指數 +1.92% 領漲；12/2 PHLX Semiconductor -2.59%、12/2 台指期(近月) -0.91% 走弱。"
 }
