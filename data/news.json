@@ -3,7 +3,8 @@
   "tldr": [
     "台股週五由早盤大漲逾400點翻黑，終場重挫1,079點（-2.57%）收40,963點、失守41K，台積電與聯發科領跌AI權值股。",
     "OpenAI年化營收傳低於內部預期，重燃AI資本支出疑慮，即便費城半導體指數上揚，台股仍反向走跌。",
-    "監理面持續推進穩定幣框架，金管會發行辦法草案將發行人限於銀行與金控；財富管理業者則加碼私人銀行布局，因應快速成長的高資產客群。"
+    "監理面持續推進穩定幣框架，金管會發行辦法草案將發行人限於銀行與金控；財富管理業者則加碼私人銀行布局，因應快速成長的高資產客群。",
+    "政策面，央行連續第十度維持利率不變、並上修AI帶動的成長展望；遺產稅與贈與稅免稅額亦將隨物價連動調升。"
   ],
   "sections": [
     {
@@ -77,6 +78,64 @@
           "summary_en": "Domestic and foreign banks continue to scale up high-end services: new flagship private-banking centres and membership tiers aimed at clients with NT$100mn-plus in assets have been launched, and foreign players have added dedicated international wealth centres in Taiwan over the past year and a half. The build-out reflects intensifying competition for a client segment whose appetite spans bonds, equities, overseas stocks and ETFs, as well as structured and succession-oriented solutions.",
           "source_name": "經濟日報",
           "source_url": "https://money.udn.com/money/story/5613/9354038"
+        }
+      ]
+    },
+    {
+      "section": "Tax & Regulations",
+      "section_zh": "稅務法規",
+      "items": [
+        {
+          "title_zh": "「擬制遺產」新制：死亡前兩年內贈與併入遺產課稅",
+          "title_en": "New \"constructive estate\" rule folds pre-death gifts into the taxable estate",
+          "summary_zh": "依台灣遺產稅修法，被繼承人死亡前兩年內對特定親屬的贈與，將併入遺產總額計稅，且該部分稅負由受贈人直接承擔。即使受贈人並非繼承人、甚至拋棄繼承，仍須就該筆財產負遺產稅責任。此舉旨在防堵臨終前以贈與壓縮遺產規模的操作，也使高資產家庭的提早、結構化傳承規劃變得更為關鍵。",
+          "summary_en": "Under Taiwan's revised estate-tax framework, assets gifted to certain relatives within two years before death are added back to the taxable estate, with the tax borne directly by the recipient. The obligation stands even where the recipient is not an heir or has renounced the inheritance—a tightening designed to curb last-minute gifting used to shrink estates, and one that makes early, structured succession planning considerably more important for high-asset families.",
+          "source_name": "中央社",
+          "source_url": "https://cna.com.tw/news/afe/202608210289.aspx"
+        },
+        {
+          "title_zh": "遺產稅與贈與稅免稅額將隨物價連動調升",
+          "title_en": "Estate and gift-tax exemptions set to rise with inflation indexing",
+          "summary_zh": "財政部指出，因消費者物價指數累計漲幅達法定連動門檻，明年發生的繼承或贈與案件適用的免稅額將上調；據報導，明年遺產稅免稅額約新台幣1,492萬元、贈與稅免稅額約273萬元，最終數字以財政部正式公告為準。此為依法連動的例行調整而非政策轉向，將小幅減輕財產移轉的稅負，對有傳承需求的家庭略為有利。",
+          "summary_en": "The Ministry of Finance has flagged an upward adjustment to next year's estate- and gift-tax exemption thresholds, triggered by cumulative consumer-price gains meeting the statutory indexing threshold. Reported figures put the estate-tax exemption around NT$14.9mn and the gift-tax exemption around NT$2.73mn for cases arising next year; final numbers follow the ministry's formal announcement. The change modestly eases the tax burden on transfers and is a routine, rules-based adjustment rather than a policy shift.",
+          "source_name": "聯合新聞網",
+          "source_url": "https://udn.com/news/story/6839/9547804"
+        }
+      ]
+    },
+    {
+      "section": "Macro & Policy",
+      "section_zh": "總經政策",
+      "items": [
+        {
+          "title_zh": "央行連續第十度維持政策利率不變",
+          "title_en": "Central bank holds policy rate for a tenth straight meeting",
+          "summary_zh": "台灣央行於最近一次理監事會決議維持重貼現率於2%，為連續第十次按兵不動；決策者在通膨壓力與外部不確定之間權衡。下一次季度理監事會將於12月中登場，市場關注強勁成長與偏強匯率是否牽動央行語氣，惟維持現狀仍為主要情境。本地利率環境穩定，對壽險債券評價與房市資金成本影響有限。",
+          "summary_en": "Taiwan's central bank left its benchmark discount rate unchanged at 2% at its most recent board meeting, extending a run of ten consecutive holds, as policymakers weighed lingering price pressures against external uncertainty. The next quarterly rate-setting meeting falls in mid-December, and markets will watch whether robust growth and a firm currency shift the bank's tone, though a steady-hands stance remains the base case.",
+          "source_name": "中央社",
+          "source_url": "https://cna.com.tw/news/afe/202609170308.aspx"
+        },
+        {
+          "title_zh": "AI需求推升台灣經濟成長展望",
+          "title_en": "AI-driven demand lifts Taiwan's growth outlook",
+          "summary_zh": "受AI相關硬體需求強勁帶動，央行上修今年經濟成長預測，先進晶片與伺服器出口為主要貢獻來源。此次上修凸顯台灣的經濟擴張高度集中於科技供應鏈——這既是成長動能，也使整體成長率對全球AI資本支出情緒的任何擺盪相當敏感，與近日台股隨AI題材劇烈震盪相互呼應。",
+          "summary_en": "Strong demand for AI-related hardware has prompted the central bank to raise its forecast for this year's economic growth, with exports of advanced chips and servers doing much of the heavy lifting. The upgrade underscores how concentrated the island's expansion has become in the technology supply chain—a source of strength that also leaves headline growth sensitive to any swing in global AI capital-spending sentiment.",
+          "source_name": "中央銀行",
+          "source_url": "https://www.cbc.gov.tw/tw/cp-432-189508-c6f08-1.html"
+        }
+      ]
+    },
+    {
+      "section": "Global Markets",
+      "section_zh": "國際財經",
+      "items": [
+        {
+          "title_zh": "OpenAI營收疑慮再起，全球AI族群承壓",
+          "title_en": "Global AI names pressured by renewed doubts over OpenAI's revenue",
+          "summary_zh": "市場傳出OpenAI年化營收低於預期，拖累國際AI與半導體類股，並重新點燃「AI獲利能否撐起龐大資本支出」的爭論。此一情緒轉變已外溢至亞洲科技供應鏈（包含台灣），也說明了為何在美國晶片指標相對穩定時，台股權值股仍遭調節。AI接單能見度，將是年底前牽動全球科技股評價的核心變數。",
+          "summary_en": "Reports that OpenAI's annualized revenue is tracking below expectations have weighed on AI and semiconductor shares internationally, reviving a broader debate over whether AI monetization can justify the sector's heavy capital spending. The sentiment shift has rippled into Asian tech supply chains—including Taiwan's—and helps explain why local heavyweights sold off even when US chip benchmarks held firmer, keeping AI order visibility the market's central question into year-end.",
+          "source_name": "中央社",
+          "source_url": "https://cna.com.tw/news/afe/202610090009.aspx"
         }
       ]
     }
