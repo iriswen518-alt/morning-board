@@ -1,10 +1,9 @@
 {
-  "news_date": "2026-12-05",
+  "news_date": "2026-12-06",
   "tldr": [
-    "台股週五由早盤大漲逾400點翻黑，終場重挫1,079點（-2.57%）收40,963點、失守41K，台積電與聯發科領跌AI權值股。",
-    "OpenAI年化營收傳低於內部預期，重燃AI資本支出疑慮，即便費城半導體指數上揚，台股仍反向走跌。",
-    "監理面持續推進穩定幣框架，金管會發行辦法草案將發行人限於銀行與金控；財富管理業者則加碼私人銀行布局，因應快速成長的高資產客群。",
-    "政策面，央行連續第十度維持利率不變、並上修AI帶動的成長展望；遺產稅與贈與稅免稅額亦將隨物價連動調升。"
+    "台股週五重挫1,079點（-2.57%）收40,963點，外資在全球AI晶片賣壓中大舉調節台積電。",
+    "AI獲利疑慮（OpenAI營收不如預期、輝達雜音）擴散，衝擊台灣晶片與面板供應鏈。",
+    "金管會推進穩定幣與洗錢防制規範；年底ETF配息兩極化，顧問轉向股債平衡與債券策略。"
   ],
   "sections": [
     {
@@ -12,22 +11,20 @@
       "section_zh": "股市行情",
       "items": [
         {
-          "title_zh": "台股重挫1,079點、失守41K（2026-12-04）",
-          "title_en": "Taiex plunges 1,079 points and loses 41,000 as AI heavyweights sell off (2026-12-04)",
-          "summary_zh": "加權指數早盤一度漲逾400點，隨後翻黑，終場大跌1,079點、跌幅2.57%收40,963點，成交量8,508億元。台積電跌55元（-2.38%）收2,260元，聯發科同步走弱，兩檔合計拖累大盤約500點；金融股則逆勢上漲。盤中巨幅震盪凸顯盤面過度集中於少數AI權值股，一旦科技權值回檔，指數即出現失速下殺。",
-          "summary_en": "Taiwan's benchmark opened more than 400 points higher but reversed sharply to close down 1,079 points, or 2.57%, at 40,963 on turnover of NT$850.8bn. TSMC fell NT$55 (-2.38%) to NT$2,260 and MediaTek weighed heavily, together dragging the index by roughly 500 points, while financial stocks bucked the trend and rose. The scale of the intraday swing underscored how concentrated the market has become in a handful of AI names.",
-          "source_name": "經濟日報",
-          "source_url": "https://money.udn.com/money/story/5607/9920224",
-          "published": "2026-12-04"
+          "title_zh": "台股重挫逾千點 外資調節台積電",
+          "title_en": "TAIEX plunges over 1,000 points as foreign funds dump TSMC",
+          "summary_zh": "台股週五開高走低，加權指數終場下跌1,079.63點、跌幅2.57%，收40,963.46點，成交量約8,507億元。權值王台積電跌55元、約2.4%，收2,260元；外資當日賣超412.18億元，賣壓集中在台積電與主動式ETF。此波回檔反映隔夜美國科技與晶片股走弱的連動效應，大盤失守41K關卡。",
+          "summary_en": "Taiwan's benchmark index tumbled 1,079.63 points, or 2.57%, to close at 40,963.46 on Friday, with turnover near NT$850bn. Market heavyweight TSMC fell NT$55, about 2.4%, to NT$2,260 as foreign investors sold a net NT$41.2bn, concentrating their selling in TSMC and active ETFs. The slide tracked an overnight drop in US tech and chip shares and dragged the index back below the 41,000 level.",
+          "source_name": "壹蘋新聞網",
+          "source_url": "https://news.nextapple.com/finance/20261204/F6FBB2194F64640BDED06E47B0180BC5"
         },
         {
-          "title_zh": "費半走高、台股卻反跌，OpenAI營收傳聞攪動AI族群（2026-12-04）",
-          "title_en": "OpenAI revenue report drives the reversal despite a higher SOX (2026-12-04)",
-          "summary_zh": "盤中傳出OpenAI年化營收低於內部預期，再度引發市場對AI資本支出可持續性的疑慮。費城半導體指數走高、台股卻重挫的背離，凸顯本地盤面對AI相關大型股的高度依賴，也讓投資人對追逐反彈趨於保守，資金轉向相對抗跌的金融與傳產。",
-          "summary_en": "The sell-off deepened after reports circulated that OpenAI's annualized revenue was tracking below internal expectations, reigniting questions over the sustainability of AI capital spending. The divergence—US chip sentiment firm, as reflected in a rising Philadelphia Semiconductor Index, yet the Taiex falling hard—highlighted the local market's heavy reliance on AI-linked large caps and left investors wary of chasing rebounds.",
-          "source_name": "Pocket 財經",
-          "source_url": "https://www.pocket.tw/school/articles/article-mx8nwxtn/",
-          "published": "2026-12-04"
+          "title_zh": "分析師：年底追價意願恐降",
+          "title_en": "Analysts warn year-end chase-up appetite is fading",
+          "summary_zh": "外資近期再度翻空，法人示警年底投資人追高意願明顯降溫。單日外資調節台積電逾154億元，面板雙虎（友達、群創）同遭賣壓，顯示資金轉趨保守。市場將目光移向明年1月台積電法說會，期待釐清2027年AI需求與資本支出方向，短線指數料區間震盪、量能保守。",
+          "summary_en": "With foreign institutions turning net sellers again, analysts caution that investors' willingness to chase prices into year-end is cooling. Foreign funds offloaded more than NT$15.4bn of TSMC in a single session and also hit panel makers AUO and Innolux, signalling defensive positioning. Traders are now looking ahead to TSMC's January earnings call for fresh direction on 2027 AI demand and capital spending.",
+          "source_name": "Yahoo奇摩股市",
+          "source_url": "https://tw.stock.yahoo.com/news/%E3%80%90follow%E6%B3%95%E4%BA%BA%E3%80%91%E5%A4%96%E8%B3%87%E5%8F%88%E7%BF%BB%E7%A9%BA%EF%BC%81%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%A4%B1%E8%A1%80%E9%80%BE154%E5%84%84%E5%85%83-%E9%9D%A2%E6%9D%BF%E9%9B%99%E8%99%8E%E4%B9%9F%E6%B7%AA%E5%88%80%E4%B8%8B%E9%AD%82-082552680.html"
         }
       ]
     },
@@ -36,12 +33,20 @@
       "section_zh": "產業動態",
       "items": [
         {
-          "title_zh": "AI資本支出疑慮擴散至台廠硬體供應鏈",
-          "title_en": "AI-capex scrutiny spreads through Taiwan's hardware supply chain",
-          "summary_zh": "對AI獲利模式的質疑再起，促使投資人重新檢視支撐台灣伺服器、CoWoS先進封裝與光通訊供應鏈的資本支出計畫。近期晶片指數在修正邊緣來回震盪，市場愈發區分「有確定訂單」與「靠題材想像」的個股；接單能見度與毛利率展望，將成為年底前台廠族群分化的關鍵。",
-          "summary_en": "Renewed doubts over AI monetization are pushing investors to re-examine the spending plans behind Taiwan's server, CoWoS advanced-packaging and optical-interconnect suppliers. With chip benchmarks swinging around correction territory in recent sessions, the market is increasingly separating names with confirmed orders from those riding sentiment, a shift that makes order visibility and gross-margin guidance the key variables into year-end.",
-          "source_name": "鉅亨網",
-          "source_url": "https://hao.cnyes.com/post/261241"
+          "title_zh": "AI獲利疑慮擴散 衝擊台灣晶片供應鏈",
+          "title_en": "Global AI-profitability doubts ripple through Taiwan's chip supply chain",
+          "summary_zh": "市場對AI獲利能力的疑慮再起，傳OpenAI營收不如內部目標，加上輝達相關雜音，隔夜美國半導體股重挫，連帶拖累台灣晶片與面板族群。身為AI加速器CoWoS與先進封裝關鍵供應商的台積電承受最重外資賣壓，凸顯台灣出口導向的電子產業鏈，對AI資本支出情緒高度敏感，短線波動恐加大。",
+          "summary_en": "Renewed worries about AI monetisation — reports that OpenAI missed internal revenue targets, plus concerns around Nvidia — drove a sharp overnight sell-off in US semiconductors, dragging Taiwan's chip and panel names lower. TSMC, the key CoWoS and advanced-packaging supplier for AI accelerators, bore the brunt of foreign selling, underscoring how sensitive the island's export-tech complex remains to swings in AI capex sentiment.",
+          "source_name": "Yahoo奇摩股市",
+          "source_url": "https://tw.stock.yahoo.com/news/%E3%80%90follow%E6%B3%95%E4%BA%BA%E3%80%91%E5%A4%96%E8%B3%87%E5%8F%88%E7%BF%BB%E7%A9%BA%EF%BC%81%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%A4%B1%E8%A1%80%E9%80%BE154%E5%84%84%E5%85%83-%E9%9D%A2%E6%9D%BF%E9%9B%99%E8%99%8E%E4%B9%9F%E6%B7%AA%E5%88%80%E4%B8%8B%E9%AD%82-082552680.html"
+        },
+        {
+          "title_zh": "台積電AI結構性成長題材未變",
+          "title_en": "TSMC's structural AI growth story stays intact",
+          "summary_zh": "撇開短線波動，台積電中長期AI成長軸線依舊穩固。公司於最新一季法說將2026年美元營收成長預估上修至約44%，為當年第三度調升；資本支出維持600至640億美元，並預告2026至2028年資本支出將明顯高於前三年。2奈米已進入量產、A14規劃2028年問世，台積電強調AI需求正從聊天機器人擴展至AI代理，長線動能不墜。",
+          "summary_en": "Behind the near-term volatility, TSMC's longer-term AI narrative remains firm. At its latest quarterly update the foundry lifted its 2026 US-dollar revenue growth guidance to around 44% — a third upgrade this year — kept capex at US$60-64bn, and signalled materially higher spending across 2026-2028. With 2nm in volume production and A14 targeted for 2028, TSMC says AI demand is broadening from chatbots to AI agents, keeping its long-run momentum intact.",
+          "source_name": "經濟日報",
+          "source_url": "https://money.udn.com/money/story/5607/9270807"
         }
       ]
     },
@@ -50,12 +55,20 @@
       "section_zh": "金融業",
       "items": [
         {
-          "title_zh": "金管會推進穩定幣發行辦法，發行人限銀行與金控",
-          "title_en": "FSC advances stablecoin issuance rules, limiting issuers to banks",
-          "summary_zh": "金管會預告「穩定幣發行許可及管理辦法」草案，接續2026年施行的《虛擬資產服務法》。依草案，僅銀行、金控及銀行轉投資公司可發行穩定幣，非銀行發行人資本額至少3億元，並須維持準備資產公允價值不低於流通在外總餘額。此框架將把業務導向資本雄厚的既有金融機構，降低系統性風險，但也提高新創業者的進入門檻。",
-          "summary_en": "The Financial Supervisory Commission has pre-announced its draft \"Stablecoin Issuance Permit and Management Regulations,\" following the Virtual Asset Service Act that took effect in 2026. Under the draft, only banks, financial holding companies and bank-invested entities may issue stablecoins, with non-bank issuers required to hold at least NT$300mn in capital and to keep reserve assets whose fair value is no less than the coins outstanding—a framework that would channel the business toward established, well-capitalized institutions.",
+          "title_zh": "金管會推進穩定幣發行 強化洗錢防制",
+          "title_en": "FSC advances stablecoin licensing and tightens AML rules",
+          "summary_zh": "金管會預告「穩定幣發行許可及管理辦法」草案，並修正金融機構洗錢防制相關規定，為數位資產建立監理框架再進一步。金管會同時公布第五屆永續金融評鑑指標。此舉顯示主管機關一方面要把穩定幣納入受監理範圍，另一方面強化銀行等機構防制金融犯罪的機制，為業者後續申請與法遵作業定調。",
+          "summary_en": "Taiwan's Financial Supervisory Commission has pre-announced a draft set of rules governing the permission and management of stablecoin issuance, alongside revised anti-money-laundering requirements for financial institutions, part of a wider effort to build a regulatory framework for digital assets. The regulator has also published its fifth round of sustainable-finance evaluation indicators. The moves signal intent to bring stablecoins into a supervised perimeter while strengthening financial-crime controls across banks.",
+          "source_name": "金管會",
+          "source_url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2"
+        },
+        {
+          "title_zh": "IFRS 17 與整併重塑金控版圖",
+          "title_en": "IFRS 17 and consolidation reshape the financial-holding sector",
+          "summary_zh": "因保險合約新準則IFRS 17於2026年上路，金管會已修正「金融控股公司財務報告編製準則」，約11家旗下擁有產壽險子公司的金控須配合適用新規，獲利揭露節奏隨之調整。另永豐銀行與京城銀行合併案，合併基準日暫訂2027年1月1日，惟仍可能變動。會計準則變動與併購整合持續重塑金融業的財報結構與競爭格局。",
+          "summary_en": "With the IFRS 17 insurance-contract standard taking effect for insurers in 2026, the FSC has amended financial-holding-company reporting rules, affecting the roughly 11 FHCs with insurance subsidiaries whose statements must adopt the new standard. Separately, the planned merger of Yongfeng (Bank SinoPac) and King's Town Bank carries a tentative base date of January 1, 2027, though it may still shift. Accounting changes and M&A continue to reshape the sector's earnings disclosure.",
           "source_name": "經濟日報",
-          "source_url": "https://money.udn.com/money/story/5613/9705501"
+          "source_url": "https://money.udn.com/money/story/5613/9222164"
         }
       ]
     },
@@ -64,78 +77,20 @@
       "section_zh": "財富管理",
       "items": [
         {
-          "title_zh": "台灣高資產人口持續膨脹，家族辦公室與海外配置需求強勁",
-          "title_en": "Taiwan's high-net-worth base swells, keeping family-office and offshore demand strong",
-          "summary_zh": "業界報告估計台灣資產逾1億元的高資產客群將成長至約12.4萬人、合計掌握約46.1兆元財富，且逾七成客戶已持有境外資產，以新加坡、日本為亞太配置重點。客群需求正從單一商品轉向整合投資、稅務、法律與傳承的整體規劃，為台灣家族辦公室服務的發展提供有利條件。",
-          "summary_en": "Industry reports estimate Taiwan's ultra-high-net-worth population (assets above NT$100mn) is growing toward roughly 124,000 people controlling about NT$46tn, while over 70% of these clients already hold offshore assets, with Singapore and Japan as key Asia-Pacific destinations. Demand is shifting from single products toward integrated planning across investment, tax, legal and succession needs—conditions that favour the build-out of family-office services on the island.",
-          "source_name": "KPMG 財管傳承報告",
-          "source_url": "https://kpmg.com/tw/zh/insights/2026/03/financial-management-and-inheritance-report.html"
+          "title_zh": "年底ETF配息兩極化 高股息各自表態",
+          "title_en": "Year-end ETF payouts polarise as high-yield names diverge",
+          "summary_zh": "截至12月1日，全市場近60檔股票型、債券型及主動式ETF陸續公布最新配息方案，歷經10至11月大盤修正後，年底配息呈現兩極化。人氣高股息00919預估每單位配1.25元、連4季創高；主動式00981A第4季預估配息則較前季縮水逾兩成。配息落差提醒投資人勿只看帳面殖利率，須留意成分股與收益來源的穩定度。",
+          "summary_en": "As of December 1, nearly 60 equity, bond and active ETFs have unveiled their latest distribution plans, and year-end payouts are splitting after October-November's correction. Popular high-yield ETF 00919 is forecast to pay NT$1.25 per unit, a fourth straight record, while active ETF 00981A's fourth-quarter distribution is set to shrink more than 20% from the prior quarter. The gap underscores the need to look past headline yields.",
+          "source_name": "旺得富理財網",
+          "source_url": "https://wantrich.chinatimes.com/news/20261202900004-420401"
         },
         {
-          "title_zh": "銀行競相擴張私人銀行版圖",
-          "title_en": "Banks race to expand private-banking franchises",
-          "summary_zh": "本國與外商銀行持續加碼高端服務：針對資產億元以上客戶的私人銀行旗艦據點與會員層級陸續推出，外商近一年半更在台增設多座國際私人理財中心。此布局反映業者對高資產客群的激烈競逐——該客群的需求橫跨債券、台股、海外股票與ETF，以及結構型與傳承導向的整體方案。",
-          "summary_en": "Domestic and foreign banks continue to scale up high-end services: new flagship private-banking centres and membership tiers aimed at clients with NT$100mn-plus in assets have been launched, and foreign players have added dedicated international wealth centres in Taiwan over the past year and a half. The build-out reflects intensifying competition for a client segment whose appetite spans bonds, equities, overseas stocks and ETFs, as well as structured and succession-oriented solutions.",
-          "source_name": "經濟日報",
-          "source_url": "https://money.udn.com/money/story/5613/9354038"
-        }
-      ]
-    },
-    {
-      "section": "Tax & Regulations",
-      "section_zh": "稅務法規",
-      "items": [
-        {
-          "title_zh": "「擬制遺產」新制：死亡前兩年內贈與併入遺產課稅",
-          "title_en": "New \"constructive estate\" rule folds pre-death gifts into the taxable estate",
-          "summary_zh": "依台灣遺產稅修法，被繼承人死亡前兩年內對特定親屬的贈與，將併入遺產總額計稅，且該部分稅負由受贈人直接承擔。即使受贈人並非繼承人、甚至拋棄繼承，仍須就該筆財產負遺產稅責任。此舉旨在防堵臨終前以贈與壓縮遺產規模的操作，也使高資產家庭的提早、結構化傳承規劃變得更為關鍵。",
-          "summary_en": "Under Taiwan's revised estate-tax framework, assets gifted to certain relatives within two years before death are added back to the taxable estate, with the tax borne directly by the recipient. The obligation stands even where the recipient is not an heir or has renounced the inheritance—a tightening designed to curb last-minute gifting used to shrink estates, and one that makes early, structured succession planning considerably more important for high-asset families.",
-          "source_name": "中央社",
-          "source_url": "https://cna.com.tw/news/afe/202608210289.aspx"
-        },
-        {
-          "title_zh": "遺產稅與贈與稅免稅額將隨物價連動調升",
-          "title_en": "Estate and gift-tax exemptions set to rise with inflation indexing",
-          "summary_zh": "財政部指出，因消費者物價指數累計漲幅達法定連動門檻，明年發生的繼承或贈與案件適用的免稅額將上調；據報導，明年遺產稅免稅額約新台幣1,492萬元、贈與稅免稅額約273萬元，最終數字以財政部正式公告為準。此為依法連動的例行調整而非政策轉向，將小幅減輕財產移轉的稅負，對有傳承需求的家庭略為有利。",
-          "summary_en": "The Ministry of Finance has flagged an upward adjustment to next year's estate- and gift-tax exemption thresholds, triggered by cumulative consumer-price gains meeting the statutory indexing threshold. Reported figures put the estate-tax exemption around NT$14.9mn and the gift-tax exemption around NT$2.73mn for cases arising next year; final numbers follow the ministry's formal announcement. The change modestly eases the tax burden on transfers and is a routine, rules-based adjustment rather than a policy shift.",
-          "source_name": "聯合新聞網",
-          "source_url": "https://udn.com/news/story/6839/9547804"
-        }
-      ]
-    },
-    {
-      "section": "Macro & Policy",
-      "section_zh": "總經政策",
-      "items": [
-        {
-          "title_zh": "央行連續第十度維持政策利率不變",
-          "title_en": "Central bank holds policy rate for a tenth straight meeting",
-          "summary_zh": "台灣央行於最近一次理監事會決議維持重貼現率於2%，為連續第十次按兵不動；決策者在通膨壓力與外部不確定之間權衡。下一次季度理監事會將於12月中登場，市場關注強勁成長與偏強匯率是否牽動央行語氣，惟維持現狀仍為主要情境。本地利率環境穩定，對壽險債券評價與房市資金成本影響有限。",
-          "summary_en": "Taiwan's central bank left its benchmark discount rate unchanged at 2% at its most recent board meeting, extending a run of ten consecutive holds, as policymakers weighed lingering price pressures against external uncertainty. The next quarterly rate-setting meeting falls in mid-December, and markets will watch whether robust growth and a firm currency shift the bank's tone, though a steady-hands stance remains the base case.",
-          "source_name": "中央社",
-          "source_url": "https://cna.com.tw/news/afe/202609170308.aspx"
-        },
-        {
-          "title_zh": "AI需求推升台灣經濟成長展望",
-          "title_en": "AI-driven demand lifts Taiwan's growth outlook",
-          "summary_zh": "受AI相關硬體需求強勁帶動，央行上修今年經濟成長預測，先進晶片與伺服器出口為主要貢獻來源。此次上修凸顯台灣的經濟擴張高度集中於科技供應鏈——這既是成長動能，也使整體成長率對全球AI資本支出情緒的任何擺盪相當敏感，與近日台股隨AI題材劇烈震盪相互呼應。",
-          "summary_en": "Strong demand for AI-related hardware has prompted the central bank to raise its forecast for this year's economic growth, with exports of advanced chips and servers doing much of the heavy lifting. The upgrade underscores how concentrated the island's expansion has become in the technology supply chain—a source of strength that also leaves headline growth sensitive to any swing in global AI capital-spending sentiment.",
-          "source_name": "中央銀行",
-          "source_url": "https://www.cbc.gov.tw/tw/cp-432-189508-c6f08-1.html"
-        }
-      ]
-    },
-    {
-      "section": "Global Markets",
-      "section_zh": "國際財經",
-      "items": [
-        {
-          "title_zh": "OpenAI營收疑慮再起，全球AI族群承壓",
-          "title_en": "Global AI names pressured by renewed doubts over OpenAI's revenue",
-          "summary_zh": "市場傳出OpenAI年化營收低於預期，拖累國際AI與半導體類股，並重新點燃「AI獲利能否撐起龐大資本支出」的爭論。此一情緒轉變已外溢至亞洲科技供應鏈（包含台灣），也說明了為何在美國晶片指標相對穩定時，台股權值股仍遭調節。AI接單能見度，將是年底前牽動全球科技股評價的核心變數。",
-          "summary_en": "Reports that OpenAI's annualized revenue is tracking below expectations have weighed on AI and semiconductor shares internationally, reviving a broader debate over whether AI monetization can justify the sector's heavy capital spending. The sentiment shift has rippled into Asian tech supply chains—including Taiwan's—and helps explain why local heavyweights sold off even when US chip benchmarks held firmer, keeping AI order visibility the market's central question into year-end.",
-          "source_name": "中央社",
-          "source_url": "https://cna.com.tw/news/afe/202610090009.aspx"
+          "title_zh": "理財顧問轉向股債平衡與債券ETF",
+          "title_en": "Advisers tilt toward balanced and bond ETFs",
+          "summary_zh": "部分過去熱門的高股息ETF表現不如預期，顧問建議投資人將目光由單一高股息標的，轉向「股債平衡型ETF」及部分配息與含息報酬較穩的非投等債ETF；惟提醒利率走高時，長天期債券ETF淨值易承壓。12月至少有13檔ETF除息，涵蓋股票型（如00939）與債券型（如00950B），實際金額與除息日以各投信公告為準。",
+          "summary_en": "With some once-hot high-dividend ETFs underperforming expectations, advisers are steering investors toward \"equity-bond balanced\" ETFs and selected non-investment-grade bond ETFs, whose distributions and total returns have looked steadier. They caution, though, that longer-duration bond ETFs' net values come under pressure when rates rise. At least 13 ETFs — spanning equity names like 00939 and bond funds like 00950B — go ex-dividend in December, with exact amounts set by each issuer's notice.",
+          "source_name": "股感StockFeel",
+          "source_url": "https://www.stockfeel.com.tw/?p=279770"
         }
       ]
     }
