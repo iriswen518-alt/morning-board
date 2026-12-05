@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:42:39+08:00",
+  "generated_at": "2026-12-05T23:40:34+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -59,31 +59,45 @@
       "error": null
     },
     {
-      "symbol": "XRP",
-      "name_zh": "Bitwise XRP ETF",
+      "symbol": "COWZ",
+      "name_zh": "Pacer US Cash Cows 100 ETF",
       "kind": "US",
-      "price": 8.62,
-      "change_pct": -8.3,
-      "mtd_pct": -16.47,
-      "ytd_pct": -57.99,
+      "price": 70.02,
+      "change_pct": 0.42,
+      "mtd_pct": 1.42,
+      "ytd_pct": 16.37,
       "market_date": "2026-12-04",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=XRP.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=COWZ.US",
       "error": null
     },
     {
-      "symbol": "SBIT",
-      "name_zh": "ProShares UltraShort Bitcoin ET",
+      "symbol": "FBTC",
+      "name_zh": "Fidelity Wise Origin Bitcoin Fu",
       "kind": "US",
-      "price": 79.6,
-      "change_pct": 14.6,
-      "mtd_pct": 34.6,
-      "ytd_pct": 81.24,
+      "price": 42.34,
+      "change_pct": -7.03,
+      "mtd_pct": -16.36,
+      "ytd_pct": -44.46,
       "market_date": "2026-12-04",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SBIT.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=FBTC.US",
+      "error": null
+    },
+    {
+      "symbol": "LNG",
+      "name_zh": "Cheniere Energy",
+      "kind": "US",
+      "price": 324.61,
+      "change_pct": 0.34,
+      "mtd_pct": 4.32,
+      "ytd_pct": 66.99,
+      "market_date": "2026-12-04",
+      "per": 21.5651,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=LNG.US",
       "error": null
     },
     {
