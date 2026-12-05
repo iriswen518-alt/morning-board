@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:40:34+08:00",
+  "generated_at": "2026-12-06T00:26:13+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -17,20 +17,6 @@
       "error": null
     },
     {
-      "symbol": "MSTR",
-      "name_zh": "MicroStrategy",
-      "kind": "US",
-      "price": 64.4,
-      "change_pct": -9.24,
-      "mtd_pct": -19.04,
-      "ytd_pct": -57.62,
-      "market_date": "2026-12-04",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=MSTR.US",
-      "error": null
-    },
-    {
       "symbol": "IBIT",
       "name_zh": "iShares Bitcoin Trust ETF",
       "kind": "US",
@@ -42,6 +28,20 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=IBIT.US",
+      "error": null
+    },
+    {
+      "symbol": "MSTR",
+      "name_zh": "MicroStrategy",
+      "kind": "US",
+      "price": 64.4,
+      "change_pct": -9.24,
+      "mtd_pct": -19.04,
+      "ytd_pct": -57.62,
+      "market_date": "2026-12-04",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=MSTR.US",
       "error": null
     },
     {
@@ -73,6 +73,48 @@
       "error": null
     },
     {
+      "symbol": "COIN",
+      "name_zh": "Coinbase",
+      "kind": "US",
+      "price": 91.32,
+      "change_pct": -6.22,
+      "mtd_pct": -12.12,
+      "ytd_pct": -59.62,
+      "market_date": "2026-12-04",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=COIN.US",
+      "error": null
+    },
+    {
+      "symbol": "HII",
+      "name_zh": "Huntington Ingalls Industries,",
+      "kind": "US",
+      "price": 315.12,
+      "change_pct": 1.3,
+      "mtd_pct": 3.53,
+      "ytd_pct": -7.34,
+      "market_date": "2026-12-04",
+      "per": 16.7237,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=HII.US",
+      "error": null
+    },
+    {
+      "symbol": "BMNR",
+      "name_zh": "BitMine Immersion Technologies,",
+      "kind": "US",
+      "price": 12.27,
+      "change_pct": -6.83,
+      "mtd_pct": -8.84,
+      "ytd_pct": -54.81,
+      "market_date": "2026-12-04",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BMNR.US",
+      "error": null
+    },
+    {
       "symbol": "FBTC",
       "name_zh": "Fidelity Wise Origin Bitcoin Fu",
       "kind": "US",
@@ -87,17 +129,17 @@
       "error": null
     },
     {
-      "symbol": "LNG",
-      "name_zh": "Cheniere Energy",
+      "symbol": "SBIT",
+      "name_zh": "ProShares UltraShort Bitcoin ET",
       "kind": "US",
-      "price": 324.61,
-      "change_pct": 0.34,
-      "mtd_pct": 4.32,
-      "ytd_pct": 66.99,
+      "price": 79.6,
+      "change_pct": 14.6,
+      "mtd_pct": 34.6,
+      "ytd_pct": 81.24,
       "market_date": "2026-12-04",
-      "per": 21.5651,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=LNG.US",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SBIT.US",
       "error": null
     },
     {
