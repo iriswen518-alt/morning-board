@@ -1,5 +1,5 @@
 {
-  "closing_date": "2026-12-04",
+  "closing_date": "2026-12-05",
   "indices": [
     {
       "name": "S&P 500",
@@ -31,7 +31,7 @@
     {
       "name": "PHLX Semiconductor",
       "name_zh": null,
-      "close": 9362.482421875,
+      "close": 9362.48046875,
       "daily_pct": -6.4,
       "mtd_pct": -0.81,
       "ytd_pct": 32.18,
@@ -85,20 +85,20 @@
     {
       "name": "TAIEX 加權指數",
       "name_zh": null,
-      "close": 40963.46,
-      "daily_pct": -2.57,
+      "close": 40963.77,
+      "daily_pct": 0.0,
       "mtd_pct": -0.38,
       "ytd_pct": 41.43,
-      "closing_date": "2026-12-04"
+      "closing_date": "2026-12-05"
     },
     {
       "name": "OTC 櫃買加權",
       "name_zh": null,
-      "close": 317.9,
-      "daily_pct": -2.16,
+      "close": 317.89,
+      "daily_pct": -0.0,
       "mtd_pct": null,
       "ytd_pct": null,
-      "closing_date": "2026-12-04"
+      "closing_date": "2026-12-05"
     },
     {
       "name": "台指期(近月)",
@@ -217,11 +217,11 @@
   "fx": [
     {
       "name": "DXY 美元指數",
-      "close": 105.04000091552734,
-      "daily_pct": 0.19,
-      "mtd_pct": 0.53,
-      "ytd_pct": 6.78,
-      "closing_date": "2026-12-03"
+      "close": 104.9000015258789,
+      "daily_pct": -0.13,
+      "mtd_pct": 0.49,
+      "ytd_pct": 6.74,
+      "closing_date": "2026-12-04"
     },
     {
       "name": "EUR/USD 歐元",
@@ -275,43 +275,43 @@
   "commodities": [
     {
       "name": "黃金 (USD/oz)",
-      "close": 3820.10009765625,
-      "daily_pct": 1.3,
-      "mtd_pct": 4.21,
-      "ytd_pct": -12.0,
+      "close": 3783.300048828125,
+      "daily_pct": 0.33,
+      "mtd_pct": 3.21,
+      "ytd_pct": -12.85,
       "closing_date": "2026-12-04"
     },
     {
       "name": "白銀 (USD/oz)",
-      "close": 46.5,
-      "daily_pct": 1.25,
-      "mtd_pct": 8.35,
-      "ytd_pct": -33.7,
+      "close": 45.68299865722656,
+      "daily_pct": -0.53,
+      "mtd_pct": 6.44,
+      "ytd_pct": -34.86,
       "closing_date": "2026-12-04"
     },
     {
       "name": "WTI 原油 (USD/bbl)",
-      "close": 83.06999969482422,
-      "daily_pct": -1.53,
-      "mtd_pct": 0.81,
-      "ytd_pct": 44.67,
+      "close": 83.1500015258789,
+      "daily_pct": -1.43,
+      "mtd_pct": 0.91,
+      "ytd_pct": 44.81,
       "closing_date": "2026-12-04"
     },
     {
       "name": "布蘭特原油 (USD/bbl)",
-      "close": 91.44000244140625,
-      "daily_pct": -1.61,
-      "mtd_pct": -4.41,
-      "ytd_pct": 50.27,
+      "close": 91.62999725341797,
+      "daily_pct": -1.41,
+      "mtd_pct": -4.21,
+      "ytd_pct": 50.58,
       "closing_date": "2026-12-04"
     },
     {
       "name": "比特幣 (USD)",
-      "close": 52760.890625,
-      "daily_pct": -10.37,
-      "mtd_pct": -11.38,
-      "ytd_pct": -39.71,
-      "closing_date": "2026-12-03"
+      "close": 45358.2890625,
+      "daily_pct": -14.03,
+      "mtd_pct": -23.81,
+      "ytd_pct": -48.17,
+      "closing_date": "2026-12-04"
     }
   ],
   "bond_etfs": [
@@ -394,8 +394,8 @@
     "yield_curve_10y2y": 0.16,
     "yield_curve_10y2y_bps": 16,
     "curve_shape": "正斜率",
-    "dxy": 104.94499969482422,
-    "dxy_daily_pct": -0.09,
+    "dxy": 104.9000015258789,
+    "dxy_daily_pct": -0.13,
     "closing_date": "2026-12-04"
   },
   "fedwatch": [
