@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:26:13+08:00",
+  "generated_at": "2026-12-06T01:15:40+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -17,20 +17,6 @@
       "error": null
     },
     {
-      "symbol": "IBIT",
-      "name_zh": "iShares Bitcoin Trust ETF",
-      "kind": "US",
-      "price": 27.55,
-      "change_pct": -7.15,
-      "mtd_pct": -16.31,
-      "ytd_pct": -44.51,
-      "market_date": "2026-12-04",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=IBIT.US",
-      "error": null
-    },
-    {
       "symbol": "MSTR",
       "name_zh": "MicroStrategy",
       "kind": "US",
@@ -42,62 +28,6 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=MSTR.US",
-      "error": null
-    },
-    {
-      "symbol": "STRC",
-      "name_zh": "Strategy Inc - Variable Rate Se",
-      "kind": "US",
-      "price": 87.06,
-      "change_pct": -7.33,
-      "mtd_pct": -11.11,
-      "ytd_pct": -11.88,
-      "market_date": "2026-12-04",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=STRC.US",
-      "error": null
-    },
-    {
-      "symbol": "COWZ",
-      "name_zh": "Pacer US Cash Cows 100 ETF",
-      "kind": "US",
-      "price": 70.02,
-      "change_pct": 0.42,
-      "mtd_pct": 1.42,
-      "ytd_pct": 16.37,
-      "market_date": "2026-12-04",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=COWZ.US",
-      "error": null
-    },
-    {
-      "symbol": "COIN",
-      "name_zh": "Coinbase",
-      "kind": "US",
-      "price": 91.32,
-      "change_pct": -6.22,
-      "mtd_pct": -12.12,
-      "ytd_pct": -59.62,
-      "market_date": "2026-12-04",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=COIN.US",
-      "error": null
-    },
-    {
-      "symbol": "HII",
-      "name_zh": "Huntington Ingalls Industries,",
-      "kind": "US",
-      "price": 315.12,
-      "change_pct": 1.3,
-      "mtd_pct": 3.53,
-      "ytd_pct": -7.34,
-      "market_date": "2026-12-04",
-      "per": 16.7237,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=HII.US",
       "error": null
     },
     {
@@ -115,6 +45,62 @@
       "error": null
     },
     {
+      "symbol": "IBIT",
+      "name_zh": "iShares Bitcoin Trust ETF",
+      "kind": "US",
+      "price": 27.55,
+      "change_pct": -7.15,
+      "mtd_pct": -16.31,
+      "ytd_pct": -44.51,
+      "market_date": "2026-12-04",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=IBIT.US",
+      "error": null
+    },
+    {
+      "symbol": "STRC",
+      "name_zh": "Strategy Inc - Variable Rate Se",
+      "kind": "US",
+      "price": 87.06,
+      "change_pct": -7.33,
+      "mtd_pct": -11.11,
+      "ytd_pct": -11.88,
+      "market_date": "2026-12-04",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=STRC.US",
+      "error": null
+    },
+    {
+      "symbol": "COIN",
+      "name_zh": "Coinbase",
+      "kind": "US",
+      "price": 91.32,
+      "change_pct": -6.22,
+      "mtd_pct": -12.12,
+      "ytd_pct": -59.62,
+      "market_date": "2026-12-04",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=COIN.US",
+      "error": null
+    },
+    {
+      "symbol": "LNG",
+      "name_zh": "Cheniere Energy",
+      "kind": "US",
+      "price": 324.61,
+      "change_pct": 0.34,
+      "mtd_pct": 4.32,
+      "ytd_pct": 66.99,
+      "market_date": "2026-12-04",
+      "per": 21.5651,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=LNG.US",
+      "error": null
+    },
+    {
       "symbol": "FBTC",
       "name_zh": "Fidelity Wise Origin Bitcoin Fu",
       "kind": "US",
@@ -129,17 +115,31 @@
       "error": null
     },
     {
-      "symbol": "SBIT",
-      "name_zh": "ProShares UltraShort Bitcoin ET",
+      "symbol": "ETHA",
+      "name_zh": "iShares Ethereum Trust ETF",
       "kind": "US",
-      "price": 79.6,
-      "change_pct": 14.6,
-      "mtd_pct": 34.6,
-      "ytd_pct": 81.24,
+      "price": 34.71,
+      "change_pct": -4.77,
+      "mtd_pct": -5.7,
+      "ytd_pct": -48.42,
       "market_date": "2026-12-04",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SBIT.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ETHA.US",
+      "error": null
+    },
+    {
+      "symbol": "BITX",
+      "name_zh": "2x Bitcoin ETF",
+      "kind": "US",
+      "price": 6.16,
+      "change_pct": -14.44,
+      "mtd_pct": -31.78,
+      "ytd_pct": -77.79,
+      "market_date": "2026-12-04",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BITX.US",
       "error": null
     },
     {
