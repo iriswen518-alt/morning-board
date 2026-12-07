@@ -4,38 +4,38 @@
     {
       "name": "S&P 500",
       "name_zh": null,
-      "close": 7297.06982421875,
-      "daily_pct": -1.47,
+      "close": 7222.5400390625,
+      "daily_pct": -1.02,
       "mtd_pct": -0.65,
       "ytd_pct": 6.6,
-      "closing_date": "2026-12-04"
+      "closing_date": "2026-12-07"
     },
     {
       "name": "Nasdaq Composite",
       "name_zh": null,
-      "close": 24186.779296875,
-      "daily_pct": -2.37,
+      "close": 23826.03515625,
+      "daily_pct": -1.49,
       "mtd_pct": -1.19,
       "ytd_pct": 4.07,
-      "closing_date": "2026-12-04"
+      "closing_date": "2026-12-07"
     },
     {
       "name": "Dow Jones",
       "name_zh": null,
-      "close": 50760.7890625,
-      "daily_pct": -0.77,
+      "close": 50420.609375,
+      "daily_pct": -0.67,
       "mtd_pct": -0.12,
       "ytd_pct": 5.61,
-      "closing_date": "2026-12-04"
+      "closing_date": "2026-12-07"
     },
     {
       "name": "PHLX Semiconductor",
       "name_zh": null,
-      "close": 9362.48046875,
-      "daily_pct": -6.4,
+      "close": 8991.845703125,
+      "daily_pct": -3.96,
       "mtd_pct": -0.81,
       "ytd_pct": 32.18,
-      "closing_date": "2026-12-04"
+      "closing_date": "2026-12-07"
     },
     {
       "name": "Euro Stoxx 50",
@@ -175,11 +175,11 @@
     },
     {
       "name": "US 2-Year",
-      "yield_pct": 4.86,
-      "daily_bps": 0.0,
-      "mtd_bps": 12.0,
-      "ytd_bps": 139.0,
-      "closing_date": "2026-12-03"
+      "yield_pct": 4.79,
+      "daily_bps": -7.0,
+      "mtd_bps": 5.0,
+      "ytd_bps": 132.0,
+      "closing_date": "2026-12-04"
     },
     {
       "name": "Germany 10-Year",
@@ -219,8 +219,8 @@
       "name": "DXY 美元指數",
       "close": 104.9000015258789,
       "daily_pct": -0.13,
-      "mtd_pct": 0.24,
-      "ytd_pct": 6.47,
+      "mtd_pct": 0.26,
+      "ytd_pct": 6.5,
       "closing_date": "2026-12-04"
     },
     {
@@ -389,10 +389,10 @@
     }
   ],
   "rate_outlook": {
-    "us2y": 4.86,
+    "us2y": 4.79,
     "us10y": 5.02,
-    "yield_curve_10y2y": 0.16,
-    "yield_curve_10y2y_bps": 16,
+    "yield_curve_10y2y": 0.23,
+    "yield_curve_10y2y_bps": 23,
     "curve_shape": "正斜率",
     "dxy": 104.9000015258789,
     "dxy_daily_pct": -0.13,
@@ -409,5 +409,5 @@
       "is_reference": true
     }
   ],
-  "summary": "12/7 Nifty 50 +0.87%、12/7 Hang Seng 恆生 +0.36%、12/7 FTSE 100 +0.01% 領漲；12/4 PHLX Semiconductor -6.40%、12/7 OTC 櫃買加權 -5.59% 走弱。"
+  "summary": "12/7 Nifty 50 +0.87%、12/7 Hang Seng 恆生 +0.36%、12/7 FTSE 100 +0.01% 領漲；12/7 OTC 櫃買加權 -5.59%、12/7 TAIEX 加權指數 -4.71% 走弱。"
 }
