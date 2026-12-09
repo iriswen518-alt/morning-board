@@ -1,7 +1,98 @@
 {
-  "news_date": "2026-12-09",
+  "news_date": "2026-12-10",
   "tldr": [
-    "本日部分新聞來源暫時無法取得，今日內容有限；可確認的當日項目將於取得後補上。"
+    "台股12月9日收38,633.29點、跌343.5點(-0.88%)，量縮、權值電子股領跌。",
+    "台積電因輝達稱正檢視部分在台晶片出貨而下挫約4%，股價已自10月高點回落約26%。",
+    "金管會將資安列為2027年金檢首要項目（累計61件重大通報），並要求保險公會一個月內提出簡訊OTP退場計畫。"
   ],
-  "sections": []
+  "sections": [
+    {
+      "section": "Taiwan Equities",
+      "section_zh": "股市行情",
+      "items": [
+        {
+          "title_zh": "台股量縮收跌344點，權值電子股領跌",
+          "title_en": "Taiwan stocks close down 344 points as chip heavyweights retreat",
+          "summary_zh": "12月9日加權指數收38,633.29點，跌343.52點、跌幅0.88%，成交量縮減，賣壓集中於大型電子股。台積電跌10元收2,120元、聯發科跌約4.5%，指數連續走弱，反映投資人在美股重要事件前續減碼AI晶片部位。",
+          "summary_en": "The TAIEX ended Dec. 9 at 38,633.29, down 343.52 points (-0.88%) on reduced turnover, with selling concentrated in large-cap tech. TSMC slipped NT$10 to NT$2,120 and MediaTek dropped about 4.5%. The pullback extended a run of soft sessions as investors pared AI-chip exposure ahead of key U.S. catalysts.",
+          "source_name": "ETtoday財經",
+          "source_url": "https://finance.ettoday.net/news/3285937"
+        },
+        {
+          "title_zh": "台積電週四除息，預估蒸發大盤約55點",
+          "title_en": "TSMC ex-dividend Thursday to shave about 55 points off the index",
+          "summary_zh": "台積電12月10日除息，單日預估蒸發加權指數約55.53點，為盤面再添技術性下壓。由於權值占比高，市場聚焦台積電能否快速填息，將是左右指數短線方向的關鍵訊號。",
+          "summary_en": "TSMC trades ex-dividend on Dec. 10, an event set to subtract roughly 55 points from the TAIEX and add a technical drag on top of the day's decline. Market attention turns to whether the chipmaker can quickly fill the dividend gap, a key signal for near-term index direction given its heavy weighting.",
+          "source_name": "LIFE生活網",
+          "source_url": "https://life.tw/stock"
+        }
+      ]
+    },
+    {
+      "section": "Industry",
+      "section_zh": "產業動態",
+      "items": [
+        {
+          "title_zh": "輝達檢視在台晶片出貨，台積電挫跌約4%",
+          "title_en": "TSMC falls about 4% after Nvidia reviews Taiwan chip shipments",
+          "summary_zh": "輝達表示正檢視部分在台灣的晶片出貨，台積電股價應聲下跌約4%，分析師警告台灣恐處於供應鏈風險的「風暴核心」。在AI晶片賣壓下，台積電自10月初高點已回落約26%，但法人認為其基本面展望並未改變。",
+          "summary_en": "TSMC shares dropped roughly 4% after Nvidia said it is reviewing some chip shipments in Taiwan, with a Saxo Markets strategist warning Taiwan is \"in the firing line\" of broader supply-chain risk. The stock is now down about 26% from its early-October high amid an AI-chip selloff, though analysts say TSMC's fundamental outlook is unchanged.",
+          "source_name": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-falls-4-nvidia-taiwan-151949339.html"
+        },
+        {
+          "title_zh": "花旗重申看多台積電，目標價上看4,000元",
+          "title_en": "Citi reiterates bullish TSMC call with NT$4,000 target",
+          "summary_zh": "花旗給予台積電目標價新台幣4,000元，認為其資本支出不會下滑，預估2027年資本支出達800~850億美元。花旗同時提醒短線風險，包括晶片市況轉弱、海外新廠量產推升折舊，以及新台幣升值壓力。台積電11月營收預計12月10日前後公布。",
+          "summary_en": "Citi set a price target of NT$4,000 on TSMC, arguing its capital spending will not decline and projecting 2027 capex of US$80–85 billion. The broker nonetheless flagged near-term risks from a softer chip market, higher depreciation as overseas fabs ramp, and a strong Taiwan dollar. TSMC's November sales are due around Dec. 10.",
+          "source_name": "ad-hoc-news",
+          "source_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/tsmc-aktie-citi-setzt-kursziel-auf-4-000-taiwan-dollar/70660602"
+        }
+      ]
+    },
+    {
+      "section": "Financial Sector",
+      "section_zh": "金融業",
+      "items": [
+        {
+          "title_zh": "金管會把資安列為2027年金檢首要項目",
+          "title_en": "FSC makes cybersecurity its top 2027 examination priority",
+          "summary_zh": "金管會12月8日公布明年（116年度）金融檢查重點，將資訊安全列為首要項目，並對銀行、保險、證券、電子支付等業者開出111項查核清單。此外首度增列「槓桿與信用風險」為檢查主軸，涵蓋銀行、證券、票券及壽險四大業別。",
+          "summary_en": "On Dec. 8 the Financial Supervisory Commission unveiled its 2027 examination focus, naming information security the leading item and issuing a checklist of 111 points covering banks, insurers, securities firms and e-payment operators. For the first time it also added \"leverage and credit risk\" as a review theme spanning banks, securities, bills-finance and life insurers.",
+          "source_name": "中央廣播電臺",
+          "source_url": "https://www.rti.org.tw/news?uid=3&pid=1056285"
+        },
+        {
+          "title_zh": "資安事件連環爆，金管會要求簡訊OTP退場",
+          "title_en": "Regulator orders SMS OTP phase-out after wave of security breaches",
+          "summary_zh": "自10月以來金融業累計通報61件重大偶發資安事件，含銀行損失逾4,443萬元、某壽險逾54萬筆個資外洩。金管會主委彭金隆12月9日在立法院表示，已發函請保險公會一個月內回報OTP退場計畫，網銀與行動銀行非約定轉帳的簡訊OTP將自2027年第1季起逐步退場。",
+          "summary_en": "Following 61 major incident reports since October—including bank losses topping NT$44.4 million and a leak of over 540,000 customer records at a life insurer—FSC chairman Peng Chin-lung told the legislature on Dec. 9 that insurers must submit an OTP phase-out plan within a month. SMS one-time passwords for non-designated online and mobile transfers are to be retired from the first quarter of 2027.",
+          "source_name": "聯合新聞網",
+          "source_url": "https://udn.com/news/story/7240/9929242"
+        }
+      ]
+    },
+    {
+      "section": "Wealth Management",
+      "section_zh": "財富管理",
+      "items": [
+        {
+          "title_zh": "金管會出手擠壓壽險資本泡沫，首波鎖定健康險",
+          "title_en": "FSC moves to squeeze excess capital in life insurers, starting with health cover",
+          "summary_zh": "金管會釋出整頓壽險業資本「泡沫」的訊號，首波鎖定健康險。彭金隆12月9日透露的這項檢討，可能牽動相關保單的定價與責任準備金，而這類保障型與傳承規劃常見的商品，正是高資產客戶資產配置的一環，後續走向值得關注。",
+          "summary_en": "Regulators signalled a push to wring out what they see as capital \"bubbles\" in the life-insurance sector, with health insurance the first target. The review, flagged by chairman Peng Chin-lung on Dec. 9, could reshape product pricing and reserving for policies that high-net-worth clients often use in protection and succession planning.",
+          "source_name": "聯合新聞網",
+          "source_url": "https://udn.com/news/story/7239/9928170"
+        },
+        {
+          "title_zh": "台灣高資產財管規模突破2兆元，ETF推升市場動能",
+          "title_en": "Taiwan's high-net-worth wealth pool tops NT$2 trillion as ETFs swell",
+          "summary_zh": "產業統計顯示，銀行高資產財富管理規模已突破新台幣2兆元，國內ETF規模攀升至約7.4兆元，資產逾1億元的高資產人數約達11.8萬人。債券、台股與海外股票、ETF及保險，仍是高資產客群的核心配置工具。",
+          "summary_en": "Industry data show banks' high-net-worth wealth-management assets have surpassed NT$2 trillion while domestic ETF assets have climbed to around NT$7.4 trillion, with the number of residents holding assets above NT$100 million reaching roughly 118,000. Bonds, Taiwan and overseas equities, ETFs and insurance remain the core allocations for affluent clients.",
+          "source_name": "Yahoo股市",
+          "source_url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%88%B0%E5%BA%95%E5%A4%9A%E6%9C%89%E9%8C%A2-etf%E8%A6%8F%E6%A8%A1%E8%A1%9D%E4%B8%8A7-4%E5%85%86-%E5%85%A8%E5%8F%B0%E5%84%84%E5%85%83%E5%AF%8C%E8%B1%AA%E9%AB%98%E9%81%9411-8%E8%90%AC%E4%BA%BA-090300307.html"
+        }
+      ]
+    }
+  ]
 }
