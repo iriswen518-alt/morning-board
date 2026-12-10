@@ -1,54 +1,32 @@
 {
-  "news_date": "2026-12-10",
+  "news_date": "2026-12-11",
   "tldr": [
-    "台股12月9日收38,633.29點、跌343.5點(-0.88%)，量縮、權值電子股領跌。",
-    "台積電因輝達稱正檢視部分在台晶片出貨而下挫約4%，股價已自10月高點回落約26%。",
-    "金管會將資安列為2027年金檢首要項目（累計61件重大通報），並要求保險公會一個月內提出簡訊OTP退場計畫。",
-    "美國聯準會升息1碼至4.00%~4.25%並示意2027年續升息，美股因半導體走強抵銷鷹派氣氛而收盤互有漲跌。",
-    "財政部調升2027年遺產稅免稅額至1,492萬元、贈與稅免稅額至273萬元；主計總處並將2026年經濟成長率上修至13.28%，創近半世紀新高。"
+    "> 提醒：本日部分內容為近期（非當日）財經要點，當日即時行情請以官方收盤資料為準。",
+    "台積電AI動能延續，2026全年美元營收估大幅成長，續為台股電子族群焦點。",
+    "金管會持續強化監理，預告穩定幣發行許可辦法，並推進再保險與洗錢防制相關修正。",
+    "高資產財富管理持續擴張，業務規模年增逾五成，客群財富估年增約一成。"
   ],
   "sections": [
-    {
-      "section": "Taiwan Equities",
-      "section_zh": "股市行情",
-      "items": [
-        {
-          "title_zh": "台股量縮收跌344點，權值電子股領跌",
-          "title_en": "Taiwan stocks close down 344 points as chip heavyweights retreat",
-          "summary_zh": "12月9日加權指數收38,633.29點，跌343.52點、跌幅0.88%，成交量縮減，賣壓集中於大型電子股。台積電跌10元收2,120元、聯發科跌約4.5%，指數連續走弱，反映投資人在美股重要事件前續減碼AI晶片部位。",
-          "summary_en": "The TAIEX ended Dec. 9 at 38,633.29, down 343.52 points (-0.88%) on reduced turnover, with selling concentrated in large-cap tech. TSMC slipped NT$10 to NT$2,120 and MediaTek dropped about 4.5%. The pullback extended a run of soft sessions as investors pared AI-chip exposure ahead of key U.S. catalysts.",
-          "source_name": "ETtoday財經",
-          "source_url": "https://finance.ettoday.net/news/3285937"
-        },
-        {
-          "title_zh": "台積電週四除息，預估蒸發大盤約55點",
-          "title_en": "TSMC ex-dividend Thursday to shave about 55 points off the index",
-          "summary_zh": "台積電12月10日除息，單日預估蒸發加權指數約55.53點，為盤面再添技術性下壓。由於權值占比高，市場聚焦台積電能否快速填息，將是左右指數短線方向的關鍵訊號。",
-          "summary_en": "TSMC trades ex-dividend on Dec. 10, an event set to subtract roughly 55 points from the TAIEX and add a technical drag on top of the day's decline. Market attention turns to whether the chipmaker can quickly fill the dividend gap, a key signal for near-term index direction given its heavy weighting.",
-          "source_name": "LIFE生活網",
-          "source_url": "https://life.tw/stock"
-        }
-      ]
-    },
     {
       "section": "Industry",
       "section_zh": "產業動態",
       "items": [
         {
-          "title_zh": "輝達檢視在台晶片出貨，台積電挫跌約4%",
-          "title_en": "TSMC falls about 4% after Nvidia reviews Taiwan chip shipments",
-          "summary_zh": "輝達表示正檢視部分在台灣的晶片出貨，台積電股價應聲下跌約4%，分析師警告台灣恐處於供應鏈風險的「風暴核心」。在AI晶片賣壓下，台積電自10月初高點已回落約26%，但法人認為其基本面展望並未改變。",
-          "summary_en": "TSMC shares dropped roughly 4% after Nvidia said it is reviewing some chip shipments in Taiwan, with a Saxo Markets strategist warning Taiwan is \"in the firing line\" of broader supply-chain risk. The stock is now down about 26% from its early-October high amid an AI-chip selloff, though analysts say TSMC's fundamental outlook is unchanged.",
-          "source_name": "Yahoo Finance",
-          "source_url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-falls-4-nvidia-taiwan-151949339.html"
+          "title_zh": "台積電2026全年營收估增約44%，N2製程加速放量（2026-10-15）",
+          "title_en": "TSMC on track for ~44% full-year 2026 revenue growth as N2 ramps (2026-10-15)",
+          "summary_zh": "台積電釋出的全年美元營收年增率上看約44%，主要由AI加速器與高效能運算需求推動。N2（2奈米）製程已於2025年底進入量產，N2家族產能預計2027年前倍增，A14規劃2027年風險試產、2028年量產。此一藍圖支撐公司持續高資本支出與全球擴廠，對台股電子權值與半導體供應鏈後市具指標意義。",
+          "summary_en": "TSMC's management guided full-year 2026 US-dollar revenue growth of roughly 44%, driven by AI accelerator and high-performance-computing demand. Its N2 (2nm) node entered high-volume manufacturing in late 2025, with N2-family capacity set to more than double through 2027, while A14 is slated for 2027 risk production and 2028 mass production. The roadmap underpins continued capex and global fab build-out.",
+          "source_name": "科技新報",
+          "source_url": "https://finance.technews.tw/2026/10/15/tsmcs-revenue-growth-rate-for-the-full-year-of-2026-is-expected-to-reach-approximately-44/",
+          "published": "2026-10-15"
         },
         {
-          "title_zh": "花旗重申看多台積電，目標價上看4,000元",
-          "title_en": "Citi reiterates bullish TSMC call with NT$4,000 target",
-          "summary_zh": "花旗給予台積電目標價新台幣4,000元，認為其資本支出不會下滑，預估2027年資本支出達800~850億美元。花旗同時提醒短線風險，包括晶片市況轉弱、海外新廠量產推升折舊，以及新台幣升值壓力。台積電11月營收預計12月10日前後公布。",
-          "summary_en": "Citi set a price target of NT$4,000 on TSMC, arguing its capital spending will not decline and projecting 2027 capex of US$80–85 billion. The broker nonetheless flagged near-term risks from a softer chip market, higher depreciation as overseas fabs ramp, and a strong Taiwan dollar. TSMC's November sales are due around Dec. 10.",
-          "source_name": "ad-hoc-news",
-          "source_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/tsmc-aktie-citi-setzt-kursziel-auf-4-000-taiwan-dollar/70660602"
+          "title_zh": "台積電魏哲家：AI需求是最大成長引擎，2026美元營收拚年增逾30%（2026-06）",
+          "title_en": "TSMC chair: AI demand is biggest growth engine, 2026 USD revenue to rise over 30% (2026-06)",
+          "summary_zh": "台積電董事長魏哲家於6月股東會重申，AI需求仍是公司最大成長引擎，2026年以美元計營收可望維持逾30%年增。他指出全球約有20座晶圓廠同步推進，涵蓋台灣先進製程與先進封裝廠及海外廠區。此番談話強化市場對AI帶動資本支出與先進製程需求延續的預期，為台股半導體族群中長線提供支撐。",
+          "summary_en": "At its June shareholder meeting, TSMC chairman C.C. Wei reiterated that AI demand remains the company's largest growth driver and that 2026 US-dollar revenue should still grow more than 30%. He pointed to roughly 20 fabs in progress worldwide, including advanced-node and advanced-packaging plants in Taiwan and overseas sites, reinforcing expectations for sustained AI-led capital spending.",
+          "source_name": "聯合新聞網",
+          "source_url": "https://udn.com/news/story/7253/9544896"
         }
       ]
     },
@@ -57,20 +35,21 @@
       "section_zh": "金融業",
       "items": [
         {
-          "title_zh": "金管會把資安列為2027年金檢首要項目",
-          "title_en": "FSC makes cybersecurity its top 2027 examination priority",
-          "summary_zh": "金管會12月8日公布明年（116年度）金融檢查重點，將資訊安全列為首要項目，並對銀行、保險、證券、電子支付等業者開出111項查核清單。此外首度增列「槓桿與信用風險」為檢查主軸，涵蓋銀行、證券、票券及壽險四大業別。",
-          "summary_en": "On Dec. 8 the Financial Supervisory Commission unveiled its 2027 examination focus, naming information security the leading item and issuing a checklist of 111 points covering banks, insurers, securities firms and e-payment operators. For the first time it also added \"leverage and credit risk\" as a review theme spanning banks, securities, bills-finance and life insurers.",
-          "source_name": "中央廣播電臺",
-          "source_url": "https://www.rti.org.tw/news?uid=3&pid=1056285"
+          "title_zh": "金管會預告「穩定幣發行許可及管理辦法」草案（2026-11）",
+          "title_en": "Taiwan's FSC previews stablecoin issuance and management rules (2026-11)",
+          "summary_zh": "金管會公布穩定幣發行許可及管理辦法草案對外預告，為穩定幣發行人建立許可（牌照）制度，明確發行資格與準備金、管理要求。此舉將數位資產支付工具納入正式監理框架，是台灣逐步完善虛擬資產法制的重要一步，對銀行、支付與加密服務業者的業務布局具指標意義，後續正式規定上路時程與門檻為市場關注焦點。",
+          "summary_en": "Taiwan's Financial Supervisory Commission released a draft set of regulations governing the permission and administration of stablecoin issuance for public comment, setting out a licensing regime for issuers. The move aims to bring digital-asset payment instruments under a formal supervisory framework, clarifying issuer eligibility and reserve and management requirements as the island builds out its virtual-asset rulebook.",
+          "source_name": "金管會",
+          "source_url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2"
         },
         {
-          "title_zh": "資安事件連環爆，金管會要求簡訊OTP退場",
-          "title_en": "Regulator orders SMS OTP phase-out after wave of security breaches",
-          "summary_zh": "自10月以來金融業累計通報61件重大偶發資安事件，含銀行損失逾4,443萬元、某壽險逾54萬筆個資外洩。金管會主委彭金隆12月9日在立法院表示，已發函請保險公會一個月內回報OTP退場計畫，網銀與行動銀行非約定轉帳的簡訊OTP將自2027年第1季起逐步退場。",
-          "summary_en": "Following 61 major incident reports since October—including bank losses topping NT$44.4 million and a leak of over 540,000 customer records at a life insurer—FSC chairman Peng Chin-lung told the legislature on Dec. 9 that insurers must submit an OTP phase-out plan within a month. SMS one-time passwords for non-designated online and mobile transfers are to be retired from the first quarter of 2027.",
-          "source_name": "聯合新聞網",
-          "source_url": "https://udn.com/news/story/7240/9929242"
+          "title_zh": "金管會推進專業再保險財業管理辦法與洗錢防制修正（2026-11-10）",
+          "title_en": "FSC advances reinsurer rules and AML amendments (2026-11-10)",
+          "summary_zh": "金管會保險局預告「專業再保險業財務業務管理辦法」，銀行局則推動金融機構洗錢防制相關規定修正，並公布信用卡、現金卡及電子支付機構最新業務統計。整體顯示監理機關在審慎監理與防制洗錢兩方面持續加嚴，對再保險業資本與財務要求，以及銀行與支付業者的法遵成本與風控機制將產生實質影響。",
+          "summary_en": "The FSC's Insurance Bureau pre-announced regulations governing the financial and business operations of professional reinsurance enterprises, while the Banking Bureau moved on amendments to anti-money-laundering rules for financial institutions and reported the latest credit-card, cash-card and e-payment statistics. The package reflects continued tightening of prudential and AML oversight across Taiwan's financial sector.",
+          "source_name": "金管會",
+          "source_url": "https://www.fsc.gov.tw/ch/home.jsp?aplistid=125&id=96",
+          "published": "2026-11-10"
         }
       ]
     },
@@ -79,127 +58,20 @@
       "section_zh": "財富管理",
       "items": [
         {
-          "title_zh": "金管會出手擠壓壽險資本泡沫，首波鎖定健康險",
-          "title_en": "FSC moves to squeeze excess capital in life insurers, starting with health cover",
-          "summary_zh": "金管會釋出整頓壽險業資本「泡沫」的訊號，首波鎖定健康險。彭金隆12月9日透露的這項檢討，可能牽動相關保單的定價與責任準備金，而這類保障型與傳承規劃常見的商品，正是高資產客戶資產配置的一環，後續走向值得關注。",
-          "summary_en": "Regulators signalled a push to wring out what they see as capital \"bubbles\" in the life-insurance sector, with health insurance the first target. The review, flagged by chairman Peng Chin-lung on Dec. 9, could reshape product pricing and reserving for policies that high-net-worth clients often use in protection and succession planning.",
-          "source_name": "聯合新聞網",
-          "source_url": "https://udn.com/news/story/7239/9928170"
+          "title_zh": "台灣高資產財管AUM達2.08兆元、年增50.6%（統計至2025-11）",
+          "title_en": "Taiwan high-asset wealth-management AUM hits NT$2.08 trillion, up 50.6% (as of 2025-11)",
+          "summary_zh": "金管會高資產財富管理業務規模（AUM）達約新台幣2兆767億元，年成長50.63%（統計至2025年11月底）。在政府推動亞洲資產管理中心政策下，高資產與類私人銀行業務加速開放，銀行積極布局家族辦公室與私人銀行服務。此趨勢反映台灣高資產客群對跨境配置與專業財管需求攀升，為金融業財管手續費收入重要成長動能。",
+          "summary_en": "Assets under management in Taiwan's high-net-worth wealth-management scheme reached about NT$2.0767 trillion, a 50.63% year-on-year jump (data to end-November 2025), as the regulator's Asian asset-management-hub push opened up private-banking-style business. Banks are expanding family-office and private-banking services for ultra-wealthy clients, lifting fee income momentum.",
+          "source_name": "經濟日報",
+          "source_url": "https://money.udn.com/money/story/5613/9199813"
         },
         {
-          "title_zh": "台灣高資產財管規模突破2兆元，ETF推升市場動能",
-          "title_en": "Taiwan's high-net-worth wealth pool tops NT$2 trillion as ETFs swell",
-          "summary_zh": "產業統計顯示，銀行高資產財富管理規模已突破新台幣2兆元，國內ETF規模攀升至約7.4兆元，資產逾1億元的高資產人數約達11.8萬人。債券、台股與海外股票、ETF及保險，仍是高資產客群的核心配置工具。",
-          "summary_en": "Industry data show banks' high-net-worth wealth-management assets have surpassed NT$2 trillion while domestic ETF assets have climbed to around NT$7.4 trillion, with the number of residents holding assets above NT$100 million reaching roughly 118,000. Bonds, Taiwan and overseas equities, ETFs and insurance remain the core allocations for affluent clients.",
-          "source_name": "Yahoo股市",
-          "source_url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%88%B0%E5%BA%95%E5%A4%9A%E6%9C%89%E9%8C%A2-etf%E8%A6%8F%E6%A8%A1%E8%A1%9D%E4%B8%8A7-4%E5%85%86-%E5%85%A8%E5%8F%B0%E5%84%84%E5%85%83%E5%AF%8C%E8%B1%AA%E9%AB%98%E9%81%9411-8%E8%90%AC%E4%BA%BA-090300307.html"
-        }
-      ]
-    },
-    {
-      "section": "Tax & Regulations",
-      "section_zh": "稅務法規",
-      "items": [
-        {
-          "title_zh": "2027年遺產稅、贈與稅免稅額調升",
-          "title_en": "Estate and gift tax exemptions raised for 2027",
-          "summary_zh": "財政部12月1日公告，2027年發生的繼承或贈與案件，遺產稅免稅額調升至1,492萬元（增159萬元）、贈與稅免稅額調升至273萬元（增29萬元）。因消費者物價指數較上次調整累計上漲11.91%、達10%調整門檻而啟動；各項扣除額與課稅級距則維持不變。",
-          "summary_en": "The Ministry of Finance announced on Dec. 1 that, for inheritances and gifts occurring in 2027, the estate-tax exemption rises to NT$14.92 million (up NT$1.59 million) and the annual gift-tax exemption to NT$2.73 million (up NT$290,000). The adjustment was triggered because CPI rose 11.91% since the last change, exceeding the 10% statutory threshold; deductions and tax brackets stay unchanged.",
-          "source_name": "中央社",
-          "source_url": "https://www.cna.com.tw/news/ahel/202612010256.aspx"
-        },
-        {
-          "title_zh": "2026年每人基本生活費調高至22萬元",
-          "title_en": "2026 basic living allowance lifted to NT$220,000 per person",
-          "summary_zh": "財政部同步公告，2026年度（2027年申報）每人基本生活費調高7,000元至22萬元。此一免稅門檻提高後，預估約178萬戶受惠，為基本生活所需超過既有免稅額與扣除額的家庭減輕所得稅負擔。",
-          "summary_en": "Alongside the estate-tax change, the Finance Ministry raised the per-person basic living expense—income exempt from tax—by NT$7,000 to NT$220,000 for the 2026 tax year, filed in 2027. Officials estimate about 1.78 million households will benefit, reducing taxable income for families whose basic-living needs exceed existing exemptions and deductions.",
-          "source_name": "工商時報",
-          "source_url": "https://www.ctee.com.tw/news/20261202700099-430104"
-        }
-      ]
-    },
-    {
-      "section": "Macro & Policy",
-      "section_zh": "總經政策",
-      "items": [
-        {
-          "title_zh": "主計總處上修2026年經濟成長率至13.28%，創近半世紀新高",
-          "title_en": "Taiwan's 2026 GDP growth forecast raised to 13.28%, a near half-century high",
-          "summary_zh": "主計總處將2026年經濟成長率上修至13.28%，較8月預測增2.23個百分點，為約48年來最高，主因出口與投資遠優於預期。第4季成長率估達10.42%，若實現將是連5季雙位數成長；2027年成長率則上修至6.51%。",
-          "summary_en": "The Directorate-General of Budget, Accounting and Statistics lifted its 2026 growth estimate to 13.28%, up 2.23 points from its August projection and the highest in about 48 years, driven by far stronger-than-expected exports and investment. It pegged fourth-quarter growth at 10.42%—a fifth straight double-digit quarter if realised—and set 2027 growth at 6.51%.",
-          "source_name": "中央社",
-          "source_url": "https://www.cna.com.tw/news/afe/202611270234.aspx"
-        },
-        {
-          "title_zh": "11月CPI年增2.53%，連7個月逾警戒線",
-          "title_en": "November CPI at 2.53%, a seventh month above the alert line",
-          "summary_zh": "主計總處12月8日公布物價統計，11月CPI年增2.53%，連續7個月超過2%通膨警戒線，1至11月平均通膨率2.04%。全年2026年CPI仍預估約2.07%，2027年可望回落至1.96%；主計總處並表示，台灣通膨相較美、歐及亞洲主要國家並未明顯偏高。",
-          "summary_en": "Price data released Dec. 8 showed November CPI up 2.53% year-on-year, the seventh straight month above the 2% watch level, with average inflation for January–November at 2.04%. The agency still projects full-year 2026 CPI near 2.07%, easing to 1.96% in 2027, and argues Taiwan's inflation is not notably high versus the U.S., Europe and other major Asian economies.",
-          "source_name": "聯合新聞網",
-          "source_url": "https://udn.com/news/story/7238/9928965"
-        }
-      ]
-    },
-    {
-      "section": "Global Markets",
-      "section_zh": "國際財經",
-      "items": [
-        {
-          "title_zh": "聯準會升息1碼，美股收盤互有漲跌",
-          "title_en": "Fed hikes a quarter point; U.S. stocks end mixed",
-          "summary_zh": "據台灣媒體報導，聯準會升息1碼至4.00%~4.25%，為今年第二度升息，點陣圖顯示2027年可能再升息兩次。鷹派立場一度壓抑股市，尾盤收復跌幅後主要指數互有漲跌：道瓊跌3.63點收50,735.17點、標普500漲0.99點收7,258.07點、那斯達克漲37.27點收24,063.38點。",
-          "summary_en": "Taiwanese media reported that the Federal Reserve raised rates by 25 basis points to 4.00%–4.25%, its second hike this year, with the dot plot signalling up to two more increases in 2027. A hawkish tone briefly pressured equities before a late recovery left the major indices mixed: the Dow slipped 3.63 points to 50,735.17, the S&P 500 added 0.99 to 7,258.07 and the Nasdaq rose 37.27 to 24,063.38.",
-          "source_name": "中央社",
-          "source_url": "https://www.cna.com.tw/news/afe/202612100014.aspx"
-        },
-        {
-          "title_zh": "費城半導體指數逆勢飆3.29%，美光漲約11%",
-          "title_en": "Philadelphia semiconductor index defies hike, surging 3.29%",
-          "summary_zh": "儘管聯準會轉趨鷹派，費城半導體指數仍上漲3.29%、收9,228.14點，美光飆漲約11%，長天期美債殖利率回落與晶片需求支撐帶動尾盤反彈。半導體股的強勢，是標普500與那斯達克在升息決策後仍小幅收紅的關鍵。",
-          "summary_en": "Even as the Fed turned hawkish, the Philadelphia Semiconductor Index jumped 3.29% to 9,228.14, with Micron soaring about 11%, as falling long-dated Treasury yields and resilient chip demand drove a late rebound. The strength in semiconductors was the key reason the S&P 500 and Nasdaq managed to close marginally higher despite the rate decision.",
-          "source_name": "Yahoo股市",
-          "source_url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-fed%E9%B7%B9%E6%B4%BE%E5%8D%87%E6%81%AF-%E7%BE%8E%E8%82%A1%E5%B0%BE%E7%9B%A4%E6%94%B6%E5%BE%A9%E8%B7%8C%E5%B9%85-%E8%B2%BB%E5%8D%8A%E6%BC%A2%E9%80%BE3-%E7%BE%8E%E5%85%89%E9%A3%8611-214704560.html"
-        }
-      ]
-    },
-    {
-      "section": "International",
-      "section_zh": "國際",
-      "items": [
-        {
-          "title_zh": "聯準會升息至4%~4.25%，並示意後續仍將升息（2026-12-09）",
-          "title_en": "Fed raises rates to 4%–4.25% and signals more hikes ahead (2026-12-09)",
-          "summary_zh": "聯邦公開市場委員會升息1碼，將基準利率調升至4.00%~4.25%區間，為2026年第二次升息，預測顯示2027年可能再升息。官員表示通膨仍處高位，但並未進一步惡化。",
-          "summary_en": "The Federal Open Market Committee lifted its benchmark rate by a quarter point to a 4.00%–4.25% range, its second increase of 2026, with projections pointing to additional hikes in 2027. Officials said inflation remains elevated but has not worsened further.",
-          "source_name": "CNBC",
-          "source_url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-          "published": "2026-12-09"
-        },
-        {
-          "title_zh": "美股在消化鷹派聯準會後收盤互有漲跌（2026-12-09）",
-          "title_en": "U.S. stocks finish mixed as traders digest hawkish Fed (2026-12-09)",
-          "summary_zh": "聯準會決策及其對明年續升息的暗示公布後，美股收盤變動不大。道瓊收黑，標普500與那斯達克小幅收紅；由半導體領軍的尾盤反彈，抵銷了稍早因鷹派預測而起的跌勢。",
-          "summary_en": "Wall Street ended little changed after the Fed's decision and its signal of more rate increases next year. The Dow slipped while the S&P 500 and Nasdaq eked out small gains, as a late rebound—led by semiconductors—offset an earlier slide driven by the hawkish projections.",
-          "source_name": "Yahoo Finance",
-          "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-          "published": "2026-12-09"
-        },
-        {
-          "title_zh": "聯準會不顧就業下滑升息，無視川普降息要求（2026-12-09）",
-          "title_en": "Fed hikes despite job losses, defying Trump's calls for cuts (2026-12-09)",
-          "summary_zh": "儘管數據顯示11月就業人數減少約6,000人、前幾月數字下修、失業率約4%，聯準會仍決定升息。此舉是在川普總統強烈反對下做出，川普一直施壓官員應改為降息。",
-          "summary_en": "The Fed raised rates even as data showed employers cut about 6,000 jobs in November and prior months were revised weaker, with unemployment around 4%. The move came over strong opposition from President Trump, who has pressed officials to lower rates instead.",
-          "source_name": "The Washington Post",
-          "source_url": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-trump-demands-cuts/",
-          "published": "2026-12-09"
-        },
-        {
-          "title_zh": "標普500與那斯達克前一交易日收高（2026-12-08，最近交易日）",
-          "title_en": "S&P 500 and Nasdaq climbed in the prior session (2026-12-08, latest prior close)",
-          "summary_zh": "在聯準會會議前一個交易日，美股上揚：標普500收7,257.08點、道瓊收50,738.80點（漲318.19點、+0.63%）、那斯達克綜合指數收24,026.10點，投資人於利率決策前先行布局。",
-          "summary_en": "In the session before the Fed meeting, U.S. stocks advanced: the S&P 500 closed at 7,257.08, the Dow at 50,738.80 (up 318.19 points, +0.63%) and the Nasdaq Composite at 24,026.10, as investors positioned ahead of the rate decision.",
-          "source_name": "CNBC",
-          "source_url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          "title_zh": "高資產財富估年增約10%，偏好債券、台股、海外股與ETF（2026-01）",
+          "title_en": "High-net-worth wealth seen growing ~10% a year; bonds, equities and ETFs favored (2026-01)",
+          "summary_zh": "中信銀與BCG報告指出，台灣高資產客群財富總額預計以年均約10%穩健成長，偏好工具仍以債券、台股、海外股票及ETF為主，逾7成展現跨境配置興趣，尤其看好日本與新加坡。另玉山銀與KPMG估計，持有1億元以上資產人數由2023年約9.3萬人增至2026年約12.4萬人，顯示財管與傳承需求結構性擴張。",
+          "summary_en": "A CTBC Bank–BCG report projects Taiwan's high-net-worth clients' total wealth to grow at roughly 10% annually, with preferred instruments still bonds, Taiwan stocks, overseas equities and ETFs. Over 70% of surveyed clients show interest in cross-border allocation, favoring Japan and Singapore. Separately, Yushan and KPMG estimate individuals with NT$100m-plus assets rising from about 93,000 (2023) toward 124,000 (2026 estimate).",
+          "source_name": "旺得富",
+          "source_url": "https://wantrich.chinatimes.com/news/20260114900569-420501"
         }
       ]
     }
