@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:22:40+08:00",
+  "generated_at": "2026-12-12T07:15:04+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -31,20 +31,6 @@
       "error": null
     },
     {
-      "symbol": "DELL",
-      "name_zh": "Dell Technologies",
-      "kind": "US",
-      "price": 300.8,
-      "change_pct": -8.85,
-      "mtd_pct": -8.4,
-      "ytd_pct": 138.96,
-      "market_date": "2026-12-11",
-      "per": 13.4631,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DELL.US",
-      "error": null
-    },
-    {
       "symbol": "SHOP",
       "name_zh": "Shopify",
       "kind": "US",
@@ -73,17 +59,17 @@
       "error": null
     },
     {
-      "symbol": "NOW",
-      "name_zh": "ServiceNow",
+      "symbol": "PFG",
+      "name_zh": "Principal Financial",
       "kind": "US",
-      "price": 75.55,
-      "change_pct": -5.5,
-      "mtd_pct": -16.69,
-      "ytd_pct": -50.68,
+      "price": 89.64,
+      "change_pct": -8.63,
+      "mtd_pct": -18.5,
+      "ytd_pct": 1.62,
       "market_date": "2026-12-11",
-      "per": 57.4312,
+      "per": 10.8063,
       "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=NOW.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=PFG.US",
       "error": null
     },
     {
@@ -101,20 +87,6 @@
       "error": null
     },
     {
-      "symbol": "PFG",
-      "name_zh": "Principal Financial",
-      "kind": "US",
-      "price": 89.64,
-      "change_pct": -8.63,
-      "mtd_pct": -18.5,
-      "ytd_pct": 1.62,
-      "market_date": "2026-12-11",
-      "per": 10.8063,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=PFG.US",
-      "error": null
-    },
-    {
       "symbol": "CVX",
       "name_zh": "雪佛龍",
       "kind": "US",
@@ -126,6 +98,48 @@
       "per": 15.361,
       "per_kind": "trailing",
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=CVX.US",
+      "error": null
+    },
+    {
+      "symbol": "NOW",
+      "name_zh": "ServiceNow",
+      "kind": "US",
+      "price": 75.55,
+      "change_pct": -5.5,
+      "mtd_pct": -16.69,
+      "ytd_pct": -50.68,
+      "market_date": "2026-12-11",
+      "per": 57.4312,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=NOW.US",
+      "error": null
+    },
+    {
+      "symbol": "DELL",
+      "name_zh": "Dell Technologies",
+      "kind": "US",
+      "price": 300.8,
+      "change_pct": -8.85,
+      "mtd_pct": -8.4,
+      "ytd_pct": 138.96,
+      "market_date": "2026-12-11",
+      "per": 13.4631,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DELL.US",
+      "error": null
+    },
+    {
+      "symbol": "AGLT",
+      "name_zh": "Agility Robotics",
+      "kind": "US",
+      "price": 10.41,
+      "change_pct": 14.07,
+      "mtd_pct": 28.26,
+      "ytd_pct": null,
+      "market_date": "2026-12-11",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=AGLT.US",
       "error": null
     },
     {
@@ -157,31 +171,17 @@
       "error": null
     },
     {
-      "symbol": "GME",
-      "name_zh": "GameStop",
+      "symbol": "JETS",
+      "name_zh": "U.S. Global Jets ETF",
       "kind": "US",
-      "price": 20.8,
-      "change_pct": -17.56,
-      "mtd_pct": -18.65,
-      "ytd_pct": 3.59,
+      "price": 29.23,
+      "change_pct": 7.23,
+      "mtd_pct": 2.27,
+      "ytd_pct": 4.13,
       "market_date": "2026-12-11",
-      "per": 14.995,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=GME.US",
-      "error": null
-    },
-    {
-      "symbol": "DAL",
-      "name_zh": "Delta Air Lines",
-      "kind": "US",
-      "price": 85.58,
-      "change_pct": 6.76,
-      "mtd_pct": 2.09,
-      "ytd_pct": 23.31,
-      "market_date": "2026-12-11",
-      "per": 16.0299,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DAL.US",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=JETS.US",
       "error": null
     },
     {
@@ -199,31 +199,17 @@
       "error": null
     },
     {
-      "symbol": "AGLT",
-      "name_zh": "Agility Robotics",
+      "symbol": "DAL",
+      "name_zh": "Delta Air Lines",
       "kind": "US",
-      "price": 10.41,
-      "change_pct": 14.07,
-      "mtd_pct": 28.26,
-      "ytd_pct": null,
+      "price": 85.58,
+      "change_pct": 6.76,
+      "mtd_pct": 2.09,
+      "ytd_pct": 23.31,
       "market_date": "2026-12-11",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=AGLT.US",
-      "error": null
-    },
-    {
-      "symbol": "MSTR",
-      "name_zh": "MicroStrategy",
-      "kind": "US",
-      "price": 60.16,
-      "change_pct": -6.48,
-      "mtd_pct": -24.37,
-      "ytd_pct": -60.41,
-      "market_date": "2026-12-11",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=MSTR.US",
+      "per": 16.0299,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DAL.US",
       "error": null
     },
     {
@@ -241,31 +227,17 @@
       "error": null
     },
     {
-      "symbol": "DOW",
-      "name_zh": "Dow",
+      "symbol": "RIVN",
+      "name_zh": "Rivian",
       "kind": "US",
-      "price": 25.61,
-      "change_pct": -5.18,
-      "mtd_pct": -14.38,
-      "ytd_pct": 9.54,
+      "price": 11.98,
+      "change_pct": 8.81,
+      "mtd_pct": -2.12,
+      "ytd_pct": -39.22,
       "market_date": "2026-12-11",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DOW.US",
-      "error": null
-    },
-    {
-      "symbol": "XLE",
-      "name_zh": "State Street Energy Select Sect",
-      "kind": "US",
-      "price": 58.82,
-      "change_pct": -4.81,
-      "mtd_pct": -5.46,
-      "ytd_pct": 31.56,
-      "market_date": "2026-12-11",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=XLE.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=RIVN.US",
       "error": null
     },
     {
@@ -283,31 +255,17 @@
       "error": null
     },
     {
-      "symbol": "RIVN",
-      "name_zh": "Rivian",
+      "symbol": "DOW",
+      "name_zh": "Dow",
       "kind": "US",
-      "price": 11.98,
-      "change_pct": 8.81,
-      "mtd_pct": -2.12,
-      "ytd_pct": -39.22,
+      "price": 25.61,
+      "change_pct": -5.18,
+      "mtd_pct": -14.38,
+      "ytd_pct": 9.54,
       "market_date": "2026-12-11",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=RIVN.US",
-      "error": null
-    },
-    {
-      "symbol": "ALK",
-      "name_zh": "Alaska Air",
-      "kind": "US",
-      "price": 39.09,
-      "change_pct": 11.49,
-      "mtd_pct": 5.36,
-      "ytd_pct": -22.29,
-      "market_date": "2026-12-11",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ALK.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DOW.US",
       "error": null
     },
     {
