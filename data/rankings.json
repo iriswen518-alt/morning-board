@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:01:15+08:00",
+  "generated_at": "2026-12-12T17:01:16+08:00",
   "tw": {
     "as_of": "2026-12-12",
     "top_marketcap": [
@@ -649,6 +649,19 @@
     "as_of": "2026-12-12",
     "top_marketcap": [
       {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "price": 338.65,
+        "daily_pct": -0.81,
+        "market_cap": 4921323159552,
+        "pe": 37.711582,
+        "pe_kind": "trailing",
+        "mtd_pct": -4.34,
+        "ytd_pct": 24.57,
+        "yahoo": "AAPL",
+        "source_url": "https://finance.yahoo.com/quote/AAPL"
+      },
+      {
         "symbol": "GOOGL",
         "name": "Alphabet Inc.",
         "price": 268.85,
@@ -656,23 +669,10 @@
         "market_cap": 3305241837568,
         "pe": 14.0391655,
         "pe_kind": "trailing",
-        "mtd_pct": -7.85,
-        "ytd_pct": -13.11,
+        "mtd_pct": -8.91,
+        "ytd_pct": -14.11,
         "yahoo": "GOOGL",
         "source_url": "https://finance.yahoo.com/quote/GOOGL"
-      },
-      {
-        "symbol": "GOOG",
-        "name": "Alphabet Inc.",
-        "price": 264.8,
-        "daily_pct": -1.32,
-        "market_cap": 3255450992640,
-        "pe": 13.827676,
-        "pe_kind": "trailing",
-        "mtd_pct": -8.03,
-        "ytd_pct": -14.49,
-        "yahoo": "GOOG",
-        "source_url": "https://finance.yahoo.com/quote/GOOG"
       },
       {
         "symbol": "NVDA",
@@ -682,8 +682,8 @@
         "market_cap": 3060719943680,
         "pe": 13.6981735,
         "pe_kind": "trailing",
-        "mtd_pct": -17.69,
-        "ytd_pct": -32.67,
+        "mtd_pct": -16.4,
+        "ytd_pct": -31.62,
         "yahoo": "NVDA",
         "source_url": "https://finance.yahoo.com/quote/NVDA"
       },
@@ -695,8 +695,8 @@
         "market_cap": 2729127968768,
         "pe": 20.403395,
         "pe_kind": "trailing",
-        "mtd_pct": -3.42,
-        "ytd_pct": 8.26,
+        "mtd_pct": -2.45,
+        "ytd_pct": 9.34,
         "yahoo": "AMZN",
         "source_url": "https://finance.yahoo.com/quote/AMZN"
       },
@@ -708,7 +708,7 @@
         "market_cap": 1965994803200,
         "pe": 603.1667,
         "pe_kind": "trailing",
-        "mtd_pct": 0.94,
+        "mtd_pct": 4.96,
         "ytd_pct": null,
         "yahoo": "SPCX",
         "source_url": "https://finance.yahoo.com/quote/SPCX"
@@ -721,8 +721,8 @@
         "market_cap": 1674589372416,
         "pe": 37.679913,
         "pe_kind": "trailing",
-        "mtd_pct": -0.51,
-        "ytd_pct": -6.77,
+        "mtd_pct": 8.17,
+        "ytd_pct": 1.36,
         "yahoo": "AVGO",
         "source_url": "https://finance.yahoo.com/quote/AVGO"
       },
@@ -734,7 +734,7 @@
         "market_cap": 1625918406656,
         "pe": 252.34421,
         "pe_kind": "forward",
-        "mtd_pct": 9.16,
+        "mtd_pct": 14.27,
         "ytd_pct": null,
         "yahoo": "ANT",
         "source_url": "https://finance.yahoo.com/quote/ANT"
@@ -747,8 +747,8 @@
         "market_cap": 1380184621056,
         "pe": 383.7033,
         "pe_kind": "trailing",
-        "mtd_pct": -15.92,
-        "ytd_pct": -22.65,
+        "mtd_pct": -15.6,
+        "ytd_pct": -22.36,
         "yahoo": "TSLA",
         "source_url": "https://finance.yahoo.com/quote/TSLA"
       },
@@ -760,8 +760,8 @@
         "market_cap": 858861535232,
         "pe": 10.180949,
         "pe_kind": "trailing",
-        "mtd_pct": 2.8,
-        "ytd_pct": 148.68,
+        "mtd_pct": 9.6,
+        "ytd_pct": 165.14,
         "yahoo": "MU",
         "source_url": "https://finance.yahoo.com/quote/MU"
       },
@@ -773,8 +773,8 @@
         "market_cap": 312786485248,
         "pe": 10.818616,
         "pe_kind": "trailing",
-        "mtd_pct": -6.83,
-        "ytd_pct": -17.6,
+        "mtd_pct": -6.81,
+        "ytd_pct": -17.58,
         "yahoo": "BAC",
         "source_url": "https://finance.yahoo.com/quote/BAC"
       }
@@ -782,7 +782,7 @@
     "top_gainers": [
       {
         "symbol": "TRLN",
-        "name": "TRLN",
+        "name": "Treeline Biosciences, Inc.",
         "price": 31.01,
         "daily_pct": 16.93,
         "market_cap": 2035620480,
@@ -801,7 +801,7 @@
         "market_cap": 2521366272,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": 12.44,
+        "mtd_pct": 28.33,
         "ytd_pct": null,
         "yahoo": "AGLT",
         "source_url": "https://finance.yahoo.com/quote/AGLT"
@@ -814,8 +814,8 @@
         "market_cap": 2112929024,
         "pe": 27.853716,
         "pe_kind": "forward",
-        "mtd_pct": 1.26,
-        "ytd_pct": 70.91,
+        "mtd_pct": 15.35,
+        "ytd_pct": 94.69,
         "yahoo": "ULCC",
         "source_url": "https://finance.yahoo.com/quote/ULCC"
       },
@@ -827,8 +827,8 @@
         "market_cap": 5662331392,
         "pe": 222.96295,
         "pe_kind": "trailing",
-        "mtd_pct": 0.87,
-        "ytd_pct": -35.23,
+        "mtd_pct": 14.17,
+        "ytd_pct": -26.69,
         "yahoo": "MMYT",
         "source_url": "https://finance.yahoo.com/quote/MMYT"
       },
@@ -840,8 +840,8 @@
         "market_cap": 4408429568,
         "pe": 15.456396,
         "pe_kind": "forward",
-        "mtd_pct": -5.5,
-        "ytd_pct": -30.3,
+        "mtd_pct": 5.36,
+        "ytd_pct": -22.29,
         "yahoo": "ALK",
         "source_url": "https://finance.yahoo.com/quote/ALK"
       },
@@ -853,8 +853,8 @@
         "market_cap": 36774793216,
         "pe": 10.365385,
         "pe_kind": "trailing",
-        "mtd_pct": -4.34,
-        "ytd_pct": -8.65,
+        "mtd_pct": 5.99,
+        "ytd_pct": 1.23,
         "yahoo": "UAL",
         "source_url": "https://finance.yahoo.com/quote/UAL"
       },
@@ -866,8 +866,8 @@
         "market_cap": 2603492864,
         "pe": 34.66909,
         "pe_kind": "trailing",
-        "mtd_pct": -9.86,
-        "ytd_pct": 1.11,
+        "mtd_pct": -0.32,
+        "ytd_pct": 11.81,
         "yahoo": "ALGT",
         "source_url": "https://finance.yahoo.com/quote/ALGT"
       },
@@ -879,8 +879,8 @@
         "market_cap": 207490269184,
         "pe": 98.944786,
         "pe_kind": "trailing",
-        "mtd_pct": 6.82,
-        "ytd_pct": -9.18,
+        "mtd_pct": 17.84,
+        "ytd_pct": 0.19,
         "yahoo": "SHOP",
         "source_url": "https://finance.yahoo.com/quote/SHOP"
       },
@@ -892,8 +892,8 @@
         "market_cap": 5118184960,
         "pe": 29.822836,
         "pe_kind": "trailing",
-        "mtd_pct": -6.52,
-        "ytd_pct": 117.17,
+        "mtd_pct": 2.74,
+        "ytd_pct": 138.68,
         "yahoo": "SEZL",
         "source_url": "https://finance.yahoo.com/quote/SEZL"
       },
@@ -905,8 +905,8 @@
         "market_cap": 15279970304,
         "pe": 8.988255,
         "pe_kind": "trailing",
-        "mtd_pct": -2.26,
-        "ytd_pct": -9.66,
+        "mtd_pct": 7.31,
+        "ytd_pct": -0.81,
         "yahoo": "LTM",
         "source_url": "https://finance.yahoo.com/quote/LTM"
       }
@@ -920,8 +920,8 @@
         "market_cap": 10501610496,
         "pe": 14.344827,
         "pe_kind": "trailing",
-        "mtd_pct": -1.33,
-        "ytd_pct": 25.65,
+        "mtd_pct": -18.65,
+        "ytd_pct": 3.59,
         "yahoo": "GME",
         "source_url": "https://finance.yahoo.com/quote/GME"
       },
@@ -933,8 +933,8 @@
         "market_cap": 5117750272,
         "pe": 44.666668,
         "pe_kind": "forward",
-        "mtd_pct": -7.72,
-        "ytd_pct": -63.62,
+        "mtd_pct": -19.01,
+        "ytd_pct": -68.07,
         "yahoo": "IREN",
         "source_url": "https://finance.yahoo.com/quote/IREN"
       },
@@ -944,10 +944,10 @@
         "price": 35.19,
         "daily_pct": -11.16,
         "market_cap": 3294209792,
-        "pe": 18.919353,
+        "pe": 20.34104,
         "pe_kind": "trailing",
-        "mtd_pct": 7.26,
-        "ytd_pct": 24.21,
+        "mtd_pct": -4.71,
+        "ytd_pct": 10.35,
         "yahoo": "FIZZ",
         "source_url": "https://finance.yahoo.com/quote/FIZZ"
       },
@@ -959,8 +959,8 @@
         "market_cap": 3021137152,
         "pe": 80.731705,
         "pe_kind": "forward",
-        "mtd_pct": 16.77,
-        "ytd_pct": -50.0,
+        "mtd_pct": 4.75,
+        "ytd_pct": -55.15,
         "yahoo": "CIFR",
         "source_url": "https://finance.yahoo.com/quote/CIFR"
       },
@@ -972,8 +972,8 @@
         "market_cap": 6788589056,
         "pe": 9.371681,
         "pe_kind": "trailing",
-        "mtd_pct": -0.51,
-        "ytd_pct": 81.11,
+        "mtd_pct": -10.63,
+        "ytd_pct": 62.67,
         "yahoo": "SSL",
         "source_url": "https://finance.yahoo.com/quote/SSL"
       },
@@ -985,8 +985,8 @@
         "market_cap": 3524800512,
         "pe": 21.115555,
         "pe_kind": "forward",
-        "mtd_pct": -2.92,
-        "ytd_pct": 68.9,
+        "mtd_pct": -12.61,
+        "ytd_pct": 52.05,
         "yahoo": "PTEN",
         "source_url": "https://finance.yahoo.com/quote/PTEN"
       },
@@ -998,8 +998,8 @@
         "market_cap": 5272892928,
         "pe": 7.462347,
         "pe_kind": "trailing",
-        "mtd_pct": -4.07,
-        "ytd_pct": 11.17,
+        "mtd_pct": -13.36,
+        "ytd_pct": 0.4,
         "yahoo": "MTDR",
         "source_url": "https://finance.yahoo.com/quote/MTDR"
       },
@@ -1011,8 +1011,8 @@
         "market_cap": 3934377984,
         "pe": 8.521739,
         "pe_kind": "trailing",
-        "mtd_pct": -7.76,
-        "ytd_pct": -2.94,
+        "mtd_pct": -16.55,
+        "ytd_pct": -12.19,
         "yahoo": "MUR",
         "source_url": "https://finance.yahoo.com/quote/MUR"
       },
@@ -1024,8 +1024,8 @@
         "market_cap": 4534159872,
         "pe": 62.266666,
         "pe_kind": "trailing",
-        "mtd_pct": -6.1,
-        "ytd_pct": 23.0,
+        "mtd_pct": -15.01,
+        "ytd_pct": 11.32,
         "yahoo": "CRGY",
         "source_url": "https://finance.yahoo.com/quote/CRGY"
       },
@@ -1037,8 +1037,8 @@
         "market_cap": 2068172544,
         "pe": 4.2208686,
         "pe_kind": "forward",
-        "mtd_pct": -7.51,
-        "ytd_pct": 0.42,
+        "mtd_pct": -16.22,
+        "ytd_pct": -9.04,
         "yahoo": "NOG",
         "source_url": "https://finance.yahoo.com/quote/NOG"
       }
@@ -1052,8 +1052,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": 0.25,
-        "ytd_pct": -6.96,
+        "mtd_pct": 1.57,
+        "ytd_pct": -5.73,
         "yahoo": "XLC",
         "source_url": "https://finance.yahoo.com/quote/XLC"
       },
@@ -1065,8 +1065,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": 0.05,
-        "ytd_pct": -6.44,
+        "mtd_pct": 0.33,
+        "ytd_pct": -6.17,
         "yahoo": "TLT",
         "source_url": "https://finance.yahoo.com/quote/TLT"
       },
@@ -1078,8 +1078,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -0.87,
-        "ytd_pct": -5.8,
+        "mtd_pct": -0.65,
+        "ytd_pct": -5.59,
         "yahoo": "HYG",
         "source_url": "https://finance.yahoo.com/quote/HYG"
       },
@@ -1091,8 +1091,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": 1.8,
-        "ytd_pct": -14.68,
+        "mtd_pct": 2.6,
+        "ytd_pct": -14.01,
         "yahoo": "GLD",
         "source_url": "https://finance.yahoo.com/quote/GLD"
       },
@@ -1104,8 +1104,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -0.73,
-        "ytd_pct": 7.48,
+        "mtd_pct": -0.27,
+        "ytd_pct": 7.98,
         "yahoo": "XLRE",
         "source_url": "https://finance.yahoo.com/quote/XLRE"
       },
@@ -1117,8 +1117,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -3.88,
-        "ytd_pct": 2.98,
+        "mtd_pct": -2.67,
+        "ytd_pct": 4.27,
         "yahoo": "QQQ",
         "source_url": "https://finance.yahoo.com/quote/QQQ"
       },
@@ -1130,8 +1130,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -4.25,
-        "ytd_pct": -1.97,
+        "mtd_pct": -3.58,
+        "ytd_pct": -1.28,
         "yahoo": "VWO",
         "source_url": "https://finance.yahoo.com/quote/VWO"
       },
@@ -1143,8 +1143,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -6.65,
-        "ytd_pct": 28.25,
+        "mtd_pct": -3.02,
+        "ytd_pct": 33.24,
         "yahoo": "SOXX",
         "source_url": "https://finance.yahoo.com/quote/SOXX"
       },
@@ -1156,8 +1156,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -4.73,
-        "ytd_pct": 7.11,
+        "mtd_pct": -3.57,
+        "ytd_pct": 8.4,
         "yahoo": "XLK",
         "source_url": "https://finance.yahoo.com/quote/XLK"
       },
@@ -1169,8 +1169,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -1.75,
-        "ytd_pct": 5.43,
+        "mtd_pct": -1.7,
+        "ytd_pct": 5.47,
         "yahoo": "VEA",
         "source_url": "https://finance.yahoo.com/quote/VEA"
       }
@@ -1184,8 +1184,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": 0.25,
-        "ytd_pct": -6.96,
+        "mtd_pct": 1.57,
+        "ytd_pct": -5.73,
         "yahoo": "XLC",
         "source_url": "https://finance.yahoo.com/quote/XLC",
         "name_zh": "通訊"
@@ -1198,8 +1198,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -0.73,
-        "ytd_pct": 7.48,
+        "mtd_pct": -0.27,
+        "ytd_pct": 7.98,
         "yahoo": "XLRE",
         "source_url": "https://finance.yahoo.com/quote/XLRE",
         "name_zh": "房地產"
@@ -1212,8 +1212,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -4.73,
-        "ytd_pct": 7.11,
+        "mtd_pct": -3.57,
+        "ytd_pct": 8.4,
         "yahoo": "XLK",
         "source_url": "https://finance.yahoo.com/quote/XLK",
         "name_zh": "科技"
@@ -1226,8 +1226,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -2.0,
-        "ytd_pct": 16.05,
+        "mtd_pct": -2.09,
+        "ytd_pct": 15.93,
         "yahoo": "XLV",
         "source_url": "https://finance.yahoo.com/quote/XLV",
         "name_zh": "醫療"
@@ -1240,8 +1240,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -1.43,
-        "ytd_pct": 15.74,
+        "mtd_pct": -2.12,
+        "ytd_pct": 14.93,
         "yahoo": "XLP",
         "source_url": "https://finance.yahoo.com/quote/XLP",
         "name_zh": "必需消費"
@@ -1254,8 +1254,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -3.87,
-        "ytd_pct": -0.18,
+        "mtd_pct": -4.5,
+        "ytd_pct": -0.84,
         "yahoo": "XLF",
         "source_url": "https://finance.yahoo.com/quote/XLF",
         "name_zh": "金融"
@@ -1268,8 +1268,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -4.93,
-        "ytd_pct": -4.23,
+        "mtd_pct": -4.17,
+        "ytd_pct": -3.47,
         "yahoo": "XLY",
         "source_url": "https://finance.yahoo.com/quote/XLY",
         "name_zh": "非必需消費"
@@ -1282,8 +1282,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -2.69,
-        "ytd_pct": 4.73,
+        "mtd_pct": -2.05,
+        "ytd_pct": 5.42,
         "yahoo": "XLI",
         "source_url": "https://finance.yahoo.com/quote/XLI",
         "name_zh": "工業"
@@ -1296,8 +1296,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -4.03,
-        "ytd_pct": 9.7,
+        "mtd_pct": -3.82,
+        "ytd_pct": 9.94,
         "yahoo": "XLB",
         "source_url": "https://finance.yahoo.com/quote/XLB",
         "name_zh": "原物料"
@@ -1310,8 +1310,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -1.56,
-        "ytd_pct": 0.45,
+        "mtd_pct": -4.02,
+        "ytd_pct": -2.06,
         "yahoo": "XLU",
         "source_url": "https://finance.yahoo.com/quote/XLU",
         "name_zh": "公用事業"
@@ -1324,8 +1324,8 @@
         "market_cap": null,
         "pe": null,
         "pe_kind": null,
-        "mtd_pct": -0.69,
-        "ytd_pct": 38.2,
+        "mtd_pct": -5.46,
+        "ytd_pct": 31.56,
         "yahoo": "XLE",
         "source_url": "https://finance.yahoo.com/quote/XLE",
         "name_zh": "能源"
