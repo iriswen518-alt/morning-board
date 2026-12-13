@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:55:34+08:00",
+  "generated_at": "2026-12-14T07:48:50+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -73,6 +73,20 @@
       "error": null
     },
     {
+      "symbol": "QNT",
+      "name_zh": "Quantinuum",
+      "kind": "US",
+      "price": 50.62,
+      "change_pct": -2.18,
+      "mtd_pct": 37.0,
+      "ytd_pct": null,
+      "market_date": "2026-12-11",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=QNT.US",
+      "error": null
+    },
+    {
       "symbol": "SNDK",
       "name_zh": "Sandisk",
       "kind": "US",
@@ -87,106 +101,8 @@
       "error": null
     },
     {
-      "symbol": "BROS",
-      "name_zh": "Dutch Bros",
-      "kind": "US",
-      "price": 33.83,
-      "change_pct": 2.11,
-      "mtd_pct": -8.42,
-      "ytd_pct": -44.74,
-      "market_date": "2026-12-11",
-      "per": 57.9201,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BROS.US",
-      "error": null
-    },
-    {
-      "symbol": "NBIS",
-      "name_zh": "Nebius",
-      "kind": "US",
-      "price": 84.29,
-      "change_pct": -6.58,
-      "mtd_pct": -11.58,
-      "ytd_pct": 0.7,
-      "market_date": "2026-12-11",
-      "per": 198.3032,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=NBIS.US",
-      "error": null
-    },
-    {
-      "symbol": "VKTX",
-      "name_zh": "Viking Therapeutics",
-      "kind": "US",
-      "price": 38.15,
-      "change_pct": -5.55,
-      "mtd_pct": 17.06,
-      "ytd_pct": 8.44,
-      "market_date": "2026-12-11",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=VKTX.US",
-      "error": null
-    },
-    {
-      "symbol": "IREN",
-      "name_zh": "IREN",
-      "kind": "US",
-      "price": 12.06,
-      "change_pct": -12.23,
-      "mtd_pct": -19.01,
-      "ytd_pct": -68.07,
-      "market_date": "2026-12-11",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=IREN.US",
-      "error": null
-    },
-    {
-      "symbol": "SLS",
-      "name_zh": "SELLAS Life Sciences",
-      "kind": "US",
-      "price": 16.56,
-      "change_pct": -1.25,
-      "mtd_pct": 13.74,
-      "ytd_pct": 339.26,
-      "market_date": "2026-12-11",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SLS.US",
-      "error": null
-    },
-    {
-      "symbol": "TQQQ",
-      "name_zh": "ProShares UltraPro QQQ",
-      "kind": "US",
-      "price": 45.92,
-      "change_pct": 3.47,
-      "mtd_pct": -8.83,
-      "ytd_pct": -12.9,
-      "market_date": "2026-12-11",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=TQQQ.US",
-      "error": null
-    },
-    {
-      "symbol": "BE",
-      "name_zh": "Bloom Energy",
-      "kind": "US",
-      "price": 175.94,
-      "change_pct": -2.42,
-      "mtd_pct": -8.56,
-      "ytd_pct": 102.49,
-      "market_date": "2026-12-11",
-      "per": 100.3612,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BE.US",
-      "error": null
-    },
-    {
       "symbol": "SPY",
-      "name_zh": "SPDR S&P 500 ETF",
+      "name_zh": "State Street SPDR S&P 500 ETF T",
       "kind": "US",
       "price": 705.29,
       "change_pct": 0.25,
@@ -196,6 +112,20 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SPY.US",
+      "error": null
+    },
+    {
+      "symbol": "SPCX",
+      "name_zh": "Space Exploration Technologies",
+      "kind": "US",
+      "price": 144.76,
+      "change_pct": 3.98,
+      "mtd_pct": 4.96,
+      "ytd_pct": null,
+      "market_date": "2026-12-11",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SPCX.US",
       "error": null
     },
     {
