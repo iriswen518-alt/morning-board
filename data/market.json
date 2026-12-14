@@ -1,5 +1,5 @@
 {
-  "closing_date": "2026-12-11",
+  "closing_date": "2026-12-14",
   "indices": [
     {
       "name": "S&P 500",
@@ -85,20 +85,20 @@
     {
       "name": "TAIEX 加權指數",
       "name_zh": null,
-      "close": 36814.390625,
-      "daily_pct": -5.31,
+      "close": 37028.17,
+      "daily_pct": 0.58,
       "mtd_pct": -10.47,
       "ytd_pct": 27.11,
-      "closing_date": "2026-12-11"
+      "closing_date": "2026-12-14"
     },
     {
       "name": "OTC 櫃買加權",
       "name_zh": null,
-      "close": null,
-      "daily_pct": null,
+      "close": 286.98,
+      "daily_pct": -1.28,
       "mtd_pct": null,
       "ytd_pct": null,
-      "closing_date": null
+      "closing_date": "2026-12-14"
     },
     {
       "name": "台指期(近月)",
@@ -139,11 +139,11 @@
     {
       "name": "CSI 300 滬深300",
       "name_zh": null,
-      "close": 3989.751220703125,
+      "close": 3997.605712890625,
       "daily_pct": null,
       "mtd_pct": null,
       "ytd_pct": null,
-      "closing_date": "2026-12-11"
+      "closing_date": "2026-12-14"
     },
     {
       "name": "Nifty 50",
@@ -157,11 +157,11 @@
     {
       "name": "S&P/ASX 200",
       "name_zh": null,
-      "close": 8874.7998046875,
-      "daily_pct": -2.44,
+      "close": 8865.7001953125,
+      "daily_pct": null,
       "mtd_pct": -0.61,
       "ytd_pct": 1.84,
-      "closing_date": "2026-12-11"
+      "closing_date": "2026-12-14"
     }
   ],
   "bonds": [
@@ -183,19 +183,19 @@
     },
     {
       "name": "Germany 10-Year",
-      "yield_pct": 3.2,
-      "daily_bps": -2.95,
-      "mtd_bps": -10.83,
-      "ytd_bps": 25.26,
-      "closing_date": "2026-12-10"
+      "yield_pct": null,
+      "daily_bps": null,
+      "mtd_bps": null,
+      "ytd_bps": null,
+      "closing_date": null
     },
     {
       "name": "Japan 10-Year",
-      "yield_pct": 2.68,
-      "daily_bps": -1.3,
-      "mtd_bps": -2.9,
-      "ytd_bps": 61.5,
-      "closing_date": "2026-12-10"
+      "yield_pct": 2.59,
+      "daily_bps": -9.5,
+      "mtd_bps": -12.4,
+      "ytd_bps": 52.0,
+      "closing_date": "2026-12-11"
     },
     {
       "name": "UK 10-Year",
@@ -219,8 +219,8 @@
       "name": "DXY 美元指數",
       "close": 105.51000213623047,
       "daily_pct": -0.15,
-      "mtd_pct": 1.06,
-      "ytd_pct": 7.34,
+      "mtd_pct": 1.05,
+      "ytd_pct": 7.33,
       "closing_date": "2026-12-11"
     },
     {
