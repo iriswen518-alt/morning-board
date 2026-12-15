@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:47:38+08:00",
+  "generated_at": "2026-12-15T15:33:48+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -31,6 +31,20 @@
       "error": null
     },
     {
+      "symbol": "EWY",
+      "name_zh": "iShares MSCI South Korea ETF",
+      "kind": "US",
+      "price": 139.47,
+      "change_pct": -2.05,
+      "mtd_pct": -3.65,
+      "ytd_pct": 43.46,
+      "market_date": "2026-12-14",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=EWY.US",
+      "error": null
+    },
+    {
       "symbol": "BMY",
       "name_zh": "Bristol-Myers Squibb",
       "kind": "US",
@@ -45,17 +59,17 @@
       "error": null
     },
     {
-      "symbol": "EWY",
-      "name_zh": "iShares MSCI South Korea ETF",
+      "symbol": "MSTR",
+      "name_zh": "MicroStrategy",
       "kind": "US",
-      "price": 139.47,
-      "change_pct": -2.05,
-      "mtd_pct": -3.65,
-      "ytd_pct": 43.46,
+      "price": 59.05,
+      "change_pct": -1.85,
+      "mtd_pct": -25.77,
+      "ytd_pct": -61.14,
       "market_date": "2026-12-14",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=EWY.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=MSTR.US",
       "error": null
     },
     {
@@ -87,20 +101,6 @@
       "error": null
     },
     {
-      "symbol": "MSTR",
-      "name_zh": "MicroStrategy",
-      "kind": "US",
-      "price": 59.05,
-      "change_pct": -1.85,
-      "mtd_pct": -25.77,
-      "ytd_pct": -61.14,
-      "market_date": "2026-12-14",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=MSTR.US",
-      "error": null
-    },
-    {
       "symbol": "BA",
       "name_zh": "波音",
       "kind": "US",
@@ -112,6 +112,20 @@
       "per": 16.5477,
       "per_kind": "trailing",
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BA.US",
+      "error": null
+    },
+    {
+      "symbol": "IBIT",
+      "name_zh": "iShares Bitcoin Trust ETF",
+      "kind": "US",
+      "price": 26.3,
+      "change_pct": 0.08,
+      "mtd_pct": -20.11,
+      "ytd_pct": -47.03,
+      "market_date": "2026-12-14",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=IBIT.US",
       "error": null
     },
     {
@@ -129,20 +143,6 @@
       "error": null
     },
     {
-      "symbol": "BRVE",
-      "name_zh": "Braveheart Bio",
-      "kind": "US",
-      "price": 34.26,
-      "change_pct": 24.45,
-      "mtd_pct": 42.22,
-      "ytd_pct": null,
-      "market_date": "2026-12-14",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BRVE.US",
-      "error": null
-    },
-    {
       "symbol": "ORKA",
       "name_zh": "Oruka Therapeutics",
       "kind": "US",
@@ -157,20 +157,6 @@
       "error": null
     },
     {
-      "symbol": "SKHY",
-      "name_zh": "SK hynix",
-      "kind": "US",
-      "price": 124.14,
-      "change_pct": -3.66,
-      "mtd_pct": -2.6,
-      "ytd_pct": null,
-      "market_date": "2026-12-14",
-      "per": 4.7334,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SKHY.US",
-      "error": null
-    },
-    {
       "symbol": "TTWO",
       "name_zh": "Take-Two Interactive Software,",
       "kind": "US",
@@ -182,6 +168,76 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=TTWO.US",
+      "error": null
+    },
+    {
+      "symbol": "COIN",
+      "name_zh": "Coinbase",
+      "kind": "US",
+      "price": 94.69,
+      "change_pct": -2.91,
+      "mtd_pct": -8.87,
+      "ytd_pct": -58.13,
+      "market_date": "2026-12-14",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=COIN.US",
+      "error": null
+    },
+    {
+      "symbol": "ASST",
+      "name_zh": "Strive",
+      "kind": "US",
+      "price": 8.34,
+      "change_pct": -2.8,
+      "mtd_pct": -43.91,
+      "ytd_pct": -43.5,
+      "market_date": "2026-12-14",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ASST.US",
+      "error": null
+    },
+    {
+      "symbol": "STRC",
+      "name_zh": "Strategy Inc - Variable Rate Se",
+      "kind": "US",
+      "price": 93.52,
+      "change_pct": 1.7,
+      "mtd_pct": -4.51,
+      "ytd_pct": -5.34,
+      "market_date": "2026-12-14",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=STRC.US",
+      "error": null
+    },
+    {
+      "symbol": "HIMS",
+      "name_zh": "Hims & Hers Health",
+      "kind": "US",
+      "price": 12.05,
+      "change_pct": -6.66,
+      "mtd_pct": -21.85,
+      "ytd_pct": -62.89,
+      "market_date": "2026-12-14",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=HIMS.US",
+      "error": null
+    },
+    {
+      "symbol": "LITE",
+      "name_zh": "Lumentum",
+      "kind": "US",
+      "price": 575.05,
+      "change_pct": 0.05,
+      "mtd_pct": 4.41,
+      "ytd_pct": 56.01,
+      "market_date": "2026-12-14",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=LITE.US",
       "error": null
     },
     {
