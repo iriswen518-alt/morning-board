@@ -3,7 +3,9 @@
   "tldr": [
     "台股12月17日大漲1,400點重返38,000點，台積電領漲、全球半導體股反彈帶動。",
     "壽險業今年增資截至12月17日達1,925億元，料突破2,000億元、寫史上次高。",
-    "季配高股息與主動式ETF配息分歧，除息旺季同步展開。"
+    "華爾街12月17日強彈，那斯達克漲約4%、輝達(Nvidia)飆升約12%，AI晶片股領軍反攻。",
+    "主計總處與民間機構上修台灣2026年經濟成長率至約13%，AI帶動出口大爆發。",
+    "美國聯準會升息1碼至4.00%–4.25%，並暗示可能需要進一步升息。"
   ],
   "sections": [
     {
@@ -91,6 +93,97 @@
           "summary_en": "SinoPac Investment Trust announced that five of its equity-and-bond ETFs will have a last-buy date of Dec 22 and go ex-dividend on Dec 23, as managers push a stock-bond dual-core allocation amid heightened volatility. Separately, FT Financial Bond 10+ (00986B) will be delisted and liquidated from Dec 18 after failing to meet the minimum asset threshold.",
           "source_name": "自由時報",
           "source_url": "https://ec.ltn.com.tw/article/breakingnews/5661195"
+        }
+      ]
+    },
+    {
+      "section": "Tax & Regulations",
+      "section_zh": "稅務法規",
+      "items": [
+        {
+          "title_zh": "遺贈稅免稅額116年起調升",
+          "title_en": "Estate and gift tax exemptions raised from 2027",
+          "summary_zh": "財政部12月1日公告，因消費者物價指數較上次調整累計上漲11.91%達標，116年（2027年）發生的繼承或贈與案件，遺產稅免稅額調高至1,492萬元（增159萬元）、贈與稅免稅額調高至273萬元（增29萬元）。扣除額與課稅級距因未達調整標準，維持不變，影響高資產家庭傳承規劃。",
+          "summary_en": "Taiwan's Ministry of Finance announced on Dec 1 that, with cumulative CPI up 11.91% since the last adjustment, the estate-tax exemption for deaths or gifts occurring in 2027 will rise to NT$14.92mn (up NT$1.59mn) and the gift-tax exemption to NT$2.73mn (up NT$0.29mn). Deduction items and tax brackets were left unchanged as they did not meet the adjustment threshold.",
+          "source_name": "Forvis Mazars",
+          "source_url": "https://www.forvismazars.com/tw/zh/3/1/2/116"
+        },
+        {
+          "title_zh": "擬制遺產新制 死亡前2年贈與併計",
+          "title_en": "New rule folds pre-death gifts to close relatives into estates",
+          "summary_zh": "立法院三讀通過修法後，被繼承人死亡前2年內贈與特定親屬的財產應併入遺產總額課稅，並由受贈的特定親屬按受贈財產占遺產比例負擔稅額，而非由全體繼承人分攤。財政部表示正研擬修正遺贈稅法施行細則與申報書表，待公布後加強宣導，提醒贈與時程規劃須更謹慎。",
+          "summary_en": "Following a legislative amendment, gifts of property to specific close relatives within two years before death must now be added back into the estate for tax purposes, with each recipient bearing tax in proportion to the gifted share rather than the burden falling on all heirs. The Ministry of Finance said it is revising the enforcement rules and filing forms and will step up guidance after promulgation.",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/afe/202608210289.aspx"
+        }
+      ]
+    },
+    {
+      "section": "Macro & Policy",
+      "section_zh": "總經政策",
+      "items": [
+        {
+          "title_zh": "AI出口爆發 台灣2026成長估近半世紀新高",
+          "title_en": "Taiwan's 2026 growth seen at a near five-decade high on AI exports",
+          "summary_zh": "主計總處預估台灣2026年經濟成長率約13%，若實現將是1978年以來最快，主因全球AI基礎設施硬體需求強勁帶動出口大爆發。全年出口估大幅成長，2027年成長預測亦同步上修，顯示AI景氣延續支撐總體經濟動能。",
+          "summary_en": "Taiwan's official statistics agency projects 2026 economic growth at about 13%, which would be the fastest since 1978, driven by an export surge tied to booming global demand for AI-infrastructure hardware. Exports are estimated to jump sharply for the year, and the 2027 growth forecast has also been revised higher.",
+          "source_name": "Focus Taiwan",
+          "source_url": "https://focustaiwan.tw/business/202611270017"
+        },
+        {
+          "title_zh": "國泰金控上修台灣2026成長至約13.1%",
+          "title_en": "Cathay lifts 2026 growth forecast on strong exports",
+          "summary_zh": "國泰金控12月15日將台灣2026年經濟成長率預測上修至約13.1%，主因出口表現強勁，預測值貼近官方估計。此次上修反映科技與AI相關出貨動能延續，即使全球不確定性升高，台灣外需引擎仍維持高檔，支撐全年成長力道。",
+          "summary_en": "Cathay Financial Holding on Dec 15 raised its 2026 GDP growth forecast for Taiwan to around 13.1%, citing robust export performance and bringing its estimate close to the official projection. The upgrade reflects continued strength in tech and AI-related shipments even as global uncertainty persists.",
+          "source_name": "Focus Taiwan",
+          "source_url": "https://focustaiwan.tw/business/202612150022"
+        }
+      ]
+    },
+    {
+      "section": "Global Markets",
+      "section_zh": "國際財經",
+      "items": [
+        {
+          "title_zh": "聯準會升息至4.00%–4.25% 暗示可能再升",
+          "title_en": "Fed raises rates to 4.00%–4.25%, signals more may be needed",
+          "summary_zh": "美國聯準會12月9日會議以12比0一致決議升息1碼至4.00%–4.25%，指通膨仍處高檔，升息旨在讓物價回到2%目標。主席Warsh提及房市吃緊；外電報導指出，聯準會在面對要求降息的政治壓力下仍暗示可能進一步升息，凸顯抗通膨立場，影響全球資金走向。",
+          "summary_en": "The US Federal Reserve raised its target range by a quarter point to 4.00%–4.25% at its Dec 9 meeting in a unanimous 12-0 vote, saying inflation remains elevated and the move aims to return it to the 2% goal. Chair Kevin Warsh flagged a strained housing market, and coverage noted the Fed signalled additional increases despite political pressure to cut.",
+          "source_name": "Federal Reserve",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "title_zh": "盧特尼克就對中AI晶片出口面臨國會質詢（2026-12-10）",
+          "title_en": "Lutnick faces Senate scrutiny over AI chip exports to China (2026-12-10)",
+          "summary_zh": "在出席參議院銀行委員會聽證前，美國商務部長盧特尼克（Howard Lutnick）將中國取得AI晶片歸咎於拜登時期的「記憶體漏洞」；兩黨議員準備就先進輝達、超微晶片流入中國的出口管制疏漏展開調查。委員會主席Tim Scott傳喚盧特尼克，焦點轉向政府對出口管制的執行成效。",
+          "summary_en": "Ahead of Senate Banking Committee testimony, US Commerce Secretary Howard Lutnick blamed Biden-era \"memory loopholes\" for China's AI-chip gains, as lawmakers from both parties prepared to probe export-control lapses that let advanced Nvidia and AMD chips reach Chinese buyers. Committee Chair Tim Scott summoned Lutnick, shifting focus toward the administration's enforcement of export controls.",
+          "source_name": "Business Today",
+          "source_url": "https://businesstoday.in/world/story/ahead-of-senate-testimony-us-commerce-chief-howard-lutnick-blames-biden-era-memory-loopholes-for-chinese-ai-chip-gains-572257-2026-12-10",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "section": "International",
+      "section_zh": "國際",
+      "items": [
+        {
+          "title_zh": "華爾街強彈 輝達領軍科技股反攻（2026-12-17）",
+          "title_en": "Wall Street rallies as Nvidia leads a tech rebound (2026-12-17)",
+          "summary_zh": "美股週四大漲，那斯達克指數漲約4.1%至約24,420點，標普500漲約3.2%至約7,196點，道瓊大漲約1,057點（+2.2%）至約48,973點，重新站回2026年正報酬。半導體股領漲，投資人同時等待美光（Micron）盤後財報，AI晶片行情回神。",
+          "summary_en": "U.S. stocks surged Thursday, with the Nasdaq Composite up about 4.1% to around 24,420 and the S&P 500 up roughly 3.2% to about 7,196, while the Dow jumped around 1,057 points (+2.2%) to about 48,973, clawing back into positive territory for 2026. Chip names led the advance as investors awaited Micron's results after the close.",
+          "source_name": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "published": "2026-12-17"
+        },
+        {
+          "title_zh": "輝達飆升約12% 帶動晶片股（2026-12-17）",
+          "title_en": "Nvidia soars about 12% to lift chip stocks (2026-12-17)",
+          "summary_zh": "輝達（Nvidia）股價大漲約12%至約137.77美元，寫下近期最強表現之一，連續第二個交易日由晶片股推升標普500。此波反彈正值市場高度關注美中AI晶片政策與出口管制審查之際，大盤同時自本週稍早因聯準會升息疑慮引發的賣壓中回穩。",
+          "summary_en": "Nvidia jumped roughly 12% to about $137.77, one of its strongest sessions, powering the S&P 500 higher for a second straight day of chip-led gains. The rebound came amid heavy focus on US–China AI-chip policy and export-control scrutiny, as the broader market recovered from earlier-week losses tied to Federal Reserve rate concerns.",
+          "source_name": "Benzinga",
+          "source_url": "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day",
+          "published": "2026-12-17"
         }
       ]
     }
