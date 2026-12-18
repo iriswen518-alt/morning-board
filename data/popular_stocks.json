@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:37:04+08:00",
+  "generated_at": "2026-12-18T20:48:05+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -14,20 +14,6 @@
       "per": 16.1329,
       "per_kind": "trailing",
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=NKE.US",
-      "error": null
-    },
-    {
-      "symbol": "MRNA",
-      "name_zh": "莫德納",
-      "kind": "US",
-      "price": 242.05,
-      "change_pct": 9.61,
-      "mtd_pct": -0.72,
-      "ytd_pct": 720.79,
-      "market_date": "2026-12-17",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=MRNA.US",
       "error": null
     },
     {
@@ -73,20 +59,6 @@
       "error": null
     },
     {
-      "symbol": "XYZ",
-      "name_zh": "Block",
-      "kind": "US",
-      "price": 73.54,
-      "change_pct": 1.07,
-      "mtd_pct": -4.54,
-      "ytd_pct": 12.98,
-      "market_date": "2026-12-17",
-      "per": 103.8083,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=XYZ.US",
-      "error": null
-    },
-    {
       "symbol": "AGLT",
       "name_zh": "Agility Robotics",
       "kind": "US",
@@ -101,45 +73,31 @@
       "error": null
     },
     {
-      "symbol": "SGOV",
-      "name_zh": "iShares 0-3 Month Treasury Bond",
+      "symbol": "ANT",
+      "name_zh": "Anthropic, PBC",
       "kind": "US",
-      "price": 100.58,
-      "change_pct": 0,
-      "mtd_pct": -0.13,
-      "ytd_pct": 0.2,
+      "price": 137.5,
+      "change_pct": 4.64,
+      "mtd_pct": 29.17,
+      "ytd_pct": null,
       "market_date": "2026-12-17",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SGOV.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ANT.US",
       "error": null
     },
     {
-      "symbol": "SPOT",
-      "name_zh": "Spotify",
+      "symbol": "DRI",
+      "name_zh": "Darden Restaurants",
       "kind": "US",
-      "price": 582.15,
-      "change_pct": -4.96,
-      "mtd_pct": -6.49,
-      "ytd_pct": 0.25,
+      "price": 231.51,
+      "change_pct": 1.5,
+      "mtd_pct": -5.22,
+      "ytd_pct": 25.81,
       "market_date": "2026-12-17",
-      "per": 38.1312,
+      "per": 21.8267,
       "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SPOT.US",
-      "error": null
-    },
-    {
-      "symbol": "MRK",
-      "name_zh": "默克",
-      "kind": "US",
-      "price": 137.89,
-      "change_pct": 2.7,
-      "mtd_pct": -3.0,
-      "ytd_pct": 31.0,
-      "market_date": "2026-12-17",
-      "per": 134.9403,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=MRK.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DRI.US",
       "error": null
     },
     {
@@ -157,17 +115,45 @@
       "error": null
     },
     {
-      "symbol": "UNG",
-      "name_zh": "United States Natural Gas Fund",
+      "symbol": "XYZ",
+      "name_zh": "Block",
       "kind": "US",
-      "price": 10.28,
-      "change_pct": -6.03,
-      "mtd_pct": 7.98,
-      "ytd_pct": -16.15,
+      "price": 73.54,
+      "change_pct": 1.07,
+      "mtd_pct": -4.54,
+      "ytd_pct": 12.98,
+      "market_date": "2026-12-17",
+      "per": 103.8083,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=XYZ.US",
+      "error": null
+    },
+    {
+      "symbol": "SPOT",
+      "name_zh": "Spotify",
+      "kind": "US",
+      "price": 582.15,
+      "change_pct": -4.96,
+      "mtd_pct": -6.49,
+      "ytd_pct": 0.25,
+      "market_date": "2026-12-17",
+      "per": 38.1312,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SPOT.US",
+      "error": null
+    },
+    {
+      "symbol": "MRNA",
+      "name_zh": "莫德納",
+      "kind": "US",
+      "price": 242.05,
+      "change_pct": 9.61,
+      "mtd_pct": -0.72,
+      "ytd_pct": 720.79,
       "market_date": "2026-12-17",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=UNG.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=MRNA.US",
       "error": null
     },
     {
@@ -182,6 +168,34 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=CMPS.US",
+      "error": null
+    },
+    {
+      "symbol": "CHPT",
+      "name_zh": "ChargePoint",
+      "kind": "US",
+      "price": 10.38,
+      "change_pct": 25.06,
+      "mtd_pct": 15.33,
+      "ytd_pct": 56.33,
+      "market_date": "2026-12-17",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=CHPT.US",
+      "error": null
+    },
+    {
+      "symbol": "SGOV",
+      "name_zh": "iShares 0-3 Month Treasury Bond",
+      "kind": "US",
+      "price": 100.58,
+      "change_pct": 0,
+      "mtd_pct": -0.13,
+      "ytd_pct": 0.2,
+      "market_date": "2026-12-17",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SGOV.US",
       "error": null
     },
     {
