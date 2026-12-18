@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-19T01:56",
+  "built_at": "2026-12-19T05:49",
   "source": "鉅亨網（cnyes）",
   "categories": [
     {
@@ -7,207 +7,266 @@
       "label": "鉅亨頭條",
       "items": [
         {
-          "news_id": "6698721",
-          "title": "價值股拚寫26年最大勝仗！AI時代哪些股票算便宜？標普要改算法了",
-          "title_en": "Value Stocks Aim for Their Biggest Victory in 26 Years! Which Stocks Are Cheap in the AI Era? S&P to Change Its Methodology",
-          "publish_at": 1797613203,
-          "url": "https://news.cnyes.com/news/id/6698721",
-          "paras": [
-            "《彭博》周五(18日)報導，羅素1000價值指數今年以來領先成長指數24個百分點，有望寫下2000年以來最大年度勝差。就在價值股難得大幅領先之際，標普道瓊指數公司將從下周一(21日)起調整選股標準，富時羅素也在研議修改規則。對持有價值型ETF的投資人來說，即使追蹤的指數名稱相同，未來買到的科技股也可能不同。",
-            "美光年中「換隊」 價值型基金先享漲幅、少挨跌勢\n\n今年6月的美光(MU-US)，就是指數如何影響報酬的例子。羅素每半年重新檢視成分股，當時半導體股漲勢來到高點，美光等晶片商因獲利預期大幅上修，從價值指數轉入成長指數。追蹤價值指數的基金因此參與了上半年的晶片股漲勢，也避開了下半年AI行情降溫後的大部分跌勢。能源與醫療保健股占比較高，也為價值指數的表現加分。",
-            "標普500價值指數今年同樣跑贏成長指數。貝萊德iShares資深產品策略師Jamie Forbes指出，即使同樣投資科技股，持有哪些公司也會拉開報酬差距。價值股陣營從表現較強的美光獲益較多，成長股陣營則持有較多走勢疲弱的輝達(NVDA-US)等大型科技股。",
-            "研發支出有望加分 砸錢蓋資料中心卻可能扣分\n\n標普修改算法，要解決的是傳統估值指標的盲點。企業花錢蓋廠、買設備，通常能把支出列為資產；投入研發，卻多半得列為當期費用。因此，兩家公司即使投入同樣多的資金，靠專利、技術賺錢的那一家，帳面資產可能少得多。若拿帳面價值衡量股價是否便宜，它就容易顯得昂貴。",
-            "標普新規將無形資產、預估獲利與自由現金流納入計算。前兩項可能讓研發投入大、獲利成長快的AI公司更有機會被選為價值股，自由現金流卻可能帶來反效果。以Google母公司Alphabet(GOOGL-US)這類大舉興建資料中心的業者為例，資本支出愈高，剩下的現金就愈少，按新標準衡量，估值未必更有吸引力。標普尚未公布新制將如何改變個股或產業權重。",
-            "富時羅素研議調整的則是另一條規則。目前指數重編時，成長與價值兩類各占整體基準指數市值的一半。當少數科技巨頭占去成長指數的大半空間，其他具成長特質的企業就更容易被歸入價值指數。羅素考慮把限制放寬，讓任一類的市值占比最高可達60%，意見徵詢將於下周二(22日)截止。",
-            "依富時羅素試算，若先前已採用擬議新規，成長股家數會增加，價值股家數則會減少，羅素1000價值指數對微軟(MSFT-US)、Meta(META-US)等科技巨頭的曝險也會降低。換句話說，標普的新算法可能替部分AI公司打開價值指數的大門，羅素的提案卻可能讓價值型基金少持有一些大型科技股。"
-          ],
-          "paras_en": [
-            "Bloomberg reported on Friday (the 18th) that the Russell 1000 Value Index has outperformed the Growth Index by 24 percentage points so far this year, poised to record the largest annual spread since 2000. As value stocks enjoy a rare strong lead, S&P Dow Jones Indices will adjust its stock‑selection criteria starting Monday (the 21st), and FTSE Russell is also considering rule changes. For investors holding value‑style ETFs, even if the index name remains the same, the tech stocks they buy in the future may differ.",
-            "Micron’s mid‑year “team change” illustrates how index composition affects returns. In June, Russell re‑examines constituents semi‑annually; at that time semiconductor stocks were at a peak, and chip makers like Micron (MU‑US) saw profit forecasts sharply revised upward, moving from the value index to the growth index. Funds tracking the value index therefore participated in the chip rally in the first half of the year and avoided most of the decline that followed the AI hype cooling in the second half. A higher weighting of energy and healthcare stocks also boosted the value index’s performance.",
-            "The S&P 500 Value Index has also outperformed the Growth Index this year. BlackRock iShares senior product strategist Jamie Forbes noted that even when both styles invest in tech, the specific companies held create a return gap. The value‑style camp benefited more from strong performers like Micron, while the growth camp held a larger share of lagging large‑cap tech names such as Nvidia (NVDA‑US).",
-            "R&D spending could become a plus, while heavy spending on data‑center construction might be a minus. The S&P methodology change aims to address blind spots in traditional valuation metrics. Companies that spend money building factories or buying equipment can usually capitalize those expenditures as assets; R&D costs, however, are typically expensed immediately. Thus two firms investing the same amount of capital may have very different balance‑sheet asset levels, and measuring price against book value can make the R&D‑heavy firm appear overvalued.",
-            "The new S&P rules will incorporate intangible assets, earnings estimates and free cash flow into the valuation model. The first two factors could give AI companies with large R&D outlays and fast earnings growth a better chance of being classified as value stocks, while free cash flow could work against them. For example, Alphabet (GOOGL‑US), which is building massive data centers, sees capital expenditures rise and cash on hand fall; under the new standards its valuation may not look more attractive. S&P has not yet disclosed how the changes will affect individual stocks or sector weights.",
-            "FTSE Russell’s proposed adjustment concerns a different rule. Currently, when the index is rebalanced, growth and value each occupy half of the total market‑cap weight of the benchmark. When a few tech giants dominate the growth side, other growth‑oriented companies are more likely to be classified as value. Russell is considering loosening the restriction, allowing either side to account for up to 60% of market‑cap, with comments due by Tuesday (the 22nd).",
-            "According to FTSE Russell’s calculations, if the proposed rule had already been applied, the number of growth stocks would rise and the number of value stocks would fall, reducing the Russell 1000 Value Index’s exposure to tech giants such as Microsoft (MSFT‑US) and Meta (META‑US). In other words, S&P’s new methodology could open the value index to some AI companies, while Russell’s proposal might cause value‑style funds to hold fewer large‑cap tech stocks."
-          ]
-        },
-        {
-          "news_id": "6698631",
-          "title": "民調領先范斯仍猶豫！《彭博》：盧比歐傾向不選2028美國總統",
-          "title_en": "Poll Lead for Vance Still Hesitant! Bloomberg: Rubio Leans Toward Skipping 2028 U.S. Presidential Race",
-          "publish_at": 1797611801,
-          "url": "https://news.cnyes.com/news/id/6698631",
-          "paras": [
-            "據《彭博》引述知情人士報導，儘管金主力勸參選，最新民調也顯示他具競爭力，美國國務卿盧比歐 (Marco Rubio) 目前傾向不參加 2028 年總統大選。川普政府聲望低迷、2032 年的政治環境可能更有利，以及他與副總統范斯 (JD Vance) 的友誼，都是他考量的因素。",
-            "知情人士指出，盧比歐與幕僚仍在評估是否參選，尚未做出最終決定，若川普出面勸進，他的想法可能改變。現年 55 歲、同時兼任國家安全顧問的盧比歐並不急於一時，先到民間企業待一段時間，既能有可觀收入，也有助與川普部分不受歡迎的政策保持距離。",
-            "親以色列金主力勸參選\n\n知情人士透露，親以色列的金主也在敦促盧比歐參選，因為他們認為范斯對以色列的支持不夠。城堡投資 (Citadel) 執行長格里芬 (Ken Griffin) 曾在 2024 年選舉週期捐款超過 1 億美元，今年夏天也表態，相較於范斯，他會支持盧比歐。",
-            "民調方面，艾默生學院 (Emerson College) 11 月民調顯示，在共和黨提名人選上，36% 受訪者支持盧比歐，范斯為 20%，佛州州長德桑提斯 (Ron DeSantis) 與川普各為 7%。一年前同一機構的民調中，盧比歐的支持度僅 6%，范斯則高達 54%。NBC 新聞與 Decision Desk 的最新民調則顯示，盧比歐與范斯在共和黨內的支持度大致不相上下。",
-            "國務院：純屬毫無根據的臆測\n\n國務院發言人 Edgar Vasquez 回應表示，盧比歐「專注於做好他的工作，任何相反的報導都是毫無根據的臆測」。",
-            "盧比歐上周在年終記者會被問到是否參選 2028 年大選時說：「我非常熱愛我的兩份工作，我樂在其中，這讓我的公職生涯有了目標。除此之外，我沒有任何其他計畫。」",
-            "盧比歐 2016 年曾與川普角逐共和黨提名。他與范斯是參議院時期的老友，也不太願意挑戰范斯，以免陷入激烈初選，傷及日後的參選機會。范斯被普遍預期將投入 2028 年大選。",
-            "川普低支持率考驗共和黨選情\n\n盧比歐的盤算凸顯共和黨人未來幾個月面臨的難題：既要追求政治抱負，又得與川普保持距離。上月期中選舉，選民以歷史性大敗表達對共和黨的不滿，民主黨同時拿下參眾兩院。曾經參選總統的副總統與內閣官員，向來難以說服選民相信他們會擺脫上司不受歡迎的政策。",
-            "盧比歐與范斯近期的舉動，都引發外界猜測兩人至少在為參選做準備。范斯先後在阿拉巴馬州與佛州發表演說，主打他認為共和黨未來勝選所需的經濟民粹主張；盧比歐則在 X 上發布一段更像競選廣告、針對國內選民的影片。其他可能角逐共和黨提名的人選，還包括德州參議員克魯茲 (Ted Cruz) 與密蘇里州參議員霍利 (Josh Hawley)。",
-            "共和黨策略專家麥登 (Kevin Madden) 表示，盧比歐「無論演說還是競選，都是一個世代才出一位的人才」，但「與政府的關係愈密切，難度就愈高」。他也提醒，不參選的風險之一是「其他人可能填補共和黨的權力真空」。"
-          ],
-          "paras_en": [
-            "According to Bloomberg, citing informed sources, even though major donors are urging him to run and the latest polls show he is competitive, U.S. Secretary of State Marco Rubio is currently leaning toward not entering the 2028 presidential race. The low popularity of the Trump administration, a potentially more favorable political environment in 2032, and his friendship with Vice President JD Vance are among the factors he is weighing.",
-            "Sources say Rubio and his staff are still evaluating a run and have not made a final decision; his stance could change if Trump personally persuades him. The 55‑year‑old, who also serves as national security adviser, is not in a hurry and plans to spend some time in the private sector, which would provide a sizable income and allow him to distance himself from some of Trump’s unpopular policies.",
-            "Pro‑Israel donors are also urging Rubio to run, arguing that Vance is not supportive enough of Israel. Citadel CEO Ken Griffin, who donated over $100 million during the 2024 election cycle, said this summer that he would back Rubio rather than Vance.",
-            "An Emerson College poll from November shows Rubio leading the Republican field with 36% support, Vance at 20%, Florida Governor Ron DeSantis and Trump each at 7%. A year earlier the same poll had Rubio at only 6% and Vance at 54%. NBC News and Decision Desk’s latest poll finds Rubio and Vance roughly tied among GOP voters.",
-            "State Department spokesperson Edgar Vasquez responded that Rubio “is focused on doing his job, and any contrary reporting is pure speculation with no basis.”",
-            "When asked at last week’s year‑end press conference whether he would run in 2028, Rubio said, “I love my two jobs very much, I enjoy them, and they give my public‑service career purpose. Beyond that, I have no other plans.”",
-            "Rubio ran against Trump for the GOP nomination in 2016. He and Vance are longtime Senate friends and are reluctant to challenge Vance, fearing a bruising primary that could hurt future prospects. Vance is widely expected to enter the 2028 race.",
-            "Rubio’s calculations highlight the dilemma GOP leaders face in the coming months: pursuing political ambition while keeping distance from Trump. In last month’s midterms, voters delivered a historic defeat to the GOP, handing both chambers to Democrats. Former presidential candidates who have served as vice president or cabinet members have historically struggled to convince voters they can break away from an unpopular boss’s policies.",
-            "Both Rubio and Vance’s recent moves have sparked speculation that they are at least preparing for a run. Vance has delivered speeches in Alabama and Florida touting the economic populism he says the GOP needs to win, while Rubio posted a campaign‑style video on X aimed at domestic voters. Other potential GOP contenders include Texas Senator Ted Cruz and Missouri Senator Josh Hawley.",
-            "Republican strategy expert Kevin Madden said Rubio “is a once‑in‑a‑generation talent, whether speaking or campaigning,” but added that “the closer you are to government, the harder it gets.” He warned that one risk of not running is that “others may fill the power vacuum in the GOP.”"
-          ]
-        },
-        {
-          "news_id": "6698714",
-          "title": "AI需求先到、供給還沒跟上！紐約Fed總裁威廉斯估利率還得升",
-          "title_en": "AI demand arrives first, supply hasn't caught up! New York Fed President Williams says rates still need to rise",
-          "publish_at": 1797609604,
-          "url": "https://news.cnyes.com/news/id/6698714",
-          "paras": [
-            "紐約聯準銀行總裁威廉斯(John Williams)周五(18日)表示，大型科技業者明年的人工智慧(AI)投資計畫大致敲定，這波支出已經推升需求，供給卻需要時間才能跟上。面對眼前的通膨壓力，他認為，聯準會(Fed)可能還得進一步升息，才能讓美國經濟維持供需平衡。",
-            "威廉斯接受《CNBC》專訪時指出，儘管投資人近來重新評估AI建設熱潮能否延續，引發金融市場震盪，但從大型科技公司及其他主要業者的計畫來看，明年的龐大支出多已敲定。他說：「我們正經歷一波需求激增，這正在推升通膨。」就中短期而言，貨幣政策需要再緊縮一些。",
-            "拉長時間來看，威廉斯預期，AI投資將持續帶動生產力成長，也可能推高中性利率，也就是既不刺激、也不抑制經濟的利率水準。這意味著，即使日後AI帶來的生產力效益逐漸顯現，美國經濟維持平衡所需的利率，仍可能比過去更高。",
-            "Fed上周一致決議升息1碼，為今年第二度升息。美國通膨高於Fed的2%目標已近六年。物價漲勢一度從2022年的疫後高峰回落，但近兩年來，關稅、伊朗戰爭後的能源價格上漲，加上AI投資熱潮，又讓通膨壓力升溫。",
-            "威廉斯也回應了近期浮上檯面的退休時間爭議。他表示，自己2018年6月接掌紐約聯準銀行時，理解的任期是十年，因此預期會做到2028年6月。",
-            "不過，Fed官員仍在討論，依內部規定，威廉斯是否應在2027年6月年滿65歲時卸任，或可留任至十年期滿。若他明年便退休，Fed主席華許(Kevin Warsh)將提早一年有機會影響紐約聯準銀行繼任總裁的人選。"
-          ],
-          "paras_en": [
-            "New York Federal Reserve Bank President John Williams said on Friday (the 18th) that large technology firms have largely finalized their artificial intelligence (AI) investment plans for next year, and this wave of spending has already boosted demand while supply will take time to catch up. Facing the current inflation pressure, he believes the Fed may still need to raise interest rates further to keep the U.S. economy in supply‑demand balance.",
-            "In an interview with CNBC, Williams noted that although investors have recently been reassessing whether the AI construction boom can be sustained, causing market turbulence, the massive expenditures planned by major tech companies and other key players for next year are already largely set. He said, \"We are experiencing a surge in demand, which is pushing inflation higher.\" In the near to medium term, monetary policy needs to tighten a bit more.",
-            "Looking further ahead, Williams expects AI investment to continue driving productivity growth and could raise the neutral interest rate—the level that neither stimulates nor restrains the economy. This means that even as the productivity gains from AI gradually materialize, the rate needed to keep the U.S. economy balanced may be higher than in the past.",
-            "The Fed voted unanimously last week to raise rates by one basis point, marking the second hike of the year. U.S. inflation has been above the Fed’s 2% target for almost six years. Price increases fell from the post‑pandemic peak of 2022 but have risen again in the past two years due to tariffs, higher energy prices after the Iran war, and the AI investment boom, reigniting inflationary pressure.",
-            "Williams also addressed the recent debate over his retirement timing. He said that when he took over the New York Fed in June 2018, he understood his term to be ten years, so he expects to serve until June 2028.",
-            "However, Fed officials are still discussing whether, under internal rules, Williams should step down when he turns 65 in June 2027 or remain until the ten‑year term ends. If he retires next year, Fed Chair Kevin Warsh would have an opportunity a year early to influence the selection of the next president of the New York Federal Reserve Bank."
-          ]
-        },
-        {
-          "news_id": "6698783",
-          "title": "樂觀還悲觀？12月密大消費者信心衝10個月新高 卻只有8%看好未來一年景氣",
-          "title_en": "Optimistic or Pessimistic? December Michigan Consumer Confidence Hits 10-Month High, Yet Only 8% Expect a Better Economy Over the Next Year",
-          "publish_at": 1797607998,
-          "url": "https://news.cnyes.com/news/id/6698783",
-          "paras": [
-            "美國 12 月消費者信心連續第二個月回升，年末折扣提振耐久財買氣，通膨預期也持續降溫。密西根大學周五 (18 日) 公布，12 月消費者信心指數終值由 11 月的 51.5 升至 56.4，創 10 個月新高，高於初值 55.7 及《彭博》調查經濟學家預估的 55.8。不過，看好未來一年商業景氣的受訪者仍僅 8%。",
-            "這次調查於 11 月 17 日至 12 月 14 日進行。",
-            "年底折扣提振買氣 消費者預期優惠難持久\n\n12 月現況指數由 49.4 升至 52.9，高於初值 50.8，創 5 個月新高。預期指數終值為 58.7，略低於初值 58.8，但高於 11 月的 52.9，創 2025 年 2 月以來最高。據《彭博》報導，家庭對未來財務狀況的看法升至今年初以來最高，對未來 5 年經濟前景的評價也創 2025 年 6 月以來新高。",
-            "密大消費者調查主任 Joanne Hsu 表示，節日折扣改善了消費者對耐久財購買時機的看法，但許多人預期優惠不會持續。看好未來一年商業景氣的比率維持在 8%，只有今年 2 月 16% 的一半。她指出，消費者認為經濟走向仍存在相當大的不確定性，本月信心回升只是初步跡象。",
-            "民主黨支持者信心大升 無持股家庭現況指數追平紀錄低點\n\n《彭博》指出，12 月信心回升橫跨不同所得、教育程度與地區，按政黨傾向來看，改善主要出現在民主黨支持者和無黨派選民。據《ZeroHedge》整理的分項數據，民主黨支持者的信心指數由 40.0 升至 52.9，共和黨支持者則由 79.9 降至 73.5，無黨派選民從 51.4 微升至 52.0。",
-            "持股多寡也呈現差距。據《ZeroHedge》援引密大分組數據，以 3 個月平均計算，持股最多的三分之一受訪者，信心指數為 65.7，未持股者僅 46.1。未持股者的現況指數更只有 38.8，追平 10 月創下的紀錄低點，持股最多一組的現況指數則為 68.2。",
-            "一年期通膨預期降至 3.5% 逾六成仍估利率走高\n\n未來一年通膨預期由 3.7% 降至 3.5%，是今年 2 月以來最低，但仍高於伊朗戰事前 2 月的 3.4%。未來 5 至 10 年的年化通膨預期則由 3.3% 降至 3.2%，仍處於 2024 年區間上緣。",
-            "《彭博》指出，近幾周汽油價格大幅回落，稍微減輕家庭開支壓力，但食品雜貨和住房成本仍高。密大調查也顯示，已連續 4 個月有至少 65% 的消費者預期未來一年利率將上升。"
-          ],
-          "paras_en": [
-            "U.S. consumer confidence rose for the second consecutive month in December, boosted by year‑end discounts that lifted durable‑goods demand and a continued cooling of inflation expectations. The University of Michigan released on Friday (the 18th) that the final December consumer confidence index rose from 51.5 in November to 56.4, a ten‑month high, above the preliminary reading of 55.7 and Bloomberg economists' forecast of 55.8. However, only 8% of respondents remain optimistic about business conditions over the next year.",
-            "The survey was conducted from November 17 to December 14.",
-            "Year‑end discounts lifted demand, but consumers expect the relief to be short‑lived. The current‑conditions index rose from 49.4 to 52.9, above the preliminary 50.8 and a five‑month high. The expectations index finished at 58.7, slightly below the preliminary 58.8 but higher than November’s 52.9, the strongest since February 2025. Bloomberg reported that households’ outlook for their own finances reached its highest level since the start of the year, and their five‑year economic outlook hit a peak not seen since June 2025.",
-            "Joanne Hsu, director of the Michigan consumer survey, said holiday discounts improved consumers’ timing for durable‑goods purchases, but many expect the bargains to be temporary. The share of respondents optimistic about business conditions over the next year stayed at 8%, half the 16% recorded in February. She noted that consumers still see considerable uncertainty about the economy’s trajectory, and this month’s confidence rise is only an early signal.",
-            "Bloomberg noted that the December confidence rebound spanned income, education and region, with the biggest gains among Democratic‑leaning and independent voters. According to data compiled by ZeroHedge, the confidence index for Democratic supporters rose from 40.0 to 52.9, while Republican supporters fell from 79.9 to 73.5, and independents edged up from 51.4 to 52.0.",
-            "Confidence also varied by stock‑ownership status. ZeroHedge cited Michigan’s subgroup data, showing that the top third of respondents by stock holdings posted a confidence index of 65.7, versus just 46.1 for non‑owners. The current‑conditions index for non‑owners was only 38.8, matching the record low set in October, while the highest‑ownership group recorded a current‑conditions index of 68.2.",
-            "One‑year inflation expectations fell to 3.5% from 3.7%, the lowest since February, but still above the pre‑Iran‑war level of 3.4% in February. Five‑ to ten‑year annualized inflation expectations slipped from 3.3% to 3.2%, remaining near the upper end of the 2024 range.",
-            "Bloomberg said gasoline prices have dropped sharply in recent weeks, easing household spending pressure slightly, but food, grocery and housing costs remain high. The Michigan survey also shows that for four consecutive months at least 65% of consumers expect interest rates to rise over the next year."
-          ]
-        },
-        {
-          "news_id": "6698644",
-          "title": "矽盛世再出招！美擬砸3000萬美元建AI供應鏈預警平台",
-          "title_en": "Silicon Age Strikes Again! U.S. Plans $30 Million AI Supply‑Chain Early‑Warning Platform",
-          "publish_at": 1797606969,
-          "url": "https://news.cnyes.com/news/id/6698644",
-          "paras": [
-            "據《彭博》報導，川普政府計畫建立名為 Ledger 的 AI 供應鏈預警平台，整合盟友、企業及公開資料，提早辨識貨運延誤、供應瓶頸及經濟脅迫風險。美國國務院將於 2027 年初徵求建置提案，可用資金為 3,000 萬美元，預期日本、印度等 9 國將參與。",
-            "美國國務院經濟事務次卿海柏格 (Jacob Helberg) 接受《彭博》訪問時表示，平台可協助科技公司提早發現貨櫃船延誤等問題，並讓美國與友好國家掌握可能出現的供應中斷。",
-            "海柏格說：「幾十年來，各國政府投入大量資源建立軍事威脅預警系統。經濟安全也需要同等成熟的預警能力。」",
-            "日印等 9 國可望參與\n\nLedger 是川普政府「矽盛世」(Pax Silica) 倡議的一環。美國過去一年與 20 多個國家建立這項合作，主要目標是確保先進科技的供應鏈，降低對中國的依賴。海柏格預期，除美國外，另有 9 個矽盛世成員國將參與 Ledger，包括印度、日本、卡達及阿拉伯聯合大公國。",
-            "這套平台也將配合美國在巴拿馬推動的試點計畫。該計畫同樣隸屬矽盛世倡議，旨在加快 AI 關鍵產品的貿易流通。",
-            "《彭博》是在本周稍早訪問海柏格。他隨後於周四晚間宣布，預計於明年 1 月 5 日離開川普政府。",
-            "關鍵礦物尋找替代來源仍需時間\n\n拜登政府此前也曾推出「礦物安全夥伴關係」(Minerals Security Partnership) 等倡議，但中國在關鍵礦物供應上仍居主導地位。《彭博》本月稍早報導，即使白宮更嚴格的限制將於明年 1 月 1 日生效，五角大廈仍告知國防承包商，將對使用中國關鍵礦物的禁令提供豁免。",
-            "海柏格表示，降低對中國依賴的工作已有進展，但各種礦物找到替代來源所需的時間差異很大，有些無法在短短幾年內完全替代中國供應。美國本土礦業的部分投資也需要時間才能見效。"
-          ],
-          "paras_en": [
-            "According to Bloomberg, the Trump administration plans to create an AI supply‑chain early‑warning platform called Ledger, which will integrate data from allies, companies and public sources to identify freight delays, supply bottlenecks and economic coercion risks ahead of time. The U.S. State Department will solicit proposals for building the system in early 2027, with up to $30 million available, and expects participation from nine countries including Japan and India.",
-            "State Department Deputy Assistant Secretary for Economic Affairs Jacob Helberg told Bloomberg that the platform will help tech firms spot container‑ship delays and other issues early, giving the United States and friendly nations visibility into potential supply disruptions.",
-            "Helberg said, “For decades governments have poured massive resources into military threat‑early‑warning systems. Economic security needs an equally mature warning capability.”",
-            "Nine countries such as Japan and India are expected to join. Ledger is part of the Trump administration’s “Silicon Age” (Pax Silica) initiative. Over the past year the United States has built this cooperation with more than 20 nations, aiming to secure advanced‑technology supply chains and reduce reliance on China. Helberg anticipates that, besides the United States, nine other Pax Silica member states – including India, Japan, Qatar and the United Arab Emirates – will take part in Ledger.",
-            "The platform will also align with a pilot project the United States is pushing in Panama. That effort, also under the Silicon Age umbrella, is intended to accelerate trade flows of key AI products.",
-            "Bloomberg interviewed Helberg earlier this week. He later announced on Thursday evening that he expects to leave the Trump administration on January 5 next year.",
-            "Finding alternative sources for critical minerals will still take time. The Biden administration previously launched initiatives such as the Minerals Security Partnership, yet China remains dominant in supplying critical minerals. Bloomberg reported earlier this month that even though stricter White House restrictions will take effect on January 1 next year, the Pentagon has told defense contractors it will grant exemptions to the ban on using Chinese critical minerals.",
-            "Helberg said progress has been made in reducing dependence on China, but the time needed to replace various minerals varies widely; some cannot be fully substituted for Chinese supply within a few years. Investments in domestic U.S. mining also require time before they yield results."
-          ]
-        },
-        {
-          "news_id": "6698709",
-          "title": "美光明年HBM賣光了！股價為何還跌？華爾街盯上2028年",
-          "title_en": "Micron’s HBM Sold Out for 2024—Why Stock Still Falls? Wall Street Eyes 2028",
-          "publish_at": 1797606005,
-          "url": "https://news.cnyes.com/news/id/6698709",
-          "paras": [
-            "《CNBC》周五(18日)報導，美光(MU-US)執行長梅羅特拉(Sanjay Mehrotra)透露，公司直到2027年底的高頻寬記憶體(HBM)已全數售罄，價格也已敲定。美光更預估，本季營收將接近去年同期的3倍，股價卻在周四盤後下跌約7%。這份財報回答了明年的AI訂單有多滿，華爾街想知道的卻是：到了2028年，新產能陸續開出，誰還會用現在的價格買記憶體？",
-            "客戶長約簽到2031年 下一代HBM5也有買家\n\n美光是美國唯一主要的HBM開發商，輝達(NVDA-US)、超微(AMD-US)與博通(AVGO-US)的AI系統都需要這類高階記憶體。梅羅特拉在財報電話會議上表示，預期DRAM供需將持續吃緊，部分客戶為了確保供貨，甚至簽下長達2031年的罕見合約。",
-            "美光還透露，仍在開發的下一代客製化HBM5已簽下首家大型客戶。研究機構Creative Strategies執行長巴加林(Ben Bajarin)推測，這名買家很可能是輝達。美光並未公布客戶身分，輝達也未立即回應置評請求。",
-            "記憶體漲勢能延續多久，還得看產品。Counterpoint Research預期，美國DRAM價格漲勢將延續至2027年，消費電子產品恐跟著變貴。但美光也指出，消費市場走弱，已拖累NAND快閃記憶體市況。對關注台灣記憶體股的投資人來說，這是財報裡值得留意的差別：AI客戶願意提早鎖定高階記憶體，消費市場的買氣卻已轉弱。",
-            "美光再押250億美元擴產 2028年需求成考驗\n\n美光周四宣布，將在紐約州馬西(Marcy)投資250億美元興建HBM先進封裝廠。這是另一筆新投資，鄰近的克萊鎮(Clay)另有總額1,000億美元、規劃興建四座記憶體晶圓廠的計畫。AI供應鏈也同步擴產，台積電(TSM-US、2330-TW)宣布在德州投資226億美元興建2奈米晶圓廠，三星則計劃在德州泰勒增建三座晶圓廠。",
-            "供應商開始為未來幾年的需求蓋廠，部分客戶籌錢卻變得更難。信用市場收緊，提高了高負債AI雲端業者與資料中心開發商的融資難度，美國多地選民也通過限制AI資料中心開發的公投案。這些變數都可能影響新一輪建設的速度。",
-            "巴加林表示，他對未來兩年的需求有信心，再往後就很難預測。美光公布財報前，股價今年已大漲約200%，即使受惠於AI熱潮，第四季以來仍回跌約20%。在這樣的漲幅之後，2027年訂單滿載已不足以讓投資人追價；記憶體景氣過了高峰，美光還能賺多少，才是這次財報留下的問題。"
-          ],
-          "paras_en": [
-            "On Friday (18th), CNBC reported that Micron (MU-US) CEO Sanjay Mehrotra disclosed the company has sold out all high‑bandwidth memory (HBM) units through the end of 2027, with prices already set. Micron also projected this quarter’s revenue to be nearly three times last year’s, yet the stock fell about 7% in after‑hours trading on Thursday. The earnings report answered how full next year’s AI orders are, but Wall Street’s real question is: by 2028, as new capacity comes online, who will still buy memory at today’s prices?",
-            "Micron is the only major U.S. HBM developer; NVIDIA (NVDA-US), AMD (AMD-US), and Broadcom (AVGO-US) AI systems all require this high‑tier memory. In the earnings call, Mehrotra said DRAM supply and demand will remain tight, and some customers are signing unusually long contracts—up to 2031—to secure supply.",
-            "Micron also revealed that the next‑generation custom HBM5, still under development, has signed its first large customer. Ben Bajarin, CEO of research firm Creative Strategies, speculated that the buyer is likely NVIDIA. Micron did not disclose the customer’s identity, and NVIDIA did not immediately respond to comment requests.",
-            "The duration of the memory price rally depends on the product. Counterpoint Research expects U.S. DRAM prices to keep rising until 2027, potentially making consumer electronics more expensive. Micron noted that the consumer market has weakened, dragging down NAND flash conditions. For investors focused on Taiwanese memory stocks, this is a key distinction in the report: AI customers are willing to lock in high‑tier memory early, while consumer market demand has weakened.",
-            "Micron announced on Thursday that it will invest $25 billion in a new advanced packaging HBM plant in Marsh, New York. This is another new investment; nearby Clay has a $100 billion plan to build four memory fabs. The AI supply chain is also expanding: TSMC (TSM-US, 2330‑TW) announced a $22.6 billion investment in Texas to build a 2‑nanometer fab, and Samsung plans to add three fabs in Tyler, Texas.",
-            "Suppliers are building plants for future demand, but some customers are finding it harder to raise capital. Credit markets have tightened, increasing financing difficulty for highly leveraged AI cloud operators and data‑center developers, and voters in several U.S. states have passed measures limiting AI data‑center development. These variables could affect the pace of new construction.",
-            "Bajarin said he is confident in demand for the next two years, but beyond that it will be hard to predict. Before Micron released the earnings, the stock had risen about 200% this year; even with the AI boom, it has fallen about 20% since Q4. After such a surge, 2027’s full orders are no longer enough to justify higher prices; the real question left by the earnings is how much profit Micron can still make once the memory boom peaks."
-          ]
-        },
-        {
-          "news_id": "6698743",
-          "title": "輝達晶片走私案延燒！《路透》：美司法部曾想約談盧特尼克副手",
+          "news_id": "6698949",
+          "title": "美晶片黑名單加碼！台灣2企業遭祭更嚴出口管制 連海外製產品也受管制",
           "title_en": "",
-          "publish_at": 1797605466,
-          "url": "https://news.cnyes.com/news/id/6698743",
+          "publish_at": 1797629305,
+          "url": "https://news.cnyes.com/news/id/6698949",
           "paras": [
-            "《路透》周五 (18 日) 引述兩名知情人士首度披露，主管出口管制的美國商務部次長凱斯勒 (Jeffrey Kessler) 曾要求取得一起輝達 (NVDA-US) 晶片疑遭走私至中國案件的相關資訊，司法部其後在數月前試圖約談他，了解他在調查中扮演的角色，但凱斯勒當時拒答。一名政府官員表示，雙方後來已透過正式管道會面。",
-            "司法部首次接觸「未循正常管道」\n\n凱斯勒掌管商務部工業與安全局 (BIS)，未立即回應置評請求。上述政府官員承認，司法部第一次接觸凱斯勒時「未循正常管道」，之後才透過適當管道聯繫。商務部發言人未直接回應，僅表示兩部門合作密切、經常相互諮詢。",
-            "三名前官員指出，BIS 次長要求查看個案資訊可能合法，但極不尋常，因為政治任命官員通常會避免給人干預執法的印象。",
-            "《路透》未能確認約談涉及哪一起案件、確切時間，以及司法部的疑慮後續如何處理。",
-            "國會質詢盧特尼克隔天曝光 干預疑雲再起\n\n消息曝光前一天，商務部長盧特尼克 (Howard Lutnick) 才因晶片轉運中國一事在參院遭兩黨議員質詢。此事顯示，川普政府內部也有官員和國會一樣，擔心商務部高層拖延晶片走私調查。",
-            "眾院外交委員會與中國問題特別委員會已兩度要求凱斯勒就干預指控作證，他尚未公開回應。民主黨下月掌控國會後，議員料將再度要求他出席。",
-            "國會要求作證的起因，是《紐約時報》先前報導，輝達法務長 Tim Teter 曾想了解新加坡當局搜索 Megaspeed 設施一事，凱斯勒建議他直接找商務部執法人員。商務部則稱，凱斯勒當時要求一切依規定辦理。",
-            "此外，三名知情人士也向《路透》表示，凱斯勒曾要求部屬與輝達的所有接觸都須事先經他核准。商務部發言人否認有這項政策。",
-            "司法部未就約談一事置評，僅提到本月公布的起訴案，指控一名中國商人與新加坡雲端業者 Megaspeed 合作，將搭載輝達技術的伺服器轉運至中國，並稱目前有數百件出口管制調查正在進行。"
+            "美國川普政府週五 (18 日) 宣布將 47 個實體列入出口管制黑名單，其中台灣占 12 個，另有兩家台灣企業遭加註「註腳 4」(Footnote 4)，適用更嚴格的外國直接產品規則 (FDPR)，管制範圍延伸至特定美國境外製造的產品。",
+            "美國商務部工業暨安全局 (BIS) 此次新增的 47 個實體中，有 43 個涉及先進人工智慧 (AI) 晶片、伺服器或算力轉運，或存在相關風險。新規已於 12 月 18 日生效。",
+            "台灣兩家企業面臨更嚴格管制",
+            "根據美國商務部公布的文件，此次共有 19 個來自香港、馬來西亞、新加坡、南韓及台灣的實體遭加註「註腳 4」，台灣方面包括 Alprotek Technology Limited 及瑞仕通科技 (Redstone Auto Electrics)。",
+            "美國商務部指出，這些實體涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧 (Superintelligence，SI) 的不可接受風險。",
+            "美方進一步指控，這些業者在接受敏感先進製程積體電路 (IC) 及相關產品的最終用途查核時，曾就美國原產商品的進口事宜採取拖延、規避或誤導行為。",
+            "一般而言，企業一旦被列入美國出口管制實體清單 (Entity List)，供應商向其出口、再出口或境內移轉受美國《出口管理條例》(EAR) 管轄的產品，便須依規定申請許可。",
+            "然而，遭加註「註腳 4」的企業還須適用特定的外國直接產品規則，進一步擴大美國政府的管轄範圍。",
+            "根據美國《出口管理條例》第 734.9 條規定，若海外製造的產品直接源自美方指定的技術或軟體，或生產該產品的工廠及其主要設備本身為特定美國原產技術或軟體的直接產品，也可能受到管制。",
+            "美國商務部對此次新增實體的出口許可申請，均採取「推定拒絕」(Presumption of Denial) 的審查原則。",
+            "這意味著，即使晶片在台灣生產，只要符合上述產品及交易條件，且供應商知悉遭列管企業為買方、中間收貨人、最終收貨人或終端用戶，仍須取得美國政府許可。",
+            "台灣另10個實體涉先進晶片轉運",
+            "台灣其餘 10 個遭列入出口管制黑名單的實體，包括 8 家企業及 2 名個人，完整名單如下：",
+            "台灣天虎國際物流 (Air Tiger Express Logistics Taiwan)\n飛虎智能，原名飛虎科技 (Flying Tiger Technology)\n華運國際物流 (Fortune Global Logistics)\n長頴國際貿易 (Long Wins)\n商富有限公司 (Shang Fu)\n德晉科技 (Skardin Industrial Corporation)\n塞席爾商速朋科技 (Super Pendl Technology)\n優必達台灣 (Ubitus Taiwan Limited)\n彭志龍 (Peng Zhilong)，速朋科技台灣分公司經理\n王凱平 (Wang Kai-ngPi)，長頴公司業者\n\n\n美方認定，這 10 個台灣實體及另外 3 家日本企業，涉及將用於開發尖端超級智慧技術的先進半導體及伺服器，轉移至未獲授權的終端用戶。",
+            "此次出口管制也涵蓋遠端算力供應。",
+            "新加坡雲端業者 Megaspeed 旗下印尼公司，以及 Aolani Cloud、ZData 位於新加坡與馬來西亞的相關企業均遭列入黑名單。",
+            "美國商務部認為，這些業者存在將先進運算產品轉供受關注用途及終端用戶的重大風險，包括向受關注的遠端用戶提供大量算力。"
           ],
           "paras_en": []
         },
         {
-          "news_id": "6698471",
-          "title": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅",
-          "title_en": "",
-          "publish_at": 1797604748,
-          "url": "https://news.cnyes.com/news/id/6698471",
+          "news_id": "6698947",
+          "title": "〈能源盤後〉伊朗單日襲擊8艘油輪！原油本周大漲逾5% 創2個月最大 布油站回90美元",
+          "title_en": "Energy After‑Hours: Iran Attacks Eight Tankers in One Day; Crude Surges Over 5% This Week, Biggest Two‑Month Gain, Brent Returns to $90",
+          "publish_at": 1797628803,
+          "url": "https://news.cnyes.com/news/id/6698947",
           "paras": [
-            "美股周五(18日)開盤，標普500指數在平盤附近徘徊，那斯達克綜合指數開低。美光(MU-US)本季營收展望僅略高於市場預期，並指出消費市場疲弱拖累快閃記憶體需求，股價走低，前一交易日由晶片股帶動的AI行情也跟著降溫。Nike(NKE-US)則因營收與獲利雙雙不如預期下跌。儘管本周行情震盪，那指周線仍有望收紅。",
-            "截稿前，道瓊工業指數漲近120點或近0.2%，那斯達克綜合指數跌近20點或近0.1%，標普 500 指數漲0.05%，費城半導體指數跌約1.8%，台積電ADR跌約1.0%。",
-            "美股剛寫下2025年4月以來最強兩日反彈，周五(18日)盤前漲勢便失去動能。美光(MU-US)本季營收展望雖略高於市場預估，仍未滿足部分投資人對AI需求的期待，盤前股價下挫6.2%，拖累晶片股走低。那斯達克100指數期貨跌0.6%，標普500指數期貨跌0.3%。美股周五還將迎來規模可能創歷史新高的選擇權到期，考驗反彈後的市場買氣。",
-            "美光展望難撐漲勢 輝達盤前回跌1.6%\n\n美光預估第二季營收中值為680億美元，僅略高於LSEG彙整的分析師預估676.4億美元。前兩個交易日的反彈，一度緩解投資人對輝達(NVDA-US)前景及AI支出能否持續的疑慮，美光公布財測後，部分投資人選擇獲利了結，資安股表現則相對抗跌。",
-            "輝達周四市值大增逾3,500億美元，主因美國商務部長盧特尼克就晶片出口管制赴國會作證，內容未如市場擔心的嚴厲。不過，輝達周五盤前跟隨晶片股回落1.6%。即使歷經兩日強彈，標普500指數12月以來仍下跌約2%。",
-            "瑞士寶盛銀行的Mathieu Racheter指出，那斯達克指數大漲4%，和大跌4%一樣，都可能反映市場承受壓力。股市轉漲不代表波動已經消退，他現階段更傾向逢高賣出。",
-            "其他資產也反映市場風險偏好降溫。比特幣重拾跌勢，美債價格小幅上揚，美元略升。油價趨穩，布蘭特原油每桶低於90美元。日本銀行周五升息後，總裁植田和男表示，每次政策會議都會評估是否調整政策，日圓隨後回吐稍早漲幅。",
-            "美銀看見超賣訊號 年底反彈能走多遠？\n\n美銀策略師哈奈特(Michael Hartnett)指出，全球有91%的國家股價指數同時低於50日與200日均線，顯示股市已嚴重超賣，觸發逆勢買進訊號。以過往經驗來看，訊號出現後四周，股市平均漲幅可達5%。",
-            "策略師對這波反彈能維持多久，看法不一。《彭博》總體策略師Skylar Montgomery Koning認為，美國通膨雖居高不下，利率市場卻未明顯加碼押注聯準會(Fed)將採取更鷹派的行動，零售數據也顯示，汽油降價讓消費者有餘裕增加其他支出。Panmure Liberum策略師Joachim Klement則預期，隨市場進入全年交易最清淡的時段，反彈可能延續至年底，但到了明年1月，漲勢恐再度消退。",
-            "歐股方面，Stoxx 600指數周五上漲0.6%，本周仍可能連續第二周收黑。不過，歐股憑藉較強的防禦性，本季表現優於標普500指數。《彭博》調查顯示，策略師看好歐股2027年有望創下連漲五年的紀錄。花旗策略師Beata Manthey認為，AI股的波動將延續至明年，歐股可供投資人分散風險，但仍須留意油價走勢與政治變數。",
-            "截至台北時間周五（18日）22時許：\n\n\n道瓊工業指數上漲192.27點或0.39%，暫報 49,166.06點\n那斯達克綜合指數下跌49.15點或0.20%，暫報 24,371.03 點\n標普 500 指數上漲0.50點或0.01%，暫報 7,197.10點\n費半下跌213.21點或2.09%，暫報9,966.83點\n台積電 ADR 下跌1.21%至每股352.78美元\n10 年期美債殖利率升至4.98%\n紐約輕原油下跌0.04%至每桶80.88美元\n布蘭特原油上漲0.41% 至每桶88.07美元\n黃金上漲2.04%至每盎司3,658.30 美元\n美元指數升至106.31\n\n\n焦點個股：\n\n美光(MU-US)早盤股價下跌7.45%，至每股795.75美元",
-            "美光第一季營收與獲利雙雙優於預期，但第二季營收預估中值為680億美元，僅略高於LSEG彙整的市場預期676.4億美元，周五盤前股價下跌5%。美光預估第二季調整後每股純益為43.50美元，上下浮動1美元，市場預期為42.33美元。記憶體類股同步走弱，Roundhill記憶體ETF(DRAM-US)盤前跌逾5%。",
-            "Nike(NKE-US)早盤股價下跌4.28%，至每股32.56美元",
-            "Nike第二季營收與獲利均低於華爾街預期，盤前股價下跌3%。單季營收為110.2億美元，每股純益0.37美元，低於分析師預期的111億美元與0.38美元。北美與大中華區銷售額均下滑。",
-            "今日關鍵經濟數據：\n\n\n美國12月密大消費者信心指數終值預期55.7，前值51.5\n\n\n華爾街分析：\n\n瑞士寶盛銀行策略師Racheter指出，那斯達克指數大漲4%，和大跌4%一樣，都可能反映市場承受壓力。美光本季營收展望雖略高於分析師預估，股價卻在盤前下挫逾6%，顯示部分投資人對AI需求的期待更高。美股剛寫下去年4月以來最強兩日反彈，又將迎來規模可能創紀錄的選擇權到期，他現階段傾向逢高賣出。",
-            "美銀策略師哈奈特則從12月的賣壓看見反彈機會。全球有91%的國家股價指數同時跌破50日與200日均線，觸發逆勢買進訊號。歷史上，訊號出現後四周，股市平均漲幅可達5%。不過，Panmure Liberum策略師Klement認為，隨著年底交易轉淡，反彈或能延續至年底，但到了明年1月，漲勢可能再度消退。"
+            "伊朗擴大攻擊中東油輪，市場重新計入荷姆茲海峽與波斯灣航運中斷的風險溢價，支撐原油守住本周大漲成果。周五(18日)布蘭特原油收盤站回90美元，創下兩個月來最大單周漲幅，終止連續第2周收跌。",
+            "布蘭特(Brent)原油期貨上漲36美分，漲幅0.4%，收在每桶90.02美元；美國西德州中級原油(WTI)期貨下跌26美分，跌幅0.32%，收在每桶81.25美元。本周Brent累計上漲6.2%，WTI累計上漲5.2%，兩者價差由8.15美元擴大至8.77美元。",
+            "周五(18日)盤中走勢震盪，Brent一度跌至88.47美元，隨後拉升至90.55美元；WTI盤中低點為80.36美元，高點約82美元。前一交易日Brent與WTI結算價分別為89.66美元與81.51美元，兩者周三(16日)與周四(17日)合計漲幅接近8%，為三個多月來最大兩日漲幅。",
+            "《路透社》報導指出，伊朗周四(17日)在中東各地攻擊至少8艘油輪，是今年2月美國與以色列對伊朗開戰以來，單日遇襲油輪數量最多的一次。其中6艘載有原油，攻擊還包括以無人機襲擊伊拉克巴斯拉港附近正在裝載燃料的兩艘油輪。",
+            "另一艘載有伊拉克原油的油輪，在距離巴斯拉港逾100海里處遇襲。伊朗本周還把攻擊範圍擴大至船對船轉運作業，顯示其施壓對象已從航行中的商船，延伸至維持中東原油出口的轉運節點。",
+            "不過，中東原油流量迄今仍具韌性。Kpler數據顯示，12月初中東石油運輸量接近戰前每日約2300萬桶水準；摩根大通指出，儘管敵對行動持續，該地區原油出口仍達戰前水準的110%，即使伊朗海上出口實際上已降至零。",
+            "歐盟Sentinel-1衛星周二(15日)在阿曼灣觀測到至少20對油輪進行貨物轉運，顯示大量原油仍在移動。Vortexa與Kpler數據也顯示，上月全球海上原油進口量創下紀錄，進一步凸顯供應尚未因攻擊而全面中斷。",
+            "Capital Economics資深經濟學家Hamad Hussain表示，近幾個月石油流量整體證明能抵禦航運攻擊，除非陸上石油基礎設施再遭破壞，否則油價短期內不太可能突破100美元。ICIS能源總監Ajay Parmar則指出，地緣政治局勢趨緩是市場轉趨樂觀的重要因素，若趨勢延續，美伊衝突明年初對油市的影響可能相對減弱。",
+            "市場同時消化供應過剩疑慮。國際能源總署(IEA)12月報告將2027年全球石油過剩預估由每日380萬桶下修至250萬桶，約占全球需求2.4%，主因是中東與俄羅斯供應風險升高。IEA將2027年全球供應預估下修每日130萬桶至1.069億桶。",
+            "IEA預估，全球供應今年將減少每日500萬桶，2027年再回升每日560萬桶，低於先前預估的每日660萬桶。需求方面，2026年全球需求預估減少每日270萬桶，2027年回升每日220萬桶至1.044億桶，仍低於2025年水準。",
+            "IEA也警告，補充已耗盡庫存與建立新戰略儲備，最終可能吸收大部分過剩。該機構指出，即使2027年出現每日250萬桶過剩，完全恢復2026年戰爭期間消耗的原油與凝析油庫存，仍可能需要等到2028年。",
+            "美國庫存數據同樣提供支撐。美國能源資訊署(EIA)公布，截至12月11日當周，美國商業原油庫存減少210萬桶至4.225億桶，為六周來首次下降，低於五年平均水準約1%；路透調查原預估增加86萬桶，美國石油協會(API)先前估計減少143.2萬桶。",
+            "成品油庫存表現分化。汽油庫存增加310萬桶至2.263億桶，高於預估增加210萬桶，並較五年平均水準高2%；餾分油庫存增加63.7萬桶至1.133億桶，低於預估增加170萬桶，仍較五年平均水準低5%。",
+            "美國原油產量維持高檔。EIA估計，美國原油產量每日1420萬桶，較前一周減少1.3萬桶；煉油廠原油加工量減少每日27.2萬桶，產能利用率下降0.8個百分點至96.9%。",
+            "鑽井活動持續增加。Baker Hughes數據顯示，截至12月18日當周，美國石油與天然氣鑽井總數增加4座至612座，為2024年4月以來最高，較去年同期增加70座或13%。其中石油鑽井增加4座至476座，為2025年4月以來最高，天然氣鑽井維持126座。",
+            "俄羅斯供應也面臨壓力。《路透社》報導，烏克蘭無人機攻擊燃料生產設施後，俄羅斯煉油廠12月迄今加工量維持蘇聯解體後低點，約為全國名目煉油產能一半，12月上半月平均每日約330萬桶。",
+            "需求端則出現買方觀望訊號。全球最大石油進口國中國與第三大進口國印度的煉油商，正延後簽署明年合約，雙方仍就採購量與合約條款談判；往年1月起生效的合約通常在10月底前完成。買方因中東不確定性，要求更強的拒絕權條款。",
+            "美國能源部長Chris Wright表示，將美國原油運往中國加工的潛在協議涉及民間企業，而非政府對政府談判，目前仍處於早期階段。美國總統川普本周稍早在佛羅里達州二十國集團峰會期間首度提及此事，細節仍相當有限。",
+            "油品市場緊張程度有所緩和。美國柴油期貨已轉入正價差結構，近月價格低於遠月價格，顯示戰爭初期推升至紀錄高點的燃料市場正在降溫，年底流動性下降也使油價更容易劇烈波動。",
+            "整體而言，本周油價大漲主要反映油輪攻擊推升的地緣政治風險溢價，而非中東出口已經全面中斷。IEA下修2027年過剩預估與美國原油庫存意外下降提供支撐，但出口流量韌性、供應過剩疑慮與美國鑽井數攀升，仍限制油價進一步上攻。",
+            "後續市場焦點將集中在伊朗是否持續擴大油輪與船對船轉運攻擊，以及荷姆茲海峽流量是否真正下滑。若攻擊波及陸上石油基礎設施或出口量明顯下降，油價可能進一步挑戰100美元；若中東出口維持戰前水準，市場定價重心恐重新轉向供應過剩與需求疲弱，短線漲勢將面臨獲利了結壓力。"
           ],
-          "paras_en": []
+          "paras_en": [
+            "Iran expanded attacks on Middle‑East tankers, prompting the market to re‑price the risk premium from potential disruptions in the Hormuz Strait and the Persian Gulf, supporting crude in preserving this week’s large gains. On Friday (the 18th) Brent closed at $90, marking the biggest weekly rise in two months and ending a second consecutive week of declines.",
+            "Brent crude futures rose 36 cents, up 0.4%, to $90.02 a barrel; U.S. West Texas Intermediate (WTI) futures fell 26 cents, down 0.32%, to $81.25 a barrel. This week Brent has gained 6.2% and WTI 5.2%, widening their spread from $8.15 to $8.77.",
+            "During Friday’s intraday session Brent fluctuated, dipping to $88.47 before climbing to $90.55; WTI’s intraday low was $80.36 and its high about $82. The previous day’s settlement prices were $89.66 for Brent and $81.51 for WTI, and the combined gain on Wednesday (the 16th) and Thursday (the 17th) was close to 8%, the largest two‑day rise in more than three months.",
+            "Reuters reported that Iran on Thursday (the 17th) attacked at least eight tankers across the Middle East, the highest single‑day tally since the U.S. and Israel began hostilities with Iran in February. Six of the vessels were carrying crude, and the attacks also included drone strikes on two tankers loading fuel near Basra, Iraq.",
+            "Another tanker carrying Iraqi crude was attacked more than 100 nautical miles from Basra. Iran also broadened its attacks this week to include ship‑to‑ship transfer operations, showing that its pressure is now extending from vessels at sea to the transshipment hubs that sustain Middle‑East oil exports.",
+            "Nevertheless, Middle‑East oil flows remain resilient. Kpler data show that early‑December regional oil transport volumes were close to the pre‑war daily level of about 23 million barrels; JPMorgan notes that despite ongoing hostilities, regional crude exports are still at 110% of pre‑war levels, even though Iran’s own maritime exports have effectively fallen to zero.",
+            "The EU’s Sentinel‑1 satellite observed on Tuesday (the 15th) at least 20 pairs of tankers conducting cargo transfers in the Gulf of Oman, indicating that large volumes of crude are still moving. Vortexa and Kpler data also show that global offshore crude imports hit a record last month, underscoring that supply has not been fully disrupted by the attacks.",
+            "Senior economist Hamad Hussain of Capital Economics said that oil flows over the past few months have proven able to withstand shipping attacks and that, unless on‑shore oil infrastructure is also damaged, prices are unlikely to break $100 in the short term. ICIS energy director Ajay Parmar added that the easing of geopolitical tensions is a key driver of market optimism and, if it continues, the impact of the U.S.–Iran conflict on oil markets could be muted by early next year.",
+            "Markets are also digesting concerns over excess supply. The International Energy Agency’s (IEA) December report trimmed its 2027 global oil surplus forecast from 3.8 million barrels per day to 2.5 million barrels, about 2.4% of demand, mainly because Middle‑East and Russian supply risks have risen. The agency also lowered its 2027 global supply estimate by 1.3 million barrels per day to 106.9 million barrels.",
+            "The IEA projects global supply this year will fall by 5 million barrels per day, then rise by 5.6 million barrels per day in 2027, below the earlier estimate of a 6.6 million‑barrel increase. On the demand side, it expects a 2.7 million‑barrel‑per‑day reduction in 2026 and a 2.2 million‑barrel‑per‑day rebound in 2027 to 104.4 million barrels, still below 2025 levels.",
+            "The IEA also warned that replenishing depleted inventories and building new strategic reserves could absorb most of the surplus. Even if a 2.5 million‑barrel‑per‑day excess materializes in 2027, fully restoring the crude and condensate stocks consumed during the 2026 war could take until 2028.",
+            "U.S. inventory data also provide support. The Energy Information Administration (EIA) reported that for the week ending Dec 11, commercial crude stocks fell by 2.1 million barrels to 422.5 million barrels, the first decline in six weeks and about 1% below the five‑year average. Reuters had previously expected a rise of 860,000 barrels, while the American Petroleum Institute (API) had earlier estimated a draw of 1.432 million barrels.",
+            "Refined product stocks showed mixed trends. Gasoline inventories rose by 3.1 million barrels to 226.3 million barrels, 210,000 barrels above the estimate and 2% above the five‑year average. Distillate stocks increased by 637,000 barrels to 113.3 million barrels, below the forecasted rise of 1.7 million barrels and 5% under the five‑year norm.",
+            "U.S. crude production remained high. The EIA estimates daily output at 14.2 million barrels, down 13,000 barrels from the prior week; refinery crude runs fell by 272,000 barrels per day, with capacity utilization slipping 0.8 percentage points to 96.9%.",
+            "Drilling activity kept climbing. Baker Hughes data show that in the week to Dec 18, total U.S. oil and gas rigs rose by four to 612, the highest level since April 2024 and up 70 rigs or 13% from a year ago. Oil rigs increased by four to 476, the most since April 2025, while gas rigs held steady at 126.",
+            "Russian supply is also under pressure. Reuters reported that after Ukrainian drone attacks on fuel‑production facilities, Russian refineries have processed at roughly half of their nominal capacity in December, the lowest level since the Soviet breakup, averaging about 3.3 million barrels per day in the first half of the month.",
+            "On the demand side, refiners in China—the world’s largest oil importer—and India, the third‑largest, are postponing signing next‑year contracts, with negotiations ongoing over volumes and terms. Contracts that normally take effect in January are usually finalized by the end of October; buyers are seeking stronger force‑majeure clauses amid Middle‑East uncertainty.",
+            "U.S. Energy Secretary Chris Wright said that a potential agreement to ship U.S. crude to China for processing involves private firms rather than a government‑to‑government deal and is still in early talks. Former President Trump first raised the issue earlier this week at the G20 summit in Florida, but details remain scant.",
+            "Tensions in the fuel market have eased somewhat. U.S. diesel futures have moved into a positive contango, with near‑month prices below farther‑month contracts, indicating that the fuel market, which spiked to record highs early in the war, is cooling and that lower year‑end liquidity makes prices more prone to sharp swings.",
+            "Overall, the week’s sharp oil‑price rally mainly reflects the geopolitical‑risk premium from tanker attacks rather than a complete shutdown of Middle‑East exports. The IEA’s lower 2027 surplus outlook and the unexpected U.S. crude‑stock draw support prices, but resilient export flows, lingering excess‑supply worries and rising U.S. rig counts keep further upside in check.",
+            "Future market focus will center on whether Iran continues to expand attacks on tankers and ship‑to‑ship transfers, and whether Hormuz traffic truly declines. If attacks spread to on‑shore oil infrastructure or export volumes fall markedly, prices could push toward $100; if Middle‑East exports stay at pre‑war levels, pricing may shift back to concerns over surplus and weak demand, putting short‑term gains under profit‑taking pressure."
+          ]
+        },
+        {
+          "news_id": "6698917",
+          "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
+          "title_en": "US Export Control Blacklist Surprises with Accton Technology Corporation Name! Hua Yun Listed, Accton Approved 454 Million NTD Warehouse Lease",
+          "publish_at": 1797624174,
+          "url": "https://news.cnyes.com/news/id/6698917",
+          "paras": [
+            "美國商務部工業暨安全局(BIS)周五(18日)宣布擴大出口管制實體清單(Entity List)，新增47個列管實體，其中包括台灣華運國際物流股份有限公司。值得注意的是，美方將與網通大廠智邦(2345-TW)英文公司名稱完全相同的「Accton Technology Corporation」列為華運的別名之一。根據智邦去年公告，該公司董事會曾通過向華運承租倉庫的計畫，預計交易金額約新台幣4.54億元。",
+            "根據美國《聯邦公報》預先公開的文件，新措施已於12月18日生效，預計12月22日正式刊登，涵蓋台灣、中國、日本、南韓、新加坡、馬來西亞及印尼等12個國家及地區，其中台灣共有12個實體及個人遭新增列管。",
+            "華運遭美列管 別名驚見智邦英文名稱\n\nBIS指出，包括華運在內的10個台灣實體及個人，涉及將用於開發尖端超級智慧(SI)技術的先進半導體及伺服器轉移至未經授權的終端使用者，美方認定這類活動有違美國國家安全及外交政策利益。",
+            "根據文件第23頁，華運國際物流(Fortune Global Logistics Co.)共有4個列管別名，其中包括「Accton Technology Corporation」，與智邦的英文公司名稱完全一致。",
+            "美方同時列出華運在桃園、新北及台北的7處地址，並規定所有受美國《出口管理條例》(EAR)管轄的品項均適用許可要求，相關許可申請原則上將遭拒絕。",
+            "根據公開公司登記資料，華運國際物流成立於2009年3月，實收資本額為新台幣1,000萬元，主要從事航空貨運承攬及報關服務，登記地址與美方文件所列其中一處地址相符。",
+            "智邦去年拍板4.54億元倉庫租賃案",
+            "值得注意的是，智邦曾於2025年12月18日在公開資訊觀測站發布重大訊息，宣布董事會通過桃園遠雄自貿港倉庫租賃案，交易相對人正是華運國際物流。",
+            "根據當時公告，智邦預計承租位於桃園市大園區航翔路85號、面積約4,738.93坪的倉庫，預計交易總金額約新台幣4.54億元(含稅)，租期自2026年1月1日至2031年1月31日。",
+            "智邦當時表示，這項交易是為了因應營運規劃，並在公告中明確將華運國際物流列為非關係人。",
+            "不過，美方文件並未具體說明為何將智邦英文公司名稱列為華運的別名，現有資料也不足以認定智邦本身遭到美國列管，或涉及美方所指的半導體及伺服器轉移活動。此次出口管制措施是否影響雙方租賃安排及智邦營運，仍有待相關企業及美方進一步說明。"
+          ],
+          "paras_en": [
+            "The U.S. Department of Commerce's Bureau of Industry and Security (BIS) announced on Friday (18th) that it is expanding its Entity List, adding 47 new entities, including Taiwan's Hua Yun International Logistics Co., Ltd. Notably, the U.S. has listed \"Accton Technology Corporation\"—the exact English name of the Taiwanese networking giant Accton (2345‑TW)—as one of Hua Yun’s aliases. According to Accton’s announcement last year, its board approved a plan to lease a warehouse from Hua Yun, with a projected transaction value of about NT$454 million.",
+            "According to a pre‑publication in the U.S. Federal Register, the new measure took effect on December 18 and is expected to be officially published on December 22. It covers 12 countries and regions, including Taiwan, China, Japan, South Korea, Singapore, Malaysia, and Indonesia, with 12 Taiwanese entities and individuals added to the list.",
+            "Hua Yun is listed by the U.S. and its alias is Accton’s English name.",
+            "BIS notes that the 10 Taiwanese entities and individuals, including Hua Yun, are involved in transferring advanced semiconductor and server technology used for developing cutting‑edge super‑intelligent (SI) technology to unauthorized end users, which the U.S. deems contrary to national security and foreign policy interests.",
+            "Page 23 of the document shows that Hua Yun International Logistics (Fortune Global Logistics Co.) has four listed aliases, one of which is \"Accton Technology Corporation,\" identical to Accton's English name.",
+            "The U.S. also lists seven addresses for Hua Yun in Taoyuan, New Taipei, and Taipei, and requires that all items subject to the U.S. Export Administration Regulations (EAR) be licensed, with licenses likely to be denied.",
+            "Public company registration data shows that Hua Yun International Logistics was founded in March 2009, has an authorized capital of NT$10 million, and primarily engages in air freight contracting and customs brokerage, with a registered address matching one of the U.S. listed locations.",
+            "Accton approved a 454 million NTD warehouse lease last year.",
+            "On December 18, 2025, Accton released a major announcement on the Open Information Observation Platform, stating that its board approved a lease of a warehouse at 85 Hangxiang Road, Dayuan District, Taoyuan City, with an area of about 4,738.93 ping, to Hua Yun International Logistics.",
+            "The announcement said the total transaction amount would be about NT$454 million (tax included), with a lease term from January 1, 2026 to January 31, 2031.",
+            "Accton stated that the transaction was to meet operational planning needs and explicitly listed Hua Yun International Logistics as a non‑affiliated party. However, the U.S. documents do not explain why Accton’s English name was listed as an alias of Hua Yun, and there is insufficient evidence to determine whether Accton itself is listed or involved in the semiconductor and server transfer activities cited by the U.S. Whether the export control measures will affect the lease arrangement or Accton's operations remains to be clarified by the companies and the U.S. authorities."
+          ]
+        },
+        {
+          "news_id": "6698921",
+          "title": "美光財報後一度崩跌近10% 為何反而是AI產業好兆頭？",
+          "title_en": "Why Micron's Stock Plummeted Nearly 10% After Its Earnings Yet Signals a Positive Outlook for the AI Industry",
+          "publish_at": 1797624023,
+          "url": "https://news.cnyes.com/news/id/6698921",
+          "paras": [
+            "儘管美光 (MU-US) 繳出創紀錄財報並宣布大規模股票回購計畫，股價週五 (18 日) 早盤仍暴跌近 10%。分析師指出，記憶體產業成長動能與毛利率見頂的疑慮升溫，但美光同步上修未來兩年資料中心記憶體需求預測，為人工智慧 (AI) 類股反彈行情提供支撐。",
+            "《巴隆周刊》(Barron's) 報導，投資電子報《Innovation Investor》分析師 Luke Lango 週五在報告中指出：「單看帳面數字，這又是一份極為亮眼的財報。」",
+            "截至 12 月 3 日止的 2027 會計年度第一季，美光營收年增 366% 至創紀錄的 636 億美元，每股盈餘年增 737% 至 39.93 美元，毛利率更高達 87%。",
+            "然而，美光 (MU-US) 週五早盤一度重挫 9.9%，恐創 11 月 24 日暴跌 11% 以來最大單日跌幅。其他記憶體類股也難逃賣壓，SanDisk (SNDK-US) 重挫近 10%，SK 海力士 (000660-KR) 下跌 6.5%。",
+            "營收季增率從 74% 降至 7% 記憶體景氣循環疑慮升溫",
+            "Lango 指出，美光營收季增率從今年稍早的 74%，先後降至 31% 和 17%，最新財測更顯示，下季營收季增率可能僅剩 7%。",
+            "他表示：「毛利率也已連續三季徘徊在 87% 左右。換句話說，營收成長動能連續四季放緩，毛利率也停滯不前。」",
+            "市場近期持續質疑 AI 及相關基礎建設支出的可持續性，記憶體零組件也在其中。在此背景下，投資人對記憶體產業景氣循環反轉的跡象格外敏感。",
+            "Lango 表示：「成長率和毛利率見頂，而在記憶體產業，這兩者通常會早於需求見頂。記憶體股的走勢取決於成長動能的方向，而這個方向已經改變。」",
+            "「記憶體業者必須交出完美的季度財報，才能抵銷市場對景氣下行週期的擔憂，而這一季並不完美。」他補充，美光股價在可預見的未來可能持續承壓。",
+            "美光上修兩年需求預測 HBM 市場明年估增至 2,000 億美元",
+            "不過，美光最新財報也為整體 AI 產業釋出正面訊號。",
+            "美光上修 2027 年及 2028 年全球資料中心動態隨機存取記憶體 (DRAM) 需求預測，並透露，直到 2028 年，客戶需求仍將超過可供應的數量。",
+            "美光預估，明年全球高頻寬記憶體 (HBM) 市場規模將擴大至目前的三倍，達約 2,000 億美元，伺服器出貨量至 2027 年也可望維持接近兩成的成長率。",
+            "儘管美光示警出口管制及資料中心融資等不利因素，《巴隆》指出，整體 AI 基礎建設前景依然樂觀，若投資人情緒轉趨正面，利多效應可能進一步擴散至美股大盤。",
+            "Lango 表示：「這份財報完整呈現了 AI 產業正經歷的轉變：支出增速略有放緩，但並未崩跌，支撐基礎建設擴張的需求依然非常強勁。」",
+            "「即使記憶體股在此止步，這仍足以讓近期 AI 類股的反彈行情暫時延續下去。」"
+          ],
+          "paras_en": [
+            "Despite Micron (MU-US) delivering a record-breaking earnings report and announcing a massive share‑buyback program, its stock fell almost 10% in early trading on Friday the 18th. Analysts say concerns are rising that growth momentum and gross margins in the memory sector may have peaked, but Micron’s upward revision of data‑center memory demand forecasts for the next two years provides support for a rebound in AI‑related stocks.",
+            "Barron’s reported that Innovation Investor analyst Luke Lango noted on Friday in his report: “Looking at the numbers alone, this is another exceptionally impressive earnings release.”",
+            "For the first quarter of its fiscal 2027 year ending December 3, Micron’s revenue jumped 366% year‑over‑year to a record $63.6 billion, earnings per share surged 737% to $39.93, and gross margin reached an astonishing 87%.",
+            "Nevertheless, Micron (MU-US) briefly tumbled 9.9% in early Friday trading, threatening to mark its biggest single‑day drop since the 11% plunge on November 24. Other memory stocks weren’t spared either, with SanDisk (SNDK-US) sliding nearly 10% and SK Hynix (000660‑KR) down 6.5%.",
+            "Revenue quarter‑over‑quarter growth fell from 74% to 7%, stoking worries about the memory‑industry cycle.",
+            "Lango pointed out that Micron’s quarterly revenue growth fell from 74% earlier this year to 31% and then 17%, and the latest outlook suggests next quarter’s growth could be as low as 7%.",
+            "He added: “Gross margin has also hovered around 87% for three consecutive quarters. In other words, revenue growth momentum has slowed for four quarters in a row, and margins have stalled.”",
+            "Markets have recently been questioning the sustainability of AI‑related and infrastructure spending, and memory components are part of that scrutiny. In this context, investors are especially sensitive to any signs of a reversal in the memory‑industry cycle.",
+            "Lango said: “Growth rates and margins have peaked, and in the memory business those two metrics usually top out before demand does. The trajectory of memory stocks depends on the direction of growth momentum, and that direction has now changed.”",
+            "“Memory makers need to deliver flawless quarterly results to offset market worries about a down‑turn cycle, and this quarter was not flawless,” he added, noting that Micron’s share price could remain under pressure in the foreseeable future.",
+            "Micron raises two‑year demand forecast; HBM market projected to reach $200 billion next year",
+            "However, Micron’s latest earnings also send a positive signal to the broader AI sector.",
+            "Micron upgraded its 2027 and 2028 global data‑center DRAM demand forecasts and disclosed that customer demand will continue to outstrip supply through 2028.",
+            "Micron estimates the global high‑bandwidth memory (HBM) market will triple by next year to roughly $200 billion, and server shipments are expected to maintain close to a 20% annual growth rate through 2027.",
+            "Although Micron warned of headwinds such as export controls and data‑center financing, Barron’s said the overall AI infrastructure outlook remains upbeat, and if investor sentiment turns positive, the tailwinds could spread to the broader US equity market.",
+            "Lango said: “The report fully reflects the shift the AI industry is undergoing: spending growth has eased slightly but has not collapsed, and demand for infrastructure expansion remains very strong.”",
+            "“Even if memory stocks pause here, that alone is enough to keep the recent AI‑sector rebound alive for the time being.”"
+          ]
+        },
+        {
+          "news_id": "6698879",
+          "title": "Nike下半財年擬凍結招募 財務長估未來12個月營收減40億美元",
+          "title_en": "Nike Plans Hiring Freeze for Second Half of Fiscal Year, CFO Predicts $4 B Revenue Decline Over Next 12 Months",
+          "publish_at": 1797620407,
+          "url": "https://news.cnyes.com/news/id/6698879",
+          "paras": [
+            "《彭博》報導，Nike(NKE-US)計劃在明年5月底結束的2027會計年度下半年凍結招募，僅持續招聘關鍵職位，並將縮減差旅。財務長Dave Denton在財報公布後的全員會議上透露，預估公司未來12個月營收將減少40億美元。讓他擔心的是，運動用品市場仍在成長，Nike的市占率卻持續流失。",
+            "根據《彭博》取得的會議錄音，Denton周四告訴員工，競爭對手的生意將增加50億美元。他說：「市場正在擴大，他們正在搶走我們的市占，還拿到了更多生意。」他表示，Nike目前沒有哪一塊業務的規模和成長力道，足以抵銷其他部門的疲弱表現。",
+            "執行長Elliott Hill主導的轉型仍面臨阻力。Nike的運動休閒產品、中國市場與Jordan品牌業務持續低迷，涵蓋跑步、籃球等項目的專業運動業務，上季銷售也轉為小幅下滑。管理層上月已在投資人日表示，預計營收至少還會下滑兩年，之後才有望恢復與整體市場相當的成長步調。",
+            "《路透》報導，Nike高層在周四的財報電話會議上也指出，關稅與北美出貨延誤將為下半財年增添壓力。公司先前已宣布，計劃透過裁減人力與調整組織架構，在五年內節省25億美元。Nike第二季營收低於華爾街預期，股價周五盤中一度下跌6.1%。",
+            "Denton當天特地穿了一雙紅鞋出席員工會議。他解釋，選紅色是因為財報上「有太多紅色」，也告訴員工，希望有一天能換上綠鞋。他還補了一句：「我也有黃色的。」"
+          ],
+          "paras_en": [
+            "Bloomberg reports that Nike (NKE-US) plans to freeze hiring for the second half of its 2027 fiscal year, which ends at the end of May next year, limiting recruitment to only critical positions and cutting travel expenses. CFO Dave Denton disclosed at an all‑hands meeting after the earnings release that the company expects revenue to drop by $4 billion over the next twelve months. He expressed concern that, while the sports‑apparel market is still growing, Nike’s market share continues to erode.",
+            "According to a recording of the meeting obtained by Bloomberg, Denton told employees on Thursday that competitors’ business will increase by $5 billion. He said, “The market is expanding, they are taking our share and winning more business.” He added that no Nike segment currently has the scale or growth momentum to offset the weakness in other areas.",
+            "CEO Elliott Hill’s transformation effort still faces resistance. Nike’s athleisure line, its China market and the Jordan brand remain sluggish, and professional‑sports categories such as running and basketball also saw a slight sales decline last quarter. Management told investors last month that revenue is expected to keep falling for at least two more years before it can return to a growth rate comparable with the overall market.",
+            "Reuters reported that senior Nike executives also noted at Thursday’s earnings call that tariffs and North‑American shipping delays will add pressure in the second half of the fiscal year. The company previously announced a plan to cut $2.5 billion in costs over five years through workforce reductions and organizational restructuring. Nike’s second‑quarter revenue missed Wall Street expectations, and the stock fell as much as 6.1% intraday on Friday.",
+            "Denton wore a pair of red shoes to the employee meeting that day. He explained that he chose red because the earnings report was “full of red,” and told staff he hopes to one day switch to green shoes. He added, “I also have yellow ones.”"
+          ]
+        },
+        {
+          "news_id": "6698898",
+          "title": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列",
+          "title_en": "U.S. Export Blacklist Adds 47 Entities, Taiwan Accounts for 12; Listed Companies Include Dejin Technology and Ubitus Taiwan",
+          "publish_at": 1797620375,
+          "url": "https://news.cnyes.com/news/id/6698898",
+          "paras": [
+            "美國商務部工業與安全局 (BIS) 周五 (18 日) 將 47 個實體列入出口管制「實體清單」，其中台灣名下新增 10 家企業及 2 名個人，包括上櫃公司德晉科技 (3466-TW) 與優必達台灣。新加坡資料中心業者 Megaspeed 的印尼子公司也在這次名單上。新規同日生效。",
+            "台灣名下新增 12 筆 德晉、優必達台灣入列\n\nBIS 在公告中指出，德晉科技 (Skardin Industrial Corporation)、優必達台灣 (Ubitus Taiwan Limited)、台灣天虎國際物流 (Air Tiger Express Logistics (Taiwan) Co., Ltd.)、飛虎智能 (Flying Tiger Technology Co., Ltd.)、華運國際物流 (Fortune Global Logistics Co.)、長頴國際貿易 (Long Wins Ltd.)、商富 (Shang Fu Co., Ltd.) 及塞席爾商速朋科技 (Super Pendl Technology Co., Ltd.) 等 8 家企業，以及 2 名個人，因被美方認定涉及將可用於超級智慧 (SI) 研發的先進半導體及伺服器轉供未經授權的終端用戶而入列。優必達的日本公司 Ubitus KK 也同時被列入日本名下。",
+            "另外兩家為 Alprotek Technology Limited 與瑞仕通科技有限公司 (Redstone Auto Electrics Co., Ltd.)。BIS 認定，兩家公司有將先進運算品項轉供中國用於超級智慧研發的風險，並在最終用途查核中有拖延、規避或誤導行為，因此入列。向這 12 個實體供應受美國《出口管理條例》管制的品項，須取得許可，美方原則上不予核准。",
+            "Megaspeed 印尼子公司入列 新加坡母公司上月已列名\n\n這次新增名單涵蓋 12 個司法管轄區，另修訂 3 筆既有項目。最終規則已預先公開，預定於 12 月 22 日正式刊登。",
+            "BIS 認定，Megaspeed 印尼子公司有重大風險涉及將先進運算產品轉供美方關切的用途或用戶，包括向境外受關切用戶提供大量遠端算力。Megaspeed 的新加坡母公司已於 11 月列入實體清單。",
+            "名單公布前一天，美國商務部長盧特尼克 (Howard Lutnick) 才因輝達 (NVDA-US) 先進晶片流入中國一事在參院接受質詢。民主黨籍參議員范霍倫 (Chris Van Hollen) 當時指出，在這一批名單公布前，商務部今年僅新增 7 個實體，遠少於 2024 年的 494 個。"
+          ],
+          "paras_en": [
+            "On Friday (the 18th), the U.S. Department of Commerce’s Bureau of Industry and Security (BIS) added 47 entities to the export control \"Entity List,\" including ten Taiwanese companies and two individuals. Among the Taiwanese additions are the over‑the‑counter listed company Dejin Technology (3466‑TW) and Ubitus Taiwan. Singapore‑based data‑center operator Megaspeed’s Indonesian subsidiary also appears on the list. The new rules take effect the same day.",
+            "The BIS announcement lists eight Taiwanese firms—Dejin Technology (Skardin Industrial Corporation), Ubitus Taiwan (Ubitus Taiwan Limited), Air Tiger Express Logistics (Taiwan) Co., Ltd., Flying Tiger Technology Co., Ltd., Fortune Global Logistics Co., Hong Long International Trade Ltd., Shang Fu Co., Ltd., and Super Pendl Technology Co., Ltd.—as well as two individuals, citing their involvement in the unauthorised re‑export of advanced semiconductors and servers that could be used for super‑intelligence (SI) research. Ubitus’s Japanese parent, Ubitus KK, was also added under Japan’s jurisdiction.",
+            "The other two entities are Alprotek Technology Limited and Redstone Auto Electrics Co., Ltd. BIS determined that both companies pose a risk of supplying advanced computing items to China for super‑intelligence development and have engaged in delays, evasion or misleading behavior during end‑use verification, leading to their inclusion. Supplying any U.S. Export Administration Regulation‑controlled items to these 12 entities now requires a licence, which the United States will generally deny.",
+            "Megaspeed’s Indonesian subsidiary was added to the list, following the inclusion of its Singapore parent last month. The latest additions cover 12 jurisdictions and revise three existing entries. The final rule has been pre‑published and is slated for formal publication on December 22.",
+            "BIS concluded that Megaspeed’s Indonesian subsidiary presents a significant risk of diverting advanced computing products to uses or users of U.S. concern, including providing large volumes of remote computing power to overseas entities under scrutiny. The Singapore parent company was placed on the Entity List in November.",
+            "The day before the list was released, U.S. Commerce Secretary Howard Lutnick was questioned in the Senate about Nvidia (NVDA‑US) advanced chips flowing into China. Democratic Senator Chris Van Hollen noted that, prior to this batch, the Commerce Department had added only seven entities this year—far fewer than the 494 added in 2024."
+          ]
+        },
+        {
+          "news_id": "6698804",
+          "title": "AI紅利才寫到第1章！前達拉斯Fed總裁：聯準會得先打通膨",
+          "title_en": "AI Benefits Are Only in Chapter One! Former Dallas Fed President: The Fed Must Tackle Inflation First",
+          "publish_at": 1797619924,
+          "url": "https://news.cnyes.com/news/id/6698804",
+          "paras": [
+            "據《彭博》報導，高盛 (GS-US) 副董事長、前達拉斯聯邦準備銀行總裁卡普蘭 (Robert Kaplan) 周五 (18 日) 表示，人工智慧 (AI) 提升生產力、緩解物價壓力的效果還需要數年才能看清，聯準會 (Fed) 現階段仍須優先對抗通膨。他支持 Fed 上周升息 1 碼，但也警告，升息可能加重房市疲弱，甚至反過來推高租金。",
+            "卡普蘭接受《彭博電視》訪問時指出，Fed 同時面對原油與柴油供應衝擊、AI 資本支出熱潮，以及美國國防支出增加等壓力。貨幣政策無法解決供應問題，但可以透過讓需求降溫，減輕物價上漲的壓力。",
+            "AI 投資已上路 生產力效益仍待驗證\n\n華爾街目前的注意力多集中在資料中心、晶片和電力支出。卡普蘭認為，AI 要壓低通膨，得靠企業普遍導入後帶動生產力提升，以較少人力和成本產出更多，但這個效果目前還看不到，Fed 恐怕還得等一段時間，才能看到具體證據。",
+            "「如果這是一本有 15 章的書，我們現在大概才讀到第一、第二章。」卡普蘭說，AI 要在企業內更深入、更廣泛地使用，還需要數年，屆時才會更清楚哪些用途真正有效。",
+            "升息壓抑需求 也可能推高租金\n\n卡普蘭指出，房市本就疲弱，利率走高會削弱購屋者的負擔能力，也讓新建案更難取得融資。若出租住宅供給因此受限，公寓房東就可能調漲租金，而租金是服務業通膨的重要組成。",
+            "他說，提高聯邦基金利率會讓需求降溫，但對租金的影響可能出乎意料。",
+            "大型企業徵才恐放慢 新增就業更仰賴小企業\n\n卡普蘭也預期，隨著 AI 提高生產力，大型企業整體就業成長可能偏弱，新工作將更仰賴新創事業與小型企業。他接觸的企業多半對導入 AI 的經驗持正面看法，儘管效益仍難量化，許多企業認為，員工人數即使持平或減少，業務仍能成長得更快。"
+          ],
+          "paras_en": [
+            "According to Bloomberg, Goldman Sachs (GS-US) Vice Chairman and former Dallas Federal Reserve Bank President Robert Kaplan said on Friday (the 18th) that the productivity gains and price‑pressure relief from artificial intelligence (AI) will take several years to become clear, and that the Federal Reserve must still prioritize fighting inflation at this stage. He supported the Fed’s one‑point rate hike last week but warned that raising rates could further weaken the housing market and even push rents higher.",
+            "In an interview with Bloomberg Television, Kaplan noted that the Fed is simultaneously dealing with shocks to crude oil and diesel supplies, a wave of AI capital spending, and rising U.S. defense outlays. Monetary policy cannot solve supply‑side problems, but it can cool demand and thereby ease upward pressure on prices.",
+            "AI investment is already underway, but the productivity benefits remain to be proven. Wall Street’s current focus is on data centers, chips and electricity costs. Kaplan believes that for AI to lower inflation, firms must broadly adopt it to boost productivity—producing more with fewer workers and lower costs—but that effect has not yet materialized, and the Fed will likely have to wait for concrete evidence.",
+            "“If this were a book with 15 chapters, we’re only about at the first or second chapter now,” Kaplan said. He added that it will take several years for AI to be used more deeply and widely within companies, at which point it will become clearer which applications are truly effective.",
+            "Rate hikes suppress demand and could also raise rents. Kaplan pointed out that the housing market is already weak; higher rates reduce homebuyers’ purchasing power and make financing new construction projects more difficult. If the supply of rental units is constrained as a result, landlords may raise rents, and rent is a key component of services‑inflation.",
+            "He said that raising the federal funds rate will cool demand, but its impact on rents could be unexpected.",
+            "Kaplan also expects that as AI boosts productivity, employment growth at large firms may be relatively modest, with new jobs relying more on startups and small businesses. Most of the companies he interacts with view AI adoption positively, even though the benefits are still hard to quantify; many believe that even with flat or reduced headcounts, their business can grow faster."
+          ]
+        },
+        {
+          "news_id": "6698752",
+          "title": "銅價自高點跌約2成！AI熱潮退燒 明年能否重返榮光？",
+          "title_en": "Copper Prices Drop About 20% From Their Peak! AI Boom Cools, Will It Reclaim Glory Next Year?",
+          "publish_at": 1797619268,
+          "url": "https://news.cnyes.com/news/id/6698752",
+          "paras": [
+            "據《CNBC》報導，曾因 AI 建設熱潮衝上歷史新高的銅價，目前已較 9 月高點回落約 2 成。摩根士丹利 (MS-US) 指出，銅的淨多頭部位降至 2024 年初以來最低，預估 2027 年銅價將小幅反彈，第四季倫敦銅價上看每噸 13,250 美元，但仍難回到今年高點。升息、美元走強、資料中心建設進度及美國精煉銅關稅，將左右反彈幅度。",
+            "銅價 9 月 9 日創下歷史新高，紐約 COMEX 期銅盤中一度觸及每磅 6.89 美元，倫敦金屬交易所 (LME) 三個月期銅則達每噸 14,858 美元。但隨著投資人在年底大舉轉為賣方，銅價和黃金、白銀及比特幣一樣漲勢未能延續。截至周五 (18 日) 上午，COMEX 期銅約報每磅 5.44 美元，LME 期銅約每噸 11,998 美元。",
+            "大摩金屬與礦業策略主管 Amy Gower 表示：「價格和部位都經歷了大幅修正。」她認為，這代表銅價有「小幅反彈的空間」，但大摩「不認為價格會回到今年的水準」。",
+            "升息與強勢美元壓抑需求\n\n聯準會本月稍早年內第二度升息，並暗示 2027 年可能再升息兩到三次。利率上升會抑制營建活動，並推高庫存融資成本。美元走強也讓非美元持有者購買銅的成本上升，ICE 美元指數 12 月 16 日一度突破 106.65，創 52 周新高。",
+            "AI 建設放緩、晶片出口管制添變數\n\n銅的導電性佳，是 AI 基礎建設的重要材料。Gower 指出，目前約 2% 的銅用於資料中心，但在大摩的模型中，資料中心貢獻了 2026 年約 25% 的需求成長。若 AI 相關股市情緒好轉，銅價可能有上行空間，但若資料中心建設預估持續下修，則會構成下行風險。",
+            "U.S. Bank Asset Management Group 資深投資策略總監 Rob Haworth 表示，市場目前處於觀望，想了解資料中心建設會延後多久。他指出，德州等州放慢資料中心審批，聯邦晶片出口管制也存在不確定性。「如果拿不到晶片，在確保晶片供應之前，就不會建置相關基礎設施。」",
+            "不過，力拓 (RIO-US) 計畫在未來幾年額外投入 40 億美元發展銅礦專案，執行長 Simon Trott 認為資料中心仍是成長機會。",
+            "精煉銅關稅成最大變數\n\n美國已對半成品銅課徵 50% 關稅，部分含銅製品也適用不同稅率。商務部並建議自 2027 年 1 月 1 日起對精煉銅分階段課徵 15% 關稅，2028 年提高至 30%，但最終決定尚未出爐。",
+            "大摩估計，美國今年將囤積約 90 萬噸銅，占精煉銅需求的 3.3%，但明年囤貨速度可能放緩。大摩在報告中指出，若關稅延後或分階段實施，囤貨將持續但速度減慢；若不課關稅或採單一稅率，美國進口將減少，使全球市場供應轉為寬鬆，銅價難以重返 2026 年高峰。",
+            "此外，中國作為全球最大銅消費國之一，可能趁機回補庫存，但營建放緩與房市下滑也可能拖累需求。",
+            "大摩預估明年 LME 銅價 12,800 至 13,250 美元\n\n大摩預估，LME 銅價 2027 年第一季為每噸 12,800 美元，第二、三季 13,200 美元，第四季 13,250 美元。由於預期明年礦場供給成長有限，市場將呈現供不應求，銅價可能因此略為走高。",
+            "VistaShares 投資長 David Fetherstonhaugh 則預估，銅價 2027 年將先回檔約 8%，再於年底前回升至每噸約 13,500 美元。他說：「2027 年初可能因美元和關稅而大幅波動，短期要謹慎，長期則看多。」"
+          ],
+          "paras_en": [
+            "According to CNBC, copper prices, which surged to historic highs amid the AI construction boom, have now fallen about 20% from the September peak. Morgan Stanley (MS-US) notes that net long positions in copper have slipped to their lowest since early 2024 and forecasts a modest rebound by 2027, with fourth‑quarter London copper prices projected up to $13,250 per tonne, though still unlikely to retake this year’s highs. Interest‑rate hikes, a stronger dollar, data‑center construction progress and U.S. refined‑copper tariffs will shape the rebound’s magnitude.",
+            "Copper hit a historic high on September 9, with New York COMEX futures briefly reaching $6.89 per pound and three‑month LME copper climbing to $14,858 per tonne. As investors turned sharply to the sell side at year‑end, copper’s rally stalled, mirroring gold, silver and Bitcoin. By Friday morning (the 18th), COMEX copper was around $5.44 per pound and LME copper about $11,998 per tonne.",
+            "Morgan Stanley metals and mining strategist Amy Gower said, “Prices and positions have undergone a major correction.” She believes this leaves “some room for a modest rebound,” but Morgan Stanley “doesn’t think prices will return to this year’s level.”",
+            "Higher rates and a strong dollar suppress demand. The Fed delivered its second rate hike of the year earlier this month and hinted at two to three more hikes by 2027. Rising rates curb construction activity and raise inventory financing costs. A stronger dollar also raises the cost for non‑dollar holders to buy copper; the ICE U.S. Dollar Index briefly broke 106.65 on Dec 16, a 52‑week high.",
+            "AI construction is slowing and chip export controls add uncertainty. Copper’s excellent conductivity makes it a key material for AI infrastructure. Gower notes that roughly 2% of copper is used in data centers today, yet Morgan Stanley’s model attributes about 25% of 2026 demand growth to data centers. If AI‑related equity sentiment improves, copper could rise, but continued downward revisions to data‑center build‑outs would pose downside risk.",
+            "U.S. Bank Asset Management Group senior investment strategist Rob Haworth said the market is now watching to see how long data‑center construction may be delayed. He pointed to slower approvals in states like Texas and lingering uncertainty around federal chip export controls, adding, “If chips can’t be obtained, infrastructure won’t be built until supply is secured.”",
+            "Nonetheless, Rio Tinto (RIO-US) plans to invest an additional $4 billion over the next few years in copper‑mining projects, and CEO Simon Trott still sees data centers as a growth opportunity.",
+            "Refined‑copper tariffs are the biggest variable. The United States has imposed a 50% tariff on semi‑finished copper, with varying rates on some copper‑containing products. The Commerce Department has proposed a phased tariff on refined copper of 15% starting Jan 1 2027, rising to 30% in 2028, though a final decision is pending.",
+            "Morgan Stanley estimates the U.S. will stockpile about 900,000 tonnes of copper this year, roughly 3.3% of refined‑copper demand, but expects the pace to slow next year. The firm notes that if tariffs are delayed or phased, stocking will continue but at a slower rate; if no tariff or a single rate is applied, U.S. imports would fall, loosening global supply and making it hard for copper to retake its 2026 peak.",
+            "China, as one of the world’s largest copper consumers, may use the opportunity to rebuild inventories, but slower construction and a weakening housing market could also drag demand down.",
+            "Morgan Stanley projects LME copper at $12,800 to $13,250 in 2027. It forecasts LME copper at $12,800 per tonne in Q1 2027, $13,200 in Q2 and Q3, and $13,250 in Q4, citing limited mine‑supply growth next year that could create a slight supply‑demand imbalance and modest price gains.",
+            "VistaShares chief investment officer David Fetherstonhaugh expects copper to dip about 8% in early 2027 before climbing back to roughly $13,500 per tonne by year‑end. He said, “Early 2027 may see sharp swings due to the dollar and tariffs; be cautious short‑term, but bullish long‑term.”"
+          ]
         }
       ]
     },
@@ -215,6 +274,62 @@
       "key": "tw_stock",
       "label": "台股焦點",
       "items": [
+        {
+          "news_id": "6698917",
+          "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
+          "title_en": "US Export Control Blacklist Surprises with Accton Technology Corporation Name! Hua Yun Listed, Accton Approved 454 Million NTD Warehouse Lease",
+          "publish_at": 1797624174,
+          "url": "https://news.cnyes.com/news/id/6698917",
+          "paras": [
+            "美國商務部工業暨安全局(BIS)周五(18日)宣布擴大出口管制實體清單(Entity List)，新增47個列管實體，其中包括台灣華運國際物流股份有限公司。值得注意的是，美方將與網通大廠智邦(2345-TW)英文公司名稱完全相同的「Accton Technology Corporation」列為華運的別名之一。根據智邦去年公告，該公司董事會曾通過向華運承租倉庫的計畫，預計交易金額約新台幣4.54億元。",
+            "根據美國《聯邦公報》預先公開的文件，新措施已於12月18日生效，預計12月22日正式刊登，涵蓋台灣、中國、日本、南韓、新加坡、馬來西亞及印尼等12個國家及地區，其中台灣共有12個實體及個人遭新增列管。",
+            "華運遭美列管 別名驚見智邦英文名稱\n\nBIS指出，包括華運在內的10個台灣實體及個人，涉及將用於開發尖端超級智慧(SI)技術的先進半導體及伺服器轉移至未經授權的終端使用者，美方認定這類活動有違美國國家安全及外交政策利益。",
+            "根據文件第23頁，華運國際物流(Fortune Global Logistics Co.)共有4個列管別名，其中包括「Accton Technology Corporation」，與智邦的英文公司名稱完全一致。",
+            "美方同時列出華運在桃園、新北及台北的7處地址，並規定所有受美國《出口管理條例》(EAR)管轄的品項均適用許可要求，相關許可申請原則上將遭拒絕。",
+            "根據公開公司登記資料，華運國際物流成立於2009年3月，實收資本額為新台幣1,000萬元，主要從事航空貨運承攬及報關服務，登記地址與美方文件所列其中一處地址相符。",
+            "智邦去年拍板4.54億元倉庫租賃案",
+            "值得注意的是，智邦曾於2025年12月18日在公開資訊觀測站發布重大訊息，宣布董事會通過桃園遠雄自貿港倉庫租賃案，交易相對人正是華運國際物流。",
+            "根據當時公告，智邦預計承租位於桃園市大園區航翔路85號、面積約4,738.93坪的倉庫，預計交易總金額約新台幣4.54億元(含稅)，租期自2026年1月1日至2031年1月31日。",
+            "智邦當時表示，這項交易是為了因應營運規劃，並在公告中明確將華運國際物流列為非關係人。",
+            "不過，美方文件並未具體說明為何將智邦英文公司名稱列為華運的別名，現有資料也不足以認定智邦本身遭到美國列管，或涉及美方所指的半導體及伺服器轉移活動。此次出口管制措施是否影響雙方租賃安排及智邦營運，仍有待相關企業及美方進一步說明。"
+          ],
+          "paras_en": [
+            "The U.S. Department of Commerce's Bureau of Industry and Security (BIS) announced on Friday (18th) that it is expanding its Entity List, adding 47 new entities, including Taiwan's Hua Yun International Logistics Co., Ltd. Notably, the U.S. has listed \"Accton Technology Corporation\"—the exact English name of the Taiwanese networking giant Accton (2345‑TW)—as one of Hua Yun’s aliases. According to Accton’s announcement last year, its board approved a plan to lease a warehouse from Hua Yun, with a projected transaction value of about NT$454 million.",
+            "According to a pre‑publication in the U.S. Federal Register, the new measure took effect on December 18 and is expected to be officially published on December 22. It covers 12 countries and regions, including Taiwan, China, Japan, South Korea, Singapore, Malaysia, and Indonesia, with 12 Taiwanese entities and individuals added to the list.",
+            "Hua Yun is listed by the U.S. and its alias is Accton’s English name.",
+            "BIS notes that the 10 Taiwanese entities and individuals, including Hua Yun, are involved in transferring advanced semiconductor and server technology used for developing cutting‑edge super‑intelligent (SI) technology to unauthorized end users, which the U.S. deems contrary to national security and foreign policy interests.",
+            "Page 23 of the document shows that Hua Yun International Logistics (Fortune Global Logistics Co.) has four listed aliases, one of which is \"Accton Technology Corporation,\" identical to Accton's English name.",
+            "The U.S. also lists seven addresses for Hua Yun in Taoyuan, New Taipei, and Taipei, and requires that all items subject to the U.S. Export Administration Regulations (EAR) be licensed, with licenses likely to be denied.",
+            "Public company registration data shows that Hua Yun International Logistics was founded in March 2009, has an authorized capital of NT$10 million, and primarily engages in air freight contracting and customs brokerage, with a registered address matching one of the U.S. listed locations.",
+            "Accton approved a 454 million NTD warehouse lease last year.",
+            "On December 18, 2025, Accton released a major announcement on the Open Information Observation Platform, stating that its board approved a lease of a warehouse at 85 Hangxiang Road, Dayuan District, Taoyuan City, with an area of about 4,738.93 ping, to Hua Yun International Logistics.",
+            "The announcement said the total transaction amount would be about NT$454 million (tax included), with a lease term from January 1, 2026 to January 31, 2031.",
+            "Accton stated that the transaction was to meet operational planning needs and explicitly listed Hua Yun International Logistics as a non‑affiliated party. However, the U.S. documents do not explain why Accton’s English name was listed as an alias of Hua Yun, and there is insufficient evidence to determine whether Accton itself is listed or involved in the semiconductor and server transfer activities cited by the U.S. Whether the export control measures will affect the lease arrangement or Accton's operations remains to be clarified by the companies and the U.S. authorities."
+          ]
+        },
+        {
+          "news_id": "6698898",
+          "title": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列",
+          "title_en": "U.S. Export Blacklist Adds 47 Entities, Taiwan Accounts for 12; Listed Companies Include Dejin Technology and Ubitus Taiwan",
+          "publish_at": 1797620375,
+          "url": "https://news.cnyes.com/news/id/6698898",
+          "paras": [
+            "美國商務部工業與安全局 (BIS) 周五 (18 日) 將 47 個實體列入出口管制「實體清單」，其中台灣名下新增 10 家企業及 2 名個人，包括上櫃公司德晉科技 (3466-TW) 與優必達台灣。新加坡資料中心業者 Megaspeed 的印尼子公司也在這次名單上。新規同日生效。",
+            "台灣名下新增 12 筆 德晉、優必達台灣入列\n\nBIS 在公告中指出，德晉科技 (Skardin Industrial Corporation)、優必達台灣 (Ubitus Taiwan Limited)、台灣天虎國際物流 (Air Tiger Express Logistics (Taiwan) Co., Ltd.)、飛虎智能 (Flying Tiger Technology Co., Ltd.)、華運國際物流 (Fortune Global Logistics Co.)、長頴國際貿易 (Long Wins Ltd.)、商富 (Shang Fu Co., Ltd.) 及塞席爾商速朋科技 (Super Pendl Technology Co., Ltd.) 等 8 家企業，以及 2 名個人，因被美方認定涉及將可用於超級智慧 (SI) 研發的先進半導體及伺服器轉供未經授權的終端用戶而入列。優必達的日本公司 Ubitus KK 也同時被列入日本名下。",
+            "另外兩家為 Alprotek Technology Limited 與瑞仕通科技有限公司 (Redstone Auto Electrics Co., Ltd.)。BIS 認定，兩家公司有將先進運算品項轉供中國用於超級智慧研發的風險，並在最終用途查核中有拖延、規避或誤導行為，因此入列。向這 12 個實體供應受美國《出口管理條例》管制的品項，須取得許可，美方原則上不予核准。",
+            "Megaspeed 印尼子公司入列 新加坡母公司上月已列名\n\n這次新增名單涵蓋 12 個司法管轄區，另修訂 3 筆既有項目。最終規則已預先公開，預定於 12 月 22 日正式刊登。",
+            "BIS 認定，Megaspeed 印尼子公司有重大風險涉及將先進運算產品轉供美方關切的用途或用戶，包括向境外受關切用戶提供大量遠端算力。Megaspeed 的新加坡母公司已於 11 月列入實體清單。",
+            "名單公布前一天，美國商務部長盧特尼克 (Howard Lutnick) 才因輝達 (NVDA-US) 先進晶片流入中國一事在參院接受質詢。民主黨籍參議員范霍倫 (Chris Van Hollen) 當時指出，在這一批名單公布前，商務部今年僅新增 7 個實體，遠少於 2024 年的 494 個。"
+          ],
+          "paras_en": [
+            "On Friday (the 18th), the U.S. Department of Commerce’s Bureau of Industry and Security (BIS) added 47 entities to the export control \"Entity List,\" including ten Taiwanese companies and two individuals. Among the Taiwanese additions are the over‑the‑counter listed company Dejin Technology (3466‑TW) and Ubitus Taiwan. Singapore‑based data‑center operator Megaspeed’s Indonesian subsidiary also appears on the list. The new rules take effect the same day.",
+            "The BIS announcement lists eight Taiwanese firms—Dejin Technology (Skardin Industrial Corporation), Ubitus Taiwan (Ubitus Taiwan Limited), Air Tiger Express Logistics (Taiwan) Co., Ltd., Flying Tiger Technology Co., Ltd., Fortune Global Logistics Co., Hong Long International Trade Ltd., Shang Fu Co., Ltd., and Super Pendl Technology Co., Ltd.—as well as two individuals, citing their involvement in the unauthorised re‑export of advanced semiconductors and servers that could be used for super‑intelligence (SI) research. Ubitus’s Japanese parent, Ubitus KK, was also added under Japan’s jurisdiction.",
+            "The other two entities are Alprotek Technology Limited and Redstone Auto Electrics Co., Ltd. BIS determined that both companies pose a risk of supplying advanced computing items to China for super‑intelligence development and have engaged in delays, evasion or misleading behavior during end‑use verification, leading to their inclusion. Supplying any U.S. Export Administration Regulation‑controlled items to these 12 entities now requires a licence, which the United States will generally deny.",
+            "Megaspeed’s Indonesian subsidiary was added to the list, following the inclusion of its Singapore parent last month. The latest additions cover 12 jurisdictions and revise three existing entries. The final rule has been pre‑published and is slated for formal publication on December 22.",
+            "BIS concluded that Megaspeed’s Indonesian subsidiary presents a significant risk of diverting advanced computing products to uses or users of U.S. concern, including providing large volumes of remote computing power to overseas entities under scrutiny. The Singapore parent company was placed on the Entity List in November.",
+            "The day before the list was released, U.S. Commerce Secretary Howard Lutnick was questioned in the Senate about Nvidia (NVDA‑US) advanced chips flowing into China. Democratic Senator Chris Van Hollen noted that, prior to this batch, the Commerce Department had added only seven entities this year—far fewer than the 494 added in 2024."
+          ]
+        },
         {
           "news_id": "6698781",
           "title": "產險業唯一「A+」！新安東京海上財務績效穩健 信用評等雙升",
@@ -376,50 +491,6 @@
             "Additionally, Taiwan Rubber reported consolidated revenue of NT$33.029 billion for the first three quarters of 2026, a 17.5% year‑on‑year increase, with net profit after tax of NT$2.082 billion, more than ten times the previous year, and earnings per share of NT$2.52, far surpassing NT$0.22 in the same period of 2025. Taiwan Rubber highlighted that its prudent procurement strategy secured key raw material supplies and successfully passed rising material costs onto customers, driving the profit surge.",
             "The company also expects that Taiwan Rubber's profitability this year could generate external investment returns for Formosa Plastics."
           ]
-        },
-        {
-          "news_id": "6698555",
-          "title": "振樺電明年上半年訂單能見度佳 大型專案及新品相繼發酵",
-          "title_en": "Zhenhua Electronics Sees Strong Order Visibility in First Half of Next Year as Large Projects and New Products Gain Momentum",
-          "publish_at": 1797596038,
-          "url": "https://news.cnyes.com/news/id/6698555",
-          "paras": [
-            "工業電腦廠振樺電(8114-TW)今(18)日召開法說，公司表示，產業物聯研製中心(Embedded Foundry)、自助服務機(Kiosk)訂單能見度約半年，加上線上線下解決方案(O2O)新品發酵，均可望帶動明年營運表現。至於AI晶片測試平台已進入下一代產品開發階段，平均售價預期高於前一代。",
-            "振樺電表示，O2O線上線下整合解決方案方面，POS及Kiosk新品從推出到客戶導入、通路拉貨，平均需要1至2年時間，目前已逐漸進入收成階段，尤其美洲市場預期將有顯著成長，歐洲大型專案則持續推進，抱持審慎樂觀看法。",
-            "Kiosk方面，受專案出貨帶動，第四季營收可望明顯優於第三季，明年將有美國機場安檢、配合奧運建設的LA Metro、美國聯邦政府智慧服務機基建及BORIS等專案挹注，其中BORIS預期將成為重要成長動能。不過，供應鏈協作廠商產能滿載及關鍵零組件長短料問題，仍可能影響實際出貨時程。",
-            "產業物聯研製中心方面，受惠半導體測試、軟體定義資料中心、數位醫療及網通需求成長，非單一大型客戶訂單過去三年已接近翻倍，預期明年持續成長。此外，公司近年積極拓展ASIC測試平台及資料中心維運應用，預期可望有顯著貢獻。",
-            "AI晶片測試平台方面，振樺電已與主要客戶針對下一代全新測試平台進入樣品協同開發階段，並攜手國際半導體設備大廠整合新世代平台。新機台平均售價(ASP)預期高於前一代，但實際需求量及毛利率仍待確認，量產及拉貨時程須視客戶產能規劃而定，預計明年下半年才會較明朗。",
-            "振樺電第三季毛利率36.08%，季減3.4個百分點，對此，公司說明，主要受到PCB及Storage等關鍵零組件漲價，以及部分產品因進出口法規調整遞延出貨影響，預期第四季毛利率可望小幅回升，並持續透過調整售價、縮短重新議價週期及SDA模式改善毛利率。"
-          ],
-          "paras_en": [
-            "Industrial computer maker Zhenhua Electronics (8114-TW) held its earnings briefing today (the 18th), stating that order visibility for its Embedded Foundry and kiosk orders is about six months, and that new O2O (online-to-offline) solutions are fermenting, all of which are expected to boost next year’s operating performance. The AI chip test platform has entered the next‑generation product development stage, with an average selling price expected to exceed that of the previous generation.",
-            "Zhenhua said that for its O2O integrated solutions, new POS and kiosk products typically take one to two years from launch to customer adoption and channel stocking. These are now moving into the harvest phase, especially with the Americas market expected to see significant growth, while large European projects continue to advance, prompting a cautiously optimistic outlook.",
-            "Regarding kiosks, project shipments are driving a clear revenue uplift in Q4 versus Q3, with next year’s pipeline including U.S. airport security kiosks, LA Metro projects tied to the Olympics, U.S. federal government smart service kiosk infrastructure, and the BORIS project, which is expected to become a key growth engine. However, capacity constraints at supply‑chain partners and shortages of critical components could still affect actual shipment timing.",
-            "For the Embedded Foundry, growth in semiconductor testing, software‑defined data centers, digital health and networking demand has nearly doubled non‑single‑customer orders over the past three years, and further growth is expected next year. The company has also been actively expanding its ASIC testing platform and data‑center operations, which are projected to make a significant contribution.",
-            "On the AI chip test platform, Zhenhua has entered a joint sample development phase with major customers for a brand‑new next‑generation testing platform and is collaborating with a leading international semiconductor equipment maker to integrate the new generation. The new machines’ average selling price is expected to be higher than the prior generation, but actual demand and gross margin remain to be confirmed; mass‑production and ramp‑up schedules will depend on customers’ capacity plans, with clearer visibility only in the second half of next year.",
-            "Zhenhua reported a Q3 gross margin of 36.08%, down 3.4 percentage points quarter‑over‑quarter, attributing the decline to price hikes in key components such as PCBs and storage, as well as delayed shipments caused by import‑export regulatory adjustments. The company expects Q4 margin to modestly recover and will continue to improve margins by adjusting prices, shortening re‑negotiation cycles, and employing the SDA model."
-          ]
-        },
-        {
-          "news_id": "6698553",
-          "title": "華星光自結公告11月獲利年增19.6% 訂單能見度已看到2028年底",
-          "title_en": "Hwa Hsing Light Reports 19.6% YoY Profit Increase in November, Order Visibility Extends to End of 2028",
-          "publish_at": 1797594647,
-          "url": "https://news.cnyes.com/news/id/6698553",
-          "paras": [
-            "光通訊廠華星光(4979-TW)近期因股價震幅劇烈，遭主管機關要求公布財務，華星光自結上(11)月稅後純益為1.22億元、年增達19.61%，EPS為0.85元，今(2026)年度第3季稅後純益3.25億元，年增達49%，單季EPS為2.28元。",
-            "華星光受惠於光通訊模組持續需求強勁，今年下半年在DCI(資料中心互連)新產品、CW Laser及EML放量帶動，營運狀況優於上半年。",
-            "法人表示，華星光因800G ZR 模組出貨量快速提升，加上產品單價較400G成長較佳下，價量齊揚也帶動業績持續增長。",
-            "華星光指出，受惠100G、400G及800G資料中心互連產品均已完成設計並投入量產，800G也在今年起進入批量出貨，明年需求可望顯著放大，1.6T產品則預計明(2027)年第2季前完成開發，目標在2027年下半年量產、2028年放量。",
-            "法人指出，華星光明年度可望延續今年在下半年的成長趨勢動能，目前訂單也已看到2028年年底。"
-          ],
-          "paras_en": [
-            "Optical communications manufacturer Hwa Hsing Light (4979‑TW) recently faced a regulator‑mandated financial disclosure after its stock price swung wildly. The company reported a November net profit after tax of NT$122 million, up 19.61% year‑over‑year, with EPS of NT$0.85. For the third quarter of 2026, net profit after tax was NT$325 million, a 49% increase YoY, and quarterly EPS was NT$2.28.",
-            "Hwa Hsing Light benefited from continued strong demand for optical communication modules. In the second half of the year, new DCI (data‑center interconnect) products, CW lasers and EML volume growth drove performance, making the second‑half operating results better than the first half.",
-            "Institutional investors noted that the rapid rise in shipments of the 800G ZR module, together with higher unit prices compared with the 400G product, lifted both price and volume, further boosting earnings.",
-            "The company said that 100G, 400G and 800G data‑center interconnect products have completed design and entered mass production, with 800G beginning bulk shipments this year. Demand is expected to expand significantly next year, while the 1.6T product is slated for development completion by Q2 2027, targeting mass production in the second half of 2027 and volume ramp‑up in 2028.",
-            "Analysts indicated that Hwa Hsing Light is likely to sustain the growth momentum seen in the second half of this year, and that current orders already provide visibility through the end of 2028."
-          ]
         }
       ]
     },
@@ -428,207 +499,234 @@
       "label": "美股焦點",
       "items": [
         {
-          "news_id": "6698721",
-          "title": "價值股拚寫26年最大勝仗！AI時代哪些股票算便宜？標普要改算法了",
-          "title_en": "Value Stocks Aim for Their Biggest Victory in 26 Years! Which Stocks Are Cheap in the AI Era? S&P to Change Its Methodology",
-          "publish_at": 1797613203,
-          "url": "https://news.cnyes.com/news/id/6698721",
-          "paras": [
-            "《彭博》周五(18日)報導，羅素1000價值指數今年以來領先成長指數24個百分點，有望寫下2000年以來最大年度勝差。就在價值股難得大幅領先之際，標普道瓊指數公司將從下周一(21日)起調整選股標準，富時羅素也在研議修改規則。對持有價值型ETF的投資人來說，即使追蹤的指數名稱相同，未來買到的科技股也可能不同。",
-            "美光年中「換隊」 價值型基金先享漲幅、少挨跌勢\n\n今年6月的美光(MU-US)，就是指數如何影響報酬的例子。羅素每半年重新檢視成分股，當時半導體股漲勢來到高點，美光等晶片商因獲利預期大幅上修，從價值指數轉入成長指數。追蹤價值指數的基金因此參與了上半年的晶片股漲勢，也避開了下半年AI行情降溫後的大部分跌勢。能源與醫療保健股占比較高，也為價值指數的表現加分。",
-            "標普500價值指數今年同樣跑贏成長指數。貝萊德iShares資深產品策略師Jamie Forbes指出，即使同樣投資科技股，持有哪些公司也會拉開報酬差距。價值股陣營從表現較強的美光獲益較多，成長股陣營則持有較多走勢疲弱的輝達(NVDA-US)等大型科技股。",
-            "研發支出有望加分 砸錢蓋資料中心卻可能扣分\n\n標普修改算法，要解決的是傳統估值指標的盲點。企業花錢蓋廠、買設備，通常能把支出列為資產；投入研發，卻多半得列為當期費用。因此，兩家公司即使投入同樣多的資金，靠專利、技術賺錢的那一家，帳面資產可能少得多。若拿帳面價值衡量股價是否便宜，它就容易顯得昂貴。",
-            "標普新規將無形資產、預估獲利與自由現金流納入計算。前兩項可能讓研發投入大、獲利成長快的AI公司更有機會被選為價值股，自由現金流卻可能帶來反效果。以Google母公司Alphabet(GOOGL-US)這類大舉興建資料中心的業者為例，資本支出愈高，剩下的現金就愈少，按新標準衡量，估值未必更有吸引力。標普尚未公布新制將如何改變個股或產業權重。",
-            "富時羅素研議調整的則是另一條規則。目前指數重編時，成長與價值兩類各占整體基準指數市值的一半。當少數科技巨頭占去成長指數的大半空間，其他具成長特質的企業就更容易被歸入價值指數。羅素考慮把限制放寬，讓任一類的市值占比最高可達60%，意見徵詢將於下周二(22日)截止。",
-            "依富時羅素試算，若先前已採用擬議新規，成長股家數會增加，價值股家數則會減少，羅素1000價值指數對微軟(MSFT-US)、Meta(META-US)等科技巨頭的曝險也會降低。換句話說，標普的新算法可能替部分AI公司打開價值指數的大門，羅素的提案卻可能讓價值型基金少持有一些大型科技股。"
-          ],
-          "paras_en": [
-            "Bloomberg reported on Friday (the 18th) that the Russell 1000 Value Index has outperformed the Growth Index by 24 percentage points so far this year, poised to record the largest annual spread since 2000. As value stocks enjoy a rare strong lead, S&P Dow Jones Indices will adjust its stock‑selection criteria starting Monday (the 21st), and FTSE Russell is also considering rule changes. For investors holding value‑style ETFs, even if the index name remains the same, the tech stocks they buy in the future may differ.",
-            "Micron’s mid‑year “team change” illustrates how index composition affects returns. In June, Russell re‑examines constituents semi‑annually; at that time semiconductor stocks were at a peak, and chip makers like Micron (MU‑US) saw profit forecasts sharply revised upward, moving from the value index to the growth index. Funds tracking the value index therefore participated in the chip rally in the first half of the year and avoided most of the decline that followed the AI hype cooling in the second half. A higher weighting of energy and healthcare stocks also boosted the value index’s performance.",
-            "The S&P 500 Value Index has also outperformed the Growth Index this year. BlackRock iShares senior product strategist Jamie Forbes noted that even when both styles invest in tech, the specific companies held create a return gap. The value‑style camp benefited more from strong performers like Micron, while the growth camp held a larger share of lagging large‑cap tech names such as Nvidia (NVDA‑US).",
-            "R&D spending could become a plus, while heavy spending on data‑center construction might be a minus. The S&P methodology change aims to address blind spots in traditional valuation metrics. Companies that spend money building factories or buying equipment can usually capitalize those expenditures as assets; R&D costs, however, are typically expensed immediately. Thus two firms investing the same amount of capital may have very different balance‑sheet asset levels, and measuring price against book value can make the R&D‑heavy firm appear overvalued.",
-            "The new S&P rules will incorporate intangible assets, earnings estimates and free cash flow into the valuation model. The first two factors could give AI companies with large R&D outlays and fast earnings growth a better chance of being classified as value stocks, while free cash flow could work against them. For example, Alphabet (GOOGL‑US), which is building massive data centers, sees capital expenditures rise and cash on hand fall; under the new standards its valuation may not look more attractive. S&P has not yet disclosed how the changes will affect individual stocks or sector weights.",
-            "FTSE Russell’s proposed adjustment concerns a different rule. Currently, when the index is rebalanced, growth and value each occupy half of the total market‑cap weight of the benchmark. When a few tech giants dominate the growth side, other growth‑oriented companies are more likely to be classified as value. Russell is considering loosening the restriction, allowing either side to account for up to 60% of market‑cap, with comments due by Tuesday (the 22nd).",
-            "According to FTSE Russell’s calculations, if the proposed rule had already been applied, the number of growth stocks would rise and the number of value stocks would fall, reducing the Russell 1000 Value Index’s exposure to tech giants such as Microsoft (MSFT‑US) and Meta (META‑US). In other words, S&P’s new methodology could open the value index to some AI companies, while Russell’s proposal might cause value‑style funds to hold fewer large‑cap tech stocks."
-          ]
-        },
-        {
-          "news_id": "6698631",
-          "title": "民調領先范斯仍猶豫！《彭博》：盧比歐傾向不選2028美國總統",
-          "title_en": "Poll Lead for Vance Still Hesitant! Bloomberg: Rubio Leans Toward Skipping 2028 U.S. Presidential Race",
-          "publish_at": 1797611801,
-          "url": "https://news.cnyes.com/news/id/6698631",
-          "paras": [
-            "據《彭博》引述知情人士報導，儘管金主力勸參選，最新民調也顯示他具競爭力，美國國務卿盧比歐 (Marco Rubio) 目前傾向不參加 2028 年總統大選。川普政府聲望低迷、2032 年的政治環境可能更有利，以及他與副總統范斯 (JD Vance) 的友誼，都是他考量的因素。",
-            "知情人士指出，盧比歐與幕僚仍在評估是否參選，尚未做出最終決定，若川普出面勸進，他的想法可能改變。現年 55 歲、同時兼任國家安全顧問的盧比歐並不急於一時，先到民間企業待一段時間，既能有可觀收入，也有助與川普部分不受歡迎的政策保持距離。",
-            "親以色列金主力勸參選\n\n知情人士透露，親以色列的金主也在敦促盧比歐參選，因為他們認為范斯對以色列的支持不夠。城堡投資 (Citadel) 執行長格里芬 (Ken Griffin) 曾在 2024 年選舉週期捐款超過 1 億美元，今年夏天也表態，相較於范斯，他會支持盧比歐。",
-            "民調方面，艾默生學院 (Emerson College) 11 月民調顯示，在共和黨提名人選上，36% 受訪者支持盧比歐，范斯為 20%，佛州州長德桑提斯 (Ron DeSantis) 與川普各為 7%。一年前同一機構的民調中，盧比歐的支持度僅 6%，范斯則高達 54%。NBC 新聞與 Decision Desk 的最新民調則顯示，盧比歐與范斯在共和黨內的支持度大致不相上下。",
-            "國務院：純屬毫無根據的臆測\n\n國務院發言人 Edgar Vasquez 回應表示，盧比歐「專注於做好他的工作，任何相反的報導都是毫無根據的臆測」。",
-            "盧比歐上周在年終記者會被問到是否參選 2028 年大選時說：「我非常熱愛我的兩份工作，我樂在其中，這讓我的公職生涯有了目標。除此之外，我沒有任何其他計畫。」",
-            "盧比歐 2016 年曾與川普角逐共和黨提名。他與范斯是參議院時期的老友，也不太願意挑戰范斯，以免陷入激烈初選，傷及日後的參選機會。范斯被普遍預期將投入 2028 年大選。",
-            "川普低支持率考驗共和黨選情\n\n盧比歐的盤算凸顯共和黨人未來幾個月面臨的難題：既要追求政治抱負，又得與川普保持距離。上月期中選舉，選民以歷史性大敗表達對共和黨的不滿，民主黨同時拿下參眾兩院。曾經參選總統的副總統與內閣官員，向來難以說服選民相信他們會擺脫上司不受歡迎的政策。",
-            "盧比歐與范斯近期的舉動，都引發外界猜測兩人至少在為參選做準備。范斯先後在阿拉巴馬州與佛州發表演說，主打他認為共和黨未來勝選所需的經濟民粹主張；盧比歐則在 X 上發布一段更像競選廣告、針對國內選民的影片。其他可能角逐共和黨提名的人選，還包括德州參議員克魯茲 (Ted Cruz) 與密蘇里州參議員霍利 (Josh Hawley)。",
-            "共和黨策略專家麥登 (Kevin Madden) 表示，盧比歐「無論演說還是競選，都是一個世代才出一位的人才」，但「與政府的關係愈密切，難度就愈高」。他也提醒，不參選的風險之一是「其他人可能填補共和黨的權力真空」。"
-          ],
-          "paras_en": [
-            "According to Bloomberg, citing informed sources, even though major donors are urging him to run and the latest polls show he is competitive, U.S. Secretary of State Marco Rubio is currently leaning toward not entering the 2028 presidential race. The low popularity of the Trump administration, a potentially more favorable political environment in 2032, and his friendship with Vice President JD Vance are among the factors he is weighing.",
-            "Sources say Rubio and his staff are still evaluating a run and have not made a final decision; his stance could change if Trump personally persuades him. The 55‑year‑old, who also serves as national security adviser, is not in a hurry and plans to spend some time in the private sector, which would provide a sizable income and allow him to distance himself from some of Trump’s unpopular policies.",
-            "Pro‑Israel donors are also urging Rubio to run, arguing that Vance is not supportive enough of Israel. Citadel CEO Ken Griffin, who donated over $100 million during the 2024 election cycle, said this summer that he would back Rubio rather than Vance.",
-            "An Emerson College poll from November shows Rubio leading the Republican field with 36% support, Vance at 20%, Florida Governor Ron DeSantis and Trump each at 7%. A year earlier the same poll had Rubio at only 6% and Vance at 54%. NBC News and Decision Desk’s latest poll finds Rubio and Vance roughly tied among GOP voters.",
-            "State Department spokesperson Edgar Vasquez responded that Rubio “is focused on doing his job, and any contrary reporting is pure speculation with no basis.”",
-            "When asked at last week’s year‑end press conference whether he would run in 2028, Rubio said, “I love my two jobs very much, I enjoy them, and they give my public‑service career purpose. Beyond that, I have no other plans.”",
-            "Rubio ran against Trump for the GOP nomination in 2016. He and Vance are longtime Senate friends and are reluctant to challenge Vance, fearing a bruising primary that could hurt future prospects. Vance is widely expected to enter the 2028 race.",
-            "Rubio’s calculations highlight the dilemma GOP leaders face in the coming months: pursuing political ambition while keeping distance from Trump. In last month’s midterms, voters delivered a historic defeat to the GOP, handing both chambers to Democrats. Former presidential candidates who have served as vice president or cabinet members have historically struggled to convince voters they can break away from an unpopular boss’s policies.",
-            "Both Rubio and Vance’s recent moves have sparked speculation that they are at least preparing for a run. Vance has delivered speeches in Alabama and Florida touting the economic populism he says the GOP needs to win, while Rubio posted a campaign‑style video on X aimed at domestic voters. Other potential GOP contenders include Texas Senator Ted Cruz and Missouri Senator Josh Hawley.",
-            "Republican strategy expert Kevin Madden said Rubio “is a once‑in‑a‑generation talent, whether speaking or campaigning,” but added that “the closer you are to government, the harder it gets.” He warned that one risk of not running is that “others may fill the power vacuum in the GOP.”"
-          ]
-        },
-        {
-          "news_id": "6698714",
-          "title": "AI需求先到、供給還沒跟上！紐約Fed總裁威廉斯估利率還得升",
-          "title_en": "AI demand arrives first, supply hasn't caught up! New York Fed President Williams says rates still need to rise",
-          "publish_at": 1797609604,
-          "url": "https://news.cnyes.com/news/id/6698714",
-          "paras": [
-            "紐約聯準銀行總裁威廉斯(John Williams)周五(18日)表示，大型科技業者明年的人工智慧(AI)投資計畫大致敲定，這波支出已經推升需求，供給卻需要時間才能跟上。面對眼前的通膨壓力，他認為，聯準會(Fed)可能還得進一步升息，才能讓美國經濟維持供需平衡。",
-            "威廉斯接受《CNBC》專訪時指出，儘管投資人近來重新評估AI建設熱潮能否延續，引發金融市場震盪，但從大型科技公司及其他主要業者的計畫來看，明年的龐大支出多已敲定。他說：「我們正經歷一波需求激增，這正在推升通膨。」就中短期而言，貨幣政策需要再緊縮一些。",
-            "拉長時間來看，威廉斯預期，AI投資將持續帶動生產力成長，也可能推高中性利率，也就是既不刺激、也不抑制經濟的利率水準。這意味著，即使日後AI帶來的生產力效益逐漸顯現，美國經濟維持平衡所需的利率，仍可能比過去更高。",
-            "Fed上周一致決議升息1碼，為今年第二度升息。美國通膨高於Fed的2%目標已近六年。物價漲勢一度從2022年的疫後高峰回落，但近兩年來，關稅、伊朗戰爭後的能源價格上漲，加上AI投資熱潮，又讓通膨壓力升溫。",
-            "威廉斯也回應了近期浮上檯面的退休時間爭議。他表示，自己2018年6月接掌紐約聯準銀行時，理解的任期是十年，因此預期會做到2028年6月。",
-            "不過，Fed官員仍在討論，依內部規定，威廉斯是否應在2027年6月年滿65歲時卸任，或可留任至十年期滿。若他明年便退休，Fed主席華許(Kevin Warsh)將提早一年有機會影響紐約聯準銀行繼任總裁的人選。"
-          ],
-          "paras_en": [
-            "New York Federal Reserve Bank President John Williams said on Friday (the 18th) that large technology firms have largely finalized their artificial intelligence (AI) investment plans for next year, and this wave of spending has already boosted demand while supply will take time to catch up. Facing the current inflation pressure, he believes the Fed may still need to raise interest rates further to keep the U.S. economy in supply‑demand balance.",
-            "In an interview with CNBC, Williams noted that although investors have recently been reassessing whether the AI construction boom can be sustained, causing market turbulence, the massive expenditures planned by major tech companies and other key players for next year are already largely set. He said, \"We are experiencing a surge in demand, which is pushing inflation higher.\" In the near to medium term, monetary policy needs to tighten a bit more.",
-            "Looking further ahead, Williams expects AI investment to continue driving productivity growth and could raise the neutral interest rate—the level that neither stimulates nor restrains the economy. This means that even as the productivity gains from AI gradually materialize, the rate needed to keep the U.S. economy balanced may be higher than in the past.",
-            "The Fed voted unanimously last week to raise rates by one basis point, marking the second hike of the year. U.S. inflation has been above the Fed’s 2% target for almost six years. Price increases fell from the post‑pandemic peak of 2022 but have risen again in the past two years due to tariffs, higher energy prices after the Iran war, and the AI investment boom, reigniting inflationary pressure.",
-            "Williams also addressed the recent debate over his retirement timing. He said that when he took over the New York Fed in June 2018, he understood his term to be ten years, so he expects to serve until June 2028.",
-            "However, Fed officials are still discussing whether, under internal rules, Williams should step down when he turns 65 in June 2027 or remain until the ten‑year term ends. If he retires next year, Fed Chair Kevin Warsh would have an opportunity a year early to influence the selection of the next president of the New York Federal Reserve Bank."
-          ]
-        },
-        {
-          "news_id": "6698783",
-          "title": "樂觀還悲觀？12月密大消費者信心衝10個月新高 卻只有8%看好未來一年景氣",
-          "title_en": "Optimistic or Pessimistic? December Michigan Consumer Confidence Hits 10-Month High, Yet Only 8% Expect a Better Economy Over the Next Year",
-          "publish_at": 1797607998,
-          "url": "https://news.cnyes.com/news/id/6698783",
-          "paras": [
-            "美國 12 月消費者信心連續第二個月回升，年末折扣提振耐久財買氣，通膨預期也持續降溫。密西根大學周五 (18 日) 公布，12 月消費者信心指數終值由 11 月的 51.5 升至 56.4，創 10 個月新高，高於初值 55.7 及《彭博》調查經濟學家預估的 55.8。不過，看好未來一年商業景氣的受訪者仍僅 8%。",
-            "這次調查於 11 月 17 日至 12 月 14 日進行。",
-            "年底折扣提振買氣 消費者預期優惠難持久\n\n12 月現況指數由 49.4 升至 52.9，高於初值 50.8，創 5 個月新高。預期指數終值為 58.7，略低於初值 58.8，但高於 11 月的 52.9，創 2025 年 2 月以來最高。據《彭博》報導，家庭對未來財務狀況的看法升至今年初以來最高，對未來 5 年經濟前景的評價也創 2025 年 6 月以來新高。",
-            "密大消費者調查主任 Joanne Hsu 表示，節日折扣改善了消費者對耐久財購買時機的看法，但許多人預期優惠不會持續。看好未來一年商業景氣的比率維持在 8%，只有今年 2 月 16% 的一半。她指出，消費者認為經濟走向仍存在相當大的不確定性，本月信心回升只是初步跡象。",
-            "民主黨支持者信心大升 無持股家庭現況指數追平紀錄低點\n\n《彭博》指出，12 月信心回升橫跨不同所得、教育程度與地區，按政黨傾向來看，改善主要出現在民主黨支持者和無黨派選民。據《ZeroHedge》整理的分項數據，民主黨支持者的信心指數由 40.0 升至 52.9，共和黨支持者則由 79.9 降至 73.5，無黨派選民從 51.4 微升至 52.0。",
-            "持股多寡也呈現差距。據《ZeroHedge》援引密大分組數據，以 3 個月平均計算，持股最多的三分之一受訪者，信心指數為 65.7，未持股者僅 46.1。未持股者的現況指數更只有 38.8，追平 10 月創下的紀錄低點，持股最多一組的現況指數則為 68.2。",
-            "一年期通膨預期降至 3.5% 逾六成仍估利率走高\n\n未來一年通膨預期由 3.7% 降至 3.5%，是今年 2 月以來最低，但仍高於伊朗戰事前 2 月的 3.4%。未來 5 至 10 年的年化通膨預期則由 3.3% 降至 3.2%，仍處於 2024 年區間上緣。",
-            "《彭博》指出，近幾周汽油價格大幅回落，稍微減輕家庭開支壓力，但食品雜貨和住房成本仍高。密大調查也顯示，已連續 4 個月有至少 65% 的消費者預期未來一年利率將上升。"
-          ],
-          "paras_en": [
-            "U.S. consumer confidence rose for the second consecutive month in December, boosted by year‑end discounts that lifted durable‑goods demand and a continued cooling of inflation expectations. The University of Michigan released on Friday (the 18th) that the final December consumer confidence index rose from 51.5 in November to 56.4, a ten‑month high, above the preliminary reading of 55.7 and Bloomberg economists' forecast of 55.8. However, only 8% of respondents remain optimistic about business conditions over the next year.",
-            "The survey was conducted from November 17 to December 14.",
-            "Year‑end discounts lifted demand, but consumers expect the relief to be short‑lived. The current‑conditions index rose from 49.4 to 52.9, above the preliminary 50.8 and a five‑month high. The expectations index finished at 58.7, slightly below the preliminary 58.8 but higher than November’s 52.9, the strongest since February 2025. Bloomberg reported that households’ outlook for their own finances reached its highest level since the start of the year, and their five‑year economic outlook hit a peak not seen since June 2025.",
-            "Joanne Hsu, director of the Michigan consumer survey, said holiday discounts improved consumers’ timing for durable‑goods purchases, but many expect the bargains to be temporary. The share of respondents optimistic about business conditions over the next year stayed at 8%, half the 16% recorded in February. She noted that consumers still see considerable uncertainty about the economy’s trajectory, and this month’s confidence rise is only an early signal.",
-            "Bloomberg noted that the December confidence rebound spanned income, education and region, with the biggest gains among Democratic‑leaning and independent voters. According to data compiled by ZeroHedge, the confidence index for Democratic supporters rose from 40.0 to 52.9, while Republican supporters fell from 79.9 to 73.5, and independents edged up from 51.4 to 52.0.",
-            "Confidence also varied by stock‑ownership status. ZeroHedge cited Michigan’s subgroup data, showing that the top third of respondents by stock holdings posted a confidence index of 65.7, versus just 46.1 for non‑owners. The current‑conditions index for non‑owners was only 38.8, matching the record low set in October, while the highest‑ownership group recorded a current‑conditions index of 68.2.",
-            "One‑year inflation expectations fell to 3.5% from 3.7%, the lowest since February, but still above the pre‑Iran‑war level of 3.4% in February. Five‑ to ten‑year annualized inflation expectations slipped from 3.3% to 3.2%, remaining near the upper end of the 2024 range.",
-            "Bloomberg said gasoline prices have dropped sharply in recent weeks, easing household spending pressure slightly, but food, grocery and housing costs remain high. The Michigan survey also shows that for four consecutive months at least 65% of consumers expect interest rates to rise over the next year."
-          ]
-        },
-        {
-          "news_id": "6698644",
-          "title": "矽盛世再出招！美擬砸3000萬美元建AI供應鏈預警平台",
-          "title_en": "Silicon Age Strikes Again! U.S. Plans $30 Million AI Supply‑Chain Early‑Warning Platform",
-          "publish_at": 1797606969,
-          "url": "https://news.cnyes.com/news/id/6698644",
-          "paras": [
-            "據《彭博》報導，川普政府計畫建立名為 Ledger 的 AI 供應鏈預警平台，整合盟友、企業及公開資料，提早辨識貨運延誤、供應瓶頸及經濟脅迫風險。美國國務院將於 2027 年初徵求建置提案，可用資金為 3,000 萬美元，預期日本、印度等 9 國將參與。",
-            "美國國務院經濟事務次卿海柏格 (Jacob Helberg) 接受《彭博》訪問時表示，平台可協助科技公司提早發現貨櫃船延誤等問題，並讓美國與友好國家掌握可能出現的供應中斷。",
-            "海柏格說：「幾十年來，各國政府投入大量資源建立軍事威脅預警系統。經濟安全也需要同等成熟的預警能力。」",
-            "日印等 9 國可望參與\n\nLedger 是川普政府「矽盛世」(Pax Silica) 倡議的一環。美國過去一年與 20 多個國家建立這項合作，主要目標是確保先進科技的供應鏈，降低對中國的依賴。海柏格預期，除美國外，另有 9 個矽盛世成員國將參與 Ledger，包括印度、日本、卡達及阿拉伯聯合大公國。",
-            "這套平台也將配合美國在巴拿馬推動的試點計畫。該計畫同樣隸屬矽盛世倡議，旨在加快 AI 關鍵產品的貿易流通。",
-            "《彭博》是在本周稍早訪問海柏格。他隨後於周四晚間宣布，預計於明年 1 月 5 日離開川普政府。",
-            "關鍵礦物尋找替代來源仍需時間\n\n拜登政府此前也曾推出「礦物安全夥伴關係」(Minerals Security Partnership) 等倡議，但中國在關鍵礦物供應上仍居主導地位。《彭博》本月稍早報導，即使白宮更嚴格的限制將於明年 1 月 1 日生效，五角大廈仍告知國防承包商，將對使用中國關鍵礦物的禁令提供豁免。",
-            "海柏格表示，降低對中國依賴的工作已有進展，但各種礦物找到替代來源所需的時間差異很大，有些無法在短短幾年內完全替代中國供應。美國本土礦業的部分投資也需要時間才能見效。"
-          ],
-          "paras_en": [
-            "According to Bloomberg, the Trump administration plans to create an AI supply‑chain early‑warning platform called Ledger, which will integrate data from allies, companies and public sources to identify freight delays, supply bottlenecks and economic coercion risks ahead of time. The U.S. State Department will solicit proposals for building the system in early 2027, with up to $30 million available, and expects participation from nine countries including Japan and India.",
-            "State Department Deputy Assistant Secretary for Economic Affairs Jacob Helberg told Bloomberg that the platform will help tech firms spot container‑ship delays and other issues early, giving the United States and friendly nations visibility into potential supply disruptions.",
-            "Helberg said, “For decades governments have poured massive resources into military threat‑early‑warning systems. Economic security needs an equally mature warning capability.”",
-            "Nine countries such as Japan and India are expected to join. Ledger is part of the Trump administration’s “Silicon Age” (Pax Silica) initiative. Over the past year the United States has built this cooperation with more than 20 nations, aiming to secure advanced‑technology supply chains and reduce reliance on China. Helberg anticipates that, besides the United States, nine other Pax Silica member states – including India, Japan, Qatar and the United Arab Emirates – will take part in Ledger.",
-            "The platform will also align with a pilot project the United States is pushing in Panama. That effort, also under the Silicon Age umbrella, is intended to accelerate trade flows of key AI products.",
-            "Bloomberg interviewed Helberg earlier this week. He later announced on Thursday evening that he expects to leave the Trump administration on January 5 next year.",
-            "Finding alternative sources for critical minerals will still take time. The Biden administration previously launched initiatives such as the Minerals Security Partnership, yet China remains dominant in supplying critical minerals. Bloomberg reported earlier this month that even though stricter White House restrictions will take effect on January 1 next year, the Pentagon has told defense contractors it will grant exemptions to the ban on using Chinese critical minerals.",
-            "Helberg said progress has been made in reducing dependence on China, but the time needed to replace various minerals varies widely; some cannot be fully substituted for Chinese supply within a few years. Investments in domestic U.S. mining also require time before they yield results."
-          ]
-        },
-        {
-          "news_id": "6698709",
-          "title": "美光明年HBM賣光了！股價為何還跌？華爾街盯上2028年",
-          "title_en": "Micron’s HBM Sold Out for 2024—Why Stock Still Falls? Wall Street Eyes 2028",
-          "publish_at": 1797606005,
-          "url": "https://news.cnyes.com/news/id/6698709",
-          "paras": [
-            "《CNBC》周五(18日)報導，美光(MU-US)執行長梅羅特拉(Sanjay Mehrotra)透露，公司直到2027年底的高頻寬記憶體(HBM)已全數售罄，價格也已敲定。美光更預估，本季營收將接近去年同期的3倍，股價卻在周四盤後下跌約7%。這份財報回答了明年的AI訂單有多滿，華爾街想知道的卻是：到了2028年，新產能陸續開出，誰還會用現在的價格買記憶體？",
-            "客戶長約簽到2031年 下一代HBM5也有買家\n\n美光是美國唯一主要的HBM開發商，輝達(NVDA-US)、超微(AMD-US)與博通(AVGO-US)的AI系統都需要這類高階記憶體。梅羅特拉在財報電話會議上表示，預期DRAM供需將持續吃緊，部分客戶為了確保供貨，甚至簽下長達2031年的罕見合約。",
-            "美光還透露，仍在開發的下一代客製化HBM5已簽下首家大型客戶。研究機構Creative Strategies執行長巴加林(Ben Bajarin)推測，這名買家很可能是輝達。美光並未公布客戶身分，輝達也未立即回應置評請求。",
-            "記憶體漲勢能延續多久，還得看產品。Counterpoint Research預期，美國DRAM價格漲勢將延續至2027年，消費電子產品恐跟著變貴。但美光也指出，消費市場走弱，已拖累NAND快閃記憶體市況。對關注台灣記憶體股的投資人來說，這是財報裡值得留意的差別：AI客戶願意提早鎖定高階記憶體，消費市場的買氣卻已轉弱。",
-            "美光再押250億美元擴產 2028年需求成考驗\n\n美光周四宣布，將在紐約州馬西(Marcy)投資250億美元興建HBM先進封裝廠。這是另一筆新投資，鄰近的克萊鎮(Clay)另有總額1,000億美元、規劃興建四座記憶體晶圓廠的計畫。AI供應鏈也同步擴產，台積電(TSM-US、2330-TW)宣布在德州投資226億美元興建2奈米晶圓廠，三星則計劃在德州泰勒增建三座晶圓廠。",
-            "供應商開始為未來幾年的需求蓋廠，部分客戶籌錢卻變得更難。信用市場收緊，提高了高負債AI雲端業者與資料中心開發商的融資難度，美國多地選民也通過限制AI資料中心開發的公投案。這些變數都可能影響新一輪建設的速度。",
-            "巴加林表示，他對未來兩年的需求有信心，再往後就很難預測。美光公布財報前，股價今年已大漲約200%，即使受惠於AI熱潮，第四季以來仍回跌約20%。在這樣的漲幅之後，2027年訂單滿載已不足以讓投資人追價；記憶體景氣過了高峰，美光還能賺多少，才是這次財報留下的問題。"
-          ],
-          "paras_en": [
-            "On Friday (18th), CNBC reported that Micron (MU-US) CEO Sanjay Mehrotra disclosed the company has sold out all high‑bandwidth memory (HBM) units through the end of 2027, with prices already set. Micron also projected this quarter’s revenue to be nearly three times last year’s, yet the stock fell about 7% in after‑hours trading on Thursday. The earnings report answered how full next year’s AI orders are, but Wall Street’s real question is: by 2028, as new capacity comes online, who will still buy memory at today’s prices?",
-            "Micron is the only major U.S. HBM developer; NVIDIA (NVDA-US), AMD (AMD-US), and Broadcom (AVGO-US) AI systems all require this high‑tier memory. In the earnings call, Mehrotra said DRAM supply and demand will remain tight, and some customers are signing unusually long contracts—up to 2031—to secure supply.",
-            "Micron also revealed that the next‑generation custom HBM5, still under development, has signed its first large customer. Ben Bajarin, CEO of research firm Creative Strategies, speculated that the buyer is likely NVIDIA. Micron did not disclose the customer’s identity, and NVIDIA did not immediately respond to comment requests.",
-            "The duration of the memory price rally depends on the product. Counterpoint Research expects U.S. DRAM prices to keep rising until 2027, potentially making consumer electronics more expensive. Micron noted that the consumer market has weakened, dragging down NAND flash conditions. For investors focused on Taiwanese memory stocks, this is a key distinction in the report: AI customers are willing to lock in high‑tier memory early, while consumer market demand has weakened.",
-            "Micron announced on Thursday that it will invest $25 billion in a new advanced packaging HBM plant in Marsh, New York. This is another new investment; nearby Clay has a $100 billion plan to build four memory fabs. The AI supply chain is also expanding: TSMC (TSM-US, 2330‑TW) announced a $22.6 billion investment in Texas to build a 2‑nanometer fab, and Samsung plans to add three fabs in Tyler, Texas.",
-            "Suppliers are building plants for future demand, but some customers are finding it harder to raise capital. Credit markets have tightened, increasing financing difficulty for highly leveraged AI cloud operators and data‑center developers, and voters in several U.S. states have passed measures limiting AI data‑center development. These variables could affect the pace of new construction.",
-            "Bajarin said he is confident in demand for the next two years, but beyond that it will be hard to predict. Before Micron released the earnings, the stock had risen about 200% this year; even with the AI boom, it has fallen about 20% since Q4. After such a surge, 2027’s full orders are no longer enough to justify higher prices; the real question left by the earnings is how much profit Micron can still make once the memory boom peaks."
-          ]
-        },
-        {
-          "news_id": "6698743",
-          "title": "輝達晶片走私案延燒！《路透》：美司法部曾想約談盧特尼克副手",
+          "news_id": "6698949",
+          "title": "美晶片黑名單加碼！台灣2企業遭祭更嚴出口管制 連海外製產品也受管制",
           "title_en": "",
-          "publish_at": 1797605466,
-          "url": "https://news.cnyes.com/news/id/6698743",
+          "publish_at": 1797629305,
+          "url": "https://news.cnyes.com/news/id/6698949",
           "paras": [
-            "《路透》周五 (18 日) 引述兩名知情人士首度披露，主管出口管制的美國商務部次長凱斯勒 (Jeffrey Kessler) 曾要求取得一起輝達 (NVDA-US) 晶片疑遭走私至中國案件的相關資訊，司法部其後在數月前試圖約談他，了解他在調查中扮演的角色，但凱斯勒當時拒答。一名政府官員表示，雙方後來已透過正式管道會面。",
-            "司法部首次接觸「未循正常管道」\n\n凱斯勒掌管商務部工業與安全局 (BIS)，未立即回應置評請求。上述政府官員承認，司法部第一次接觸凱斯勒時「未循正常管道」，之後才透過適當管道聯繫。商務部發言人未直接回應，僅表示兩部門合作密切、經常相互諮詢。",
-            "三名前官員指出，BIS 次長要求查看個案資訊可能合法，但極不尋常，因為政治任命官員通常會避免給人干預執法的印象。",
-            "《路透》未能確認約談涉及哪一起案件、確切時間，以及司法部的疑慮後續如何處理。",
-            "國會質詢盧特尼克隔天曝光 干預疑雲再起\n\n消息曝光前一天，商務部長盧特尼克 (Howard Lutnick) 才因晶片轉運中國一事在參院遭兩黨議員質詢。此事顯示，川普政府內部也有官員和國會一樣，擔心商務部高層拖延晶片走私調查。",
-            "眾院外交委員會與中國問題特別委員會已兩度要求凱斯勒就干預指控作證，他尚未公開回應。民主黨下月掌控國會後，議員料將再度要求他出席。",
-            "國會要求作證的起因，是《紐約時報》先前報導，輝達法務長 Tim Teter 曾想了解新加坡當局搜索 Megaspeed 設施一事，凱斯勒建議他直接找商務部執法人員。商務部則稱，凱斯勒當時要求一切依規定辦理。",
-            "此外，三名知情人士也向《路透》表示，凱斯勒曾要求部屬與輝達的所有接觸都須事先經他核准。商務部發言人否認有這項政策。",
-            "司法部未就約談一事置評，僅提到本月公布的起訴案，指控一名中國商人與新加坡雲端業者 Megaspeed 合作，將搭載輝達技術的伺服器轉運至中國，並稱目前有數百件出口管制調查正在進行。"
+            "美國川普政府週五 (18 日) 宣布將 47 個實體列入出口管制黑名單，其中台灣占 12 個，另有兩家台灣企業遭加註「註腳 4」(Footnote 4)，適用更嚴格的外國直接產品規則 (FDPR)，管制範圍延伸至特定美國境外製造的產品。",
+            "美國商務部工業暨安全局 (BIS) 此次新增的 47 個實體中，有 43 個涉及先進人工智慧 (AI) 晶片、伺服器或算力轉運，或存在相關風險。新規已於 12 月 18 日生效。",
+            "台灣兩家企業面臨更嚴格管制",
+            "根據美國商務部公布的文件，此次共有 19 個來自香港、馬來西亞、新加坡、南韓及台灣的實體遭加註「註腳 4」，台灣方面包括 Alprotek Technology Limited 及瑞仕通科技 (Redstone Auto Electrics)。",
+            "美國商務部指出，這些實體涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧 (Superintelligence，SI) 的不可接受風險。",
+            "美方進一步指控，這些業者在接受敏感先進製程積體電路 (IC) 及相關產品的最終用途查核時，曾就美國原產商品的進口事宜採取拖延、規避或誤導行為。",
+            "一般而言，企業一旦被列入美國出口管制實體清單 (Entity List)，供應商向其出口、再出口或境內移轉受美國《出口管理條例》(EAR) 管轄的產品，便須依規定申請許可。",
+            "然而，遭加註「註腳 4」的企業還須適用特定的外國直接產品規則，進一步擴大美國政府的管轄範圍。",
+            "根據美國《出口管理條例》第 734.9 條規定，若海外製造的產品直接源自美方指定的技術或軟體，或生產該產品的工廠及其主要設備本身為特定美國原產技術或軟體的直接產品，也可能受到管制。",
+            "美國商務部對此次新增實體的出口許可申請，均採取「推定拒絕」(Presumption of Denial) 的審查原則。",
+            "這意味著，即使晶片在台灣生產，只要符合上述產品及交易條件，且供應商知悉遭列管企業為買方、中間收貨人、最終收貨人或終端用戶，仍須取得美國政府許可。",
+            "台灣另10個實體涉先進晶片轉運",
+            "台灣其餘 10 個遭列入出口管制黑名單的實體，包括 8 家企業及 2 名個人，完整名單如下：",
+            "台灣天虎國際物流 (Air Tiger Express Logistics Taiwan)\n飛虎智能，原名飛虎科技 (Flying Tiger Technology)\n華運國際物流 (Fortune Global Logistics)\n長頴國際貿易 (Long Wins)\n商富有限公司 (Shang Fu)\n德晉科技 (Skardin Industrial Corporation)\n塞席爾商速朋科技 (Super Pendl Technology)\n優必達台灣 (Ubitus Taiwan Limited)\n彭志龍 (Peng Zhilong)，速朋科技台灣分公司經理\n王凱平 (Wang Kai-ngPi)，長頴公司業者\n\n\n美方認定，這 10 個台灣實體及另外 3 家日本企業，涉及將用於開發尖端超級智慧技術的先進半導體及伺服器，轉移至未獲授權的終端用戶。",
+            "此次出口管制也涵蓋遠端算力供應。",
+            "新加坡雲端業者 Megaspeed 旗下印尼公司，以及 Aolani Cloud、ZData 位於新加坡與馬來西亞的相關企業均遭列入黑名單。",
+            "美國商務部認為，這些業者存在將先進運算產品轉供受關注用途及終端用戶的重大風險，包括向受關注的遠端用戶提供大量算力。"
           ],
           "paras_en": []
         },
         {
-          "news_id": "6698471",
-          "title": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅",
-          "title_en": "",
-          "publish_at": 1797604748,
-          "url": "https://news.cnyes.com/news/id/6698471",
+          "news_id": "6698917",
+          "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
+          "title_en": "US Export Control Blacklist Surprises with Accton Technology Corporation Name! Hua Yun Listed, Accton Approved 454 Million NTD Warehouse Lease",
+          "publish_at": 1797624174,
+          "url": "https://news.cnyes.com/news/id/6698917",
           "paras": [
-            "美股周五(18日)開盤，標普500指數在平盤附近徘徊，那斯達克綜合指數開低。美光(MU-US)本季營收展望僅略高於市場預期，並指出消費市場疲弱拖累快閃記憶體需求，股價走低，前一交易日由晶片股帶動的AI行情也跟著降溫。Nike(NKE-US)則因營收與獲利雙雙不如預期下跌。儘管本周行情震盪，那指周線仍有望收紅。",
-            "截稿前，道瓊工業指數漲近120點或近0.2%，那斯達克綜合指數跌近20點或近0.1%，標普 500 指數漲0.05%，費城半導體指數跌約1.8%，台積電ADR跌約1.0%。",
-            "美股剛寫下2025年4月以來最強兩日反彈，周五(18日)盤前漲勢便失去動能。美光(MU-US)本季營收展望雖略高於市場預估，仍未滿足部分投資人對AI需求的期待，盤前股價下挫6.2%，拖累晶片股走低。那斯達克100指數期貨跌0.6%，標普500指數期貨跌0.3%。美股周五還將迎來規模可能創歷史新高的選擇權到期，考驗反彈後的市場買氣。",
-            "美光展望難撐漲勢 輝達盤前回跌1.6%\n\n美光預估第二季營收中值為680億美元，僅略高於LSEG彙整的分析師預估676.4億美元。前兩個交易日的反彈，一度緩解投資人對輝達(NVDA-US)前景及AI支出能否持續的疑慮，美光公布財測後，部分投資人選擇獲利了結，資安股表現則相對抗跌。",
-            "輝達周四市值大增逾3,500億美元，主因美國商務部長盧特尼克就晶片出口管制赴國會作證，內容未如市場擔心的嚴厲。不過，輝達周五盤前跟隨晶片股回落1.6%。即使歷經兩日強彈，標普500指數12月以來仍下跌約2%。",
-            "瑞士寶盛銀行的Mathieu Racheter指出，那斯達克指數大漲4%，和大跌4%一樣，都可能反映市場承受壓力。股市轉漲不代表波動已經消退，他現階段更傾向逢高賣出。",
-            "其他資產也反映市場風險偏好降溫。比特幣重拾跌勢，美債價格小幅上揚，美元略升。油價趨穩，布蘭特原油每桶低於90美元。日本銀行周五升息後，總裁植田和男表示，每次政策會議都會評估是否調整政策，日圓隨後回吐稍早漲幅。",
-            "美銀看見超賣訊號 年底反彈能走多遠？\n\n美銀策略師哈奈特(Michael Hartnett)指出，全球有91%的國家股價指數同時低於50日與200日均線，顯示股市已嚴重超賣，觸發逆勢買進訊號。以過往經驗來看，訊號出現後四周，股市平均漲幅可達5%。",
-            "策略師對這波反彈能維持多久，看法不一。《彭博》總體策略師Skylar Montgomery Koning認為，美國通膨雖居高不下，利率市場卻未明顯加碼押注聯準會(Fed)將採取更鷹派的行動，零售數據也顯示，汽油降價讓消費者有餘裕增加其他支出。Panmure Liberum策略師Joachim Klement則預期，隨市場進入全年交易最清淡的時段，反彈可能延續至年底，但到了明年1月，漲勢恐再度消退。",
-            "歐股方面，Stoxx 600指數周五上漲0.6%，本周仍可能連續第二周收黑。不過，歐股憑藉較強的防禦性，本季表現優於標普500指數。《彭博》調查顯示，策略師看好歐股2027年有望創下連漲五年的紀錄。花旗策略師Beata Manthey認為，AI股的波動將延續至明年，歐股可供投資人分散風險，但仍須留意油價走勢與政治變數。",
-            "截至台北時間周五（18日）22時許：\n\n\n道瓊工業指數上漲192.27點或0.39%，暫報 49,166.06點\n那斯達克綜合指數下跌49.15點或0.20%，暫報 24,371.03 點\n標普 500 指數上漲0.50點或0.01%，暫報 7,197.10點\n費半下跌213.21點或2.09%，暫報9,966.83點\n台積電 ADR 下跌1.21%至每股352.78美元\n10 年期美債殖利率升至4.98%\n紐約輕原油下跌0.04%至每桶80.88美元\n布蘭特原油上漲0.41% 至每桶88.07美元\n黃金上漲2.04%至每盎司3,658.30 美元\n美元指數升至106.31\n\n\n焦點個股：\n\n美光(MU-US)早盤股價下跌7.45%，至每股795.75美元",
-            "美光第一季營收與獲利雙雙優於預期，但第二季營收預估中值為680億美元，僅略高於LSEG彙整的市場預期676.4億美元，周五盤前股價下跌5%。美光預估第二季調整後每股純益為43.50美元，上下浮動1美元，市場預期為42.33美元。記憶體類股同步走弱，Roundhill記憶體ETF(DRAM-US)盤前跌逾5%。",
-            "Nike(NKE-US)早盤股價下跌4.28%，至每股32.56美元",
-            "Nike第二季營收與獲利均低於華爾街預期，盤前股價下跌3%。單季營收為110.2億美元，每股純益0.37美元，低於分析師預期的111億美元與0.38美元。北美與大中華區銷售額均下滑。",
-            "今日關鍵經濟數據：\n\n\n美國12月密大消費者信心指數終值預期55.7，前值51.5\n\n\n華爾街分析：\n\n瑞士寶盛銀行策略師Racheter指出，那斯達克指數大漲4%，和大跌4%一樣，都可能反映市場承受壓力。美光本季營收展望雖略高於分析師預估，股價卻在盤前下挫逾6%，顯示部分投資人對AI需求的期待更高。美股剛寫下去年4月以來最強兩日反彈，又將迎來規模可能創紀錄的選擇權到期，他現階段傾向逢高賣出。",
-            "美銀策略師哈奈特則從12月的賣壓看見反彈機會。全球有91%的國家股價指數同時跌破50日與200日均線，觸發逆勢買進訊號。歷史上，訊號出現後四周，股市平均漲幅可達5%。不過，Panmure Liberum策略師Klement認為，隨著年底交易轉淡，反彈或能延續至年底，但到了明年1月，漲勢可能再度消退。"
+            "美國商務部工業暨安全局(BIS)周五(18日)宣布擴大出口管制實體清單(Entity List)，新增47個列管實體，其中包括台灣華運國際物流股份有限公司。值得注意的是，美方將與網通大廠智邦(2345-TW)英文公司名稱完全相同的「Accton Technology Corporation」列為華運的別名之一。根據智邦去年公告，該公司董事會曾通過向華運承租倉庫的計畫，預計交易金額約新台幣4.54億元。",
+            "根據美國《聯邦公報》預先公開的文件，新措施已於12月18日生效，預計12月22日正式刊登，涵蓋台灣、中國、日本、南韓、新加坡、馬來西亞及印尼等12個國家及地區，其中台灣共有12個實體及個人遭新增列管。",
+            "華運遭美列管 別名驚見智邦英文名稱\n\nBIS指出，包括華運在內的10個台灣實體及個人，涉及將用於開發尖端超級智慧(SI)技術的先進半導體及伺服器轉移至未經授權的終端使用者，美方認定這類活動有違美國國家安全及外交政策利益。",
+            "根據文件第23頁，華運國際物流(Fortune Global Logistics Co.)共有4個列管別名，其中包括「Accton Technology Corporation」，與智邦的英文公司名稱完全一致。",
+            "美方同時列出華運在桃園、新北及台北的7處地址，並規定所有受美國《出口管理條例》(EAR)管轄的品項均適用許可要求，相關許可申請原則上將遭拒絕。",
+            "根據公開公司登記資料，華運國際物流成立於2009年3月，實收資本額為新台幣1,000萬元，主要從事航空貨運承攬及報關服務，登記地址與美方文件所列其中一處地址相符。",
+            "智邦去年拍板4.54億元倉庫租賃案",
+            "值得注意的是，智邦曾於2025年12月18日在公開資訊觀測站發布重大訊息，宣布董事會通過桃園遠雄自貿港倉庫租賃案，交易相對人正是華運國際物流。",
+            "根據當時公告，智邦預計承租位於桃園市大園區航翔路85號、面積約4,738.93坪的倉庫，預計交易總金額約新台幣4.54億元(含稅)，租期自2026年1月1日至2031年1月31日。",
+            "智邦當時表示，這項交易是為了因應營運規劃，並在公告中明確將華運國際物流列為非關係人。",
+            "不過，美方文件並未具體說明為何將智邦英文公司名稱列為華運的別名，現有資料也不足以認定智邦本身遭到美國列管，或涉及美方所指的半導體及伺服器轉移活動。此次出口管制措施是否影響雙方租賃安排及智邦營運，仍有待相關企業及美方進一步說明。"
           ],
-          "paras_en": []
+          "paras_en": [
+            "The U.S. Department of Commerce's Bureau of Industry and Security (BIS) announced on Friday (18th) that it is expanding its Entity List, adding 47 new entities, including Taiwan's Hua Yun International Logistics Co., Ltd. Notably, the U.S. has listed \"Accton Technology Corporation\"—the exact English name of the Taiwanese networking giant Accton (2345‑TW)—as one of Hua Yun’s aliases. According to Accton’s announcement last year, its board approved a plan to lease a warehouse from Hua Yun, with a projected transaction value of about NT$454 million.",
+            "According to a pre‑publication in the U.S. Federal Register, the new measure took effect on December 18 and is expected to be officially published on December 22. It covers 12 countries and regions, including Taiwan, China, Japan, South Korea, Singapore, Malaysia, and Indonesia, with 12 Taiwanese entities and individuals added to the list.",
+            "Hua Yun is listed by the U.S. and its alias is Accton’s English name.",
+            "BIS notes that the 10 Taiwanese entities and individuals, including Hua Yun, are involved in transferring advanced semiconductor and server technology used for developing cutting‑edge super‑intelligent (SI) technology to unauthorized end users, which the U.S. deems contrary to national security and foreign policy interests.",
+            "Page 23 of the document shows that Hua Yun International Logistics (Fortune Global Logistics Co.) has four listed aliases, one of which is \"Accton Technology Corporation,\" identical to Accton's English name.",
+            "The U.S. also lists seven addresses for Hua Yun in Taoyuan, New Taipei, and Taipei, and requires that all items subject to the U.S. Export Administration Regulations (EAR) be licensed, with licenses likely to be denied.",
+            "Public company registration data shows that Hua Yun International Logistics was founded in March 2009, has an authorized capital of NT$10 million, and primarily engages in air freight contracting and customs brokerage, with a registered address matching one of the U.S. listed locations.",
+            "Accton approved a 454 million NTD warehouse lease last year.",
+            "On December 18, 2025, Accton released a major announcement on the Open Information Observation Platform, stating that its board approved a lease of a warehouse at 85 Hangxiang Road, Dayuan District, Taoyuan City, with an area of about 4,738.93 ping, to Hua Yun International Logistics.",
+            "The announcement said the total transaction amount would be about NT$454 million (tax included), with a lease term from January 1, 2026 to January 31, 2031.",
+            "Accton stated that the transaction was to meet operational planning needs and explicitly listed Hua Yun International Logistics as a non‑affiliated party. However, the U.S. documents do not explain why Accton’s English name was listed as an alias of Hua Yun, and there is insufficient evidence to determine whether Accton itself is listed or involved in the semiconductor and server transfer activities cited by the U.S. Whether the export control measures will affect the lease arrangement or Accton's operations remains to be clarified by the companies and the U.S. authorities."
+          ]
+        },
+        {
+          "news_id": "6698921",
+          "title": "美光財報後一度崩跌近10% 為何反而是AI產業好兆頭？",
+          "title_en": "Why Micron's Stock Plummeted Nearly 10% After Its Earnings Yet Signals a Positive Outlook for the AI Industry",
+          "publish_at": 1797624023,
+          "url": "https://news.cnyes.com/news/id/6698921",
+          "paras": [
+            "儘管美光 (MU-US) 繳出創紀錄財報並宣布大規模股票回購計畫，股價週五 (18 日) 早盤仍暴跌近 10%。分析師指出，記憶體產業成長動能與毛利率見頂的疑慮升溫，但美光同步上修未來兩年資料中心記憶體需求預測，為人工智慧 (AI) 類股反彈行情提供支撐。",
+            "《巴隆周刊》(Barron's) 報導，投資電子報《Innovation Investor》分析師 Luke Lango 週五在報告中指出：「單看帳面數字，這又是一份極為亮眼的財報。」",
+            "截至 12 月 3 日止的 2027 會計年度第一季，美光營收年增 366% 至創紀錄的 636 億美元，每股盈餘年增 737% 至 39.93 美元，毛利率更高達 87%。",
+            "然而，美光 (MU-US) 週五早盤一度重挫 9.9%，恐創 11 月 24 日暴跌 11% 以來最大單日跌幅。其他記憶體類股也難逃賣壓，SanDisk (SNDK-US) 重挫近 10%，SK 海力士 (000660-KR) 下跌 6.5%。",
+            "營收季增率從 74% 降至 7% 記憶體景氣循環疑慮升溫",
+            "Lango 指出，美光營收季增率從今年稍早的 74%，先後降至 31% 和 17%，最新財測更顯示，下季營收季增率可能僅剩 7%。",
+            "他表示：「毛利率也已連續三季徘徊在 87% 左右。換句話說，營收成長動能連續四季放緩，毛利率也停滯不前。」",
+            "市場近期持續質疑 AI 及相關基礎建設支出的可持續性，記憶體零組件也在其中。在此背景下，投資人對記憶體產業景氣循環反轉的跡象格外敏感。",
+            "Lango 表示：「成長率和毛利率見頂，而在記憶體產業，這兩者通常會早於需求見頂。記憶體股的走勢取決於成長動能的方向，而這個方向已經改變。」",
+            "「記憶體業者必須交出完美的季度財報，才能抵銷市場對景氣下行週期的擔憂，而這一季並不完美。」他補充，美光股價在可預見的未來可能持續承壓。",
+            "美光上修兩年需求預測 HBM 市場明年估增至 2,000 億美元",
+            "不過，美光最新財報也為整體 AI 產業釋出正面訊號。",
+            "美光上修 2027 年及 2028 年全球資料中心動態隨機存取記憶體 (DRAM) 需求預測，並透露，直到 2028 年，客戶需求仍將超過可供應的數量。",
+            "美光預估，明年全球高頻寬記憶體 (HBM) 市場規模將擴大至目前的三倍，達約 2,000 億美元，伺服器出貨量至 2027 年也可望維持接近兩成的成長率。",
+            "儘管美光示警出口管制及資料中心融資等不利因素，《巴隆》指出，整體 AI 基礎建設前景依然樂觀，若投資人情緒轉趨正面，利多效應可能進一步擴散至美股大盤。",
+            "Lango 表示：「這份財報完整呈現了 AI 產業正經歷的轉變：支出增速略有放緩，但並未崩跌，支撐基礎建設擴張的需求依然非常強勁。」",
+            "「即使記憶體股在此止步，這仍足以讓近期 AI 類股的反彈行情暫時延續下去。」"
+          ],
+          "paras_en": [
+            "Despite Micron (MU-US) delivering a record-breaking earnings report and announcing a massive share‑buyback program, its stock fell almost 10% in early trading on Friday the 18th. Analysts say concerns are rising that growth momentum and gross margins in the memory sector may have peaked, but Micron’s upward revision of data‑center memory demand forecasts for the next two years provides support for a rebound in AI‑related stocks.",
+            "Barron’s reported that Innovation Investor analyst Luke Lango noted on Friday in his report: “Looking at the numbers alone, this is another exceptionally impressive earnings release.”",
+            "For the first quarter of its fiscal 2027 year ending December 3, Micron’s revenue jumped 366% year‑over‑year to a record $63.6 billion, earnings per share surged 737% to $39.93, and gross margin reached an astonishing 87%.",
+            "Nevertheless, Micron (MU-US) briefly tumbled 9.9% in early Friday trading, threatening to mark its biggest single‑day drop since the 11% plunge on November 24. Other memory stocks weren’t spared either, with SanDisk (SNDK-US) sliding nearly 10% and SK Hynix (000660‑KR) down 6.5%.",
+            "Revenue quarter‑over‑quarter growth fell from 74% to 7%, stoking worries about the memory‑industry cycle.",
+            "Lango pointed out that Micron’s quarterly revenue growth fell from 74% earlier this year to 31% and then 17%, and the latest outlook suggests next quarter’s growth could be as low as 7%.",
+            "He added: “Gross margin has also hovered around 87% for three consecutive quarters. In other words, revenue growth momentum has slowed for four quarters in a row, and margins have stalled.”",
+            "Markets have recently been questioning the sustainability of AI‑related and infrastructure spending, and memory components are part of that scrutiny. In this context, investors are especially sensitive to any signs of a reversal in the memory‑industry cycle.",
+            "Lango said: “Growth rates and margins have peaked, and in the memory business those two metrics usually top out before demand does. The trajectory of memory stocks depends on the direction of growth momentum, and that direction has now changed.”",
+            "“Memory makers need to deliver flawless quarterly results to offset market worries about a down‑turn cycle, and this quarter was not flawless,” he added, noting that Micron’s share price could remain under pressure in the foreseeable future.",
+            "Micron raises two‑year demand forecast; HBM market projected to reach $200 billion next year",
+            "However, Micron’s latest earnings also send a positive signal to the broader AI sector.",
+            "Micron upgraded its 2027 and 2028 global data‑center DRAM demand forecasts and disclosed that customer demand will continue to outstrip supply through 2028.",
+            "Micron estimates the global high‑bandwidth memory (HBM) market will triple by next year to roughly $200 billion, and server shipments are expected to maintain close to a 20% annual growth rate through 2027.",
+            "Although Micron warned of headwinds such as export controls and data‑center financing, Barron’s said the overall AI infrastructure outlook remains upbeat, and if investor sentiment turns positive, the tailwinds could spread to the broader US equity market.",
+            "Lango said: “The report fully reflects the shift the AI industry is undergoing: spending growth has eased slightly but has not collapsed, and demand for infrastructure expansion remains very strong.”",
+            "“Even if memory stocks pause here, that alone is enough to keep the recent AI‑sector rebound alive for the time being.”"
+          ]
+        },
+        {
+          "news_id": "6698879",
+          "title": "Nike下半財年擬凍結招募 財務長估未來12個月營收減40億美元",
+          "title_en": "Nike Plans Hiring Freeze for Second Half of Fiscal Year, CFO Predicts $4 B Revenue Decline Over Next 12 Months",
+          "publish_at": 1797620407,
+          "url": "https://news.cnyes.com/news/id/6698879",
+          "paras": [
+            "《彭博》報導，Nike(NKE-US)計劃在明年5月底結束的2027會計年度下半年凍結招募，僅持續招聘關鍵職位，並將縮減差旅。財務長Dave Denton在財報公布後的全員會議上透露，預估公司未來12個月營收將減少40億美元。讓他擔心的是，運動用品市場仍在成長，Nike的市占率卻持續流失。",
+            "根據《彭博》取得的會議錄音，Denton周四告訴員工，競爭對手的生意將增加50億美元。他說：「市場正在擴大，他們正在搶走我們的市占，還拿到了更多生意。」他表示，Nike目前沒有哪一塊業務的規模和成長力道，足以抵銷其他部門的疲弱表現。",
+            "執行長Elliott Hill主導的轉型仍面臨阻力。Nike的運動休閒產品、中國市場與Jordan品牌業務持續低迷，涵蓋跑步、籃球等項目的專業運動業務，上季銷售也轉為小幅下滑。管理層上月已在投資人日表示，預計營收至少還會下滑兩年，之後才有望恢復與整體市場相當的成長步調。",
+            "《路透》報導，Nike高層在周四的財報電話會議上也指出，關稅與北美出貨延誤將為下半財年增添壓力。公司先前已宣布，計劃透過裁減人力與調整組織架構，在五年內節省25億美元。Nike第二季營收低於華爾街預期，股價周五盤中一度下跌6.1%。",
+            "Denton當天特地穿了一雙紅鞋出席員工會議。他解釋，選紅色是因為財報上「有太多紅色」，也告訴員工，希望有一天能換上綠鞋。他還補了一句：「我也有黃色的。」"
+          ],
+          "paras_en": [
+            "Bloomberg reports that Nike (NKE-US) plans to freeze hiring for the second half of its 2027 fiscal year, which ends at the end of May next year, limiting recruitment to only critical positions and cutting travel expenses. CFO Dave Denton disclosed at an all‑hands meeting after the earnings release that the company expects revenue to drop by $4 billion over the next twelve months. He expressed concern that, while the sports‑apparel market is still growing, Nike’s market share continues to erode.",
+            "According to a recording of the meeting obtained by Bloomberg, Denton told employees on Thursday that competitors’ business will increase by $5 billion. He said, “The market is expanding, they are taking our share and winning more business.” He added that no Nike segment currently has the scale or growth momentum to offset the weakness in other areas.",
+            "CEO Elliott Hill’s transformation effort still faces resistance. Nike’s athleisure line, its China market and the Jordan brand remain sluggish, and professional‑sports categories such as running and basketball also saw a slight sales decline last quarter. Management told investors last month that revenue is expected to keep falling for at least two more years before it can return to a growth rate comparable with the overall market.",
+            "Reuters reported that senior Nike executives also noted at Thursday’s earnings call that tariffs and North‑American shipping delays will add pressure in the second half of the fiscal year. The company previously announced a plan to cut $2.5 billion in costs over five years through workforce reductions and organizational restructuring. Nike’s second‑quarter revenue missed Wall Street expectations, and the stock fell as much as 6.1% intraday on Friday.",
+            "Denton wore a pair of red shoes to the employee meeting that day. He explained that he chose red because the earnings report was “full of red,” and told staff he hopes to one day switch to green shoes. He added, “I also have yellow ones.”"
+          ]
+        },
+        {
+          "news_id": "6698898",
+          "title": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列",
+          "title_en": "U.S. Export Blacklist Adds 47 Entities, Taiwan Accounts for 12; Listed Companies Include Dejin Technology and Ubitus Taiwan",
+          "publish_at": 1797620375,
+          "url": "https://news.cnyes.com/news/id/6698898",
+          "paras": [
+            "美國商務部工業與安全局 (BIS) 周五 (18 日) 將 47 個實體列入出口管制「實體清單」，其中台灣名下新增 10 家企業及 2 名個人，包括上櫃公司德晉科技 (3466-TW) 與優必達台灣。新加坡資料中心業者 Megaspeed 的印尼子公司也在這次名單上。新規同日生效。",
+            "台灣名下新增 12 筆 德晉、優必達台灣入列\n\nBIS 在公告中指出，德晉科技 (Skardin Industrial Corporation)、優必達台灣 (Ubitus Taiwan Limited)、台灣天虎國際物流 (Air Tiger Express Logistics (Taiwan) Co., Ltd.)、飛虎智能 (Flying Tiger Technology Co., Ltd.)、華運國際物流 (Fortune Global Logistics Co.)、長頴國際貿易 (Long Wins Ltd.)、商富 (Shang Fu Co., Ltd.) 及塞席爾商速朋科技 (Super Pendl Technology Co., Ltd.) 等 8 家企業，以及 2 名個人，因被美方認定涉及將可用於超級智慧 (SI) 研發的先進半導體及伺服器轉供未經授權的終端用戶而入列。優必達的日本公司 Ubitus KK 也同時被列入日本名下。",
+            "另外兩家為 Alprotek Technology Limited 與瑞仕通科技有限公司 (Redstone Auto Electrics Co., Ltd.)。BIS 認定，兩家公司有將先進運算品項轉供中國用於超級智慧研發的風險，並在最終用途查核中有拖延、規避或誤導行為，因此入列。向這 12 個實體供應受美國《出口管理條例》管制的品項，須取得許可，美方原則上不予核准。",
+            "Megaspeed 印尼子公司入列 新加坡母公司上月已列名\n\n這次新增名單涵蓋 12 個司法管轄區，另修訂 3 筆既有項目。最終規則已預先公開，預定於 12 月 22 日正式刊登。",
+            "BIS 認定，Megaspeed 印尼子公司有重大風險涉及將先進運算產品轉供美方關切的用途或用戶，包括向境外受關切用戶提供大量遠端算力。Megaspeed 的新加坡母公司已於 11 月列入實體清單。",
+            "名單公布前一天，美國商務部長盧特尼克 (Howard Lutnick) 才因輝達 (NVDA-US) 先進晶片流入中國一事在參院接受質詢。民主黨籍參議員范霍倫 (Chris Van Hollen) 當時指出，在這一批名單公布前，商務部今年僅新增 7 個實體，遠少於 2024 年的 494 個。"
+          ],
+          "paras_en": [
+            "On Friday (the 18th), the U.S. Department of Commerce’s Bureau of Industry and Security (BIS) added 47 entities to the export control \"Entity List,\" including ten Taiwanese companies and two individuals. Among the Taiwanese additions are the over‑the‑counter listed company Dejin Technology (3466‑TW) and Ubitus Taiwan. Singapore‑based data‑center operator Megaspeed’s Indonesian subsidiary also appears on the list. The new rules take effect the same day.",
+            "The BIS announcement lists eight Taiwanese firms—Dejin Technology (Skardin Industrial Corporation), Ubitus Taiwan (Ubitus Taiwan Limited), Air Tiger Express Logistics (Taiwan) Co., Ltd., Flying Tiger Technology Co., Ltd., Fortune Global Logistics Co., Hong Long International Trade Ltd., Shang Fu Co., Ltd., and Super Pendl Technology Co., Ltd.—as well as two individuals, citing their involvement in the unauthorised re‑export of advanced semiconductors and servers that could be used for super‑intelligence (SI) research. Ubitus’s Japanese parent, Ubitus KK, was also added under Japan’s jurisdiction.",
+            "The other two entities are Alprotek Technology Limited and Redstone Auto Electrics Co., Ltd. BIS determined that both companies pose a risk of supplying advanced computing items to China for super‑intelligence development and have engaged in delays, evasion or misleading behavior during end‑use verification, leading to their inclusion. Supplying any U.S. Export Administration Regulation‑controlled items to these 12 entities now requires a licence, which the United States will generally deny.",
+            "Megaspeed’s Indonesian subsidiary was added to the list, following the inclusion of its Singapore parent last month. The latest additions cover 12 jurisdictions and revise three existing entries. The final rule has been pre‑published and is slated for formal publication on December 22.",
+            "BIS concluded that Megaspeed’s Indonesian subsidiary presents a significant risk of diverting advanced computing products to uses or users of U.S. concern, including providing large volumes of remote computing power to overseas entities under scrutiny. The Singapore parent company was placed on the Entity List in November.",
+            "The day before the list was released, U.S. Commerce Secretary Howard Lutnick was questioned in the Senate about Nvidia (NVDA‑US) advanced chips flowing into China. Democratic Senator Chris Van Hollen noted that, prior to this batch, the Commerce Department had added only seven entities this year—far fewer than the 494 added in 2024."
+          ]
+        },
+        {
+          "news_id": "6698804",
+          "title": "AI紅利才寫到第1章！前達拉斯Fed總裁：聯準會得先打通膨",
+          "title_en": "AI Benefits Are Only in Chapter One! Former Dallas Fed President: The Fed Must Tackle Inflation First",
+          "publish_at": 1797619924,
+          "url": "https://news.cnyes.com/news/id/6698804",
+          "paras": [
+            "據《彭博》報導，高盛 (GS-US) 副董事長、前達拉斯聯邦準備銀行總裁卡普蘭 (Robert Kaplan) 周五 (18 日) 表示，人工智慧 (AI) 提升生產力、緩解物價壓力的效果還需要數年才能看清，聯準會 (Fed) 現階段仍須優先對抗通膨。他支持 Fed 上周升息 1 碼，但也警告，升息可能加重房市疲弱，甚至反過來推高租金。",
+            "卡普蘭接受《彭博電視》訪問時指出，Fed 同時面對原油與柴油供應衝擊、AI 資本支出熱潮，以及美國國防支出增加等壓力。貨幣政策無法解決供應問題，但可以透過讓需求降溫，減輕物價上漲的壓力。",
+            "AI 投資已上路 生產力效益仍待驗證\n\n華爾街目前的注意力多集中在資料中心、晶片和電力支出。卡普蘭認為，AI 要壓低通膨，得靠企業普遍導入後帶動生產力提升，以較少人力和成本產出更多，但這個效果目前還看不到，Fed 恐怕還得等一段時間，才能看到具體證據。",
+            "「如果這是一本有 15 章的書，我們現在大概才讀到第一、第二章。」卡普蘭說，AI 要在企業內更深入、更廣泛地使用，還需要數年，屆時才會更清楚哪些用途真正有效。",
+            "升息壓抑需求 也可能推高租金\n\n卡普蘭指出，房市本就疲弱，利率走高會削弱購屋者的負擔能力，也讓新建案更難取得融資。若出租住宅供給因此受限，公寓房東就可能調漲租金，而租金是服務業通膨的重要組成。",
+            "他說，提高聯邦基金利率會讓需求降溫，但對租金的影響可能出乎意料。",
+            "大型企業徵才恐放慢 新增就業更仰賴小企業\n\n卡普蘭也預期，隨著 AI 提高生產力，大型企業整體就業成長可能偏弱，新工作將更仰賴新創事業與小型企業。他接觸的企業多半對導入 AI 的經驗持正面看法，儘管效益仍難量化，許多企業認為，員工人數即使持平或減少，業務仍能成長得更快。"
+          ],
+          "paras_en": [
+            "According to Bloomberg, Goldman Sachs (GS-US) Vice Chairman and former Dallas Federal Reserve Bank President Robert Kaplan said on Friday (the 18th) that the productivity gains and price‑pressure relief from artificial intelligence (AI) will take several years to become clear, and that the Federal Reserve must still prioritize fighting inflation at this stage. He supported the Fed’s one‑point rate hike last week but warned that raising rates could further weaken the housing market and even push rents higher.",
+            "In an interview with Bloomberg Television, Kaplan noted that the Fed is simultaneously dealing with shocks to crude oil and diesel supplies, a wave of AI capital spending, and rising U.S. defense outlays. Monetary policy cannot solve supply‑side problems, but it can cool demand and thereby ease upward pressure on prices.",
+            "AI investment is already underway, but the productivity benefits remain to be proven. Wall Street’s current focus is on data centers, chips and electricity costs. Kaplan believes that for AI to lower inflation, firms must broadly adopt it to boost productivity—producing more with fewer workers and lower costs—but that effect has not yet materialized, and the Fed will likely have to wait for concrete evidence.",
+            "“If this were a book with 15 chapters, we’re only about at the first or second chapter now,” Kaplan said. He added that it will take several years for AI to be used more deeply and widely within companies, at which point it will become clearer which applications are truly effective.",
+            "Rate hikes suppress demand and could also raise rents. Kaplan pointed out that the housing market is already weak; higher rates reduce homebuyers’ purchasing power and make financing new construction projects more difficult. If the supply of rental units is constrained as a result, landlords may raise rents, and rent is a key component of services‑inflation.",
+            "He said that raising the federal funds rate will cool demand, but its impact on rents could be unexpected.",
+            "Kaplan also expects that as AI boosts productivity, employment growth at large firms may be relatively modest, with new jobs relying more on startups and small businesses. Most of the companies he interacts with view AI adoption positively, even though the benefits are still hard to quantify; many believe that even with flat or reduced headcounts, their business can grow faster."
+          ]
+        },
+        {
+          "news_id": "6698752",
+          "title": "銅價自高點跌約2成！AI熱潮退燒 明年能否重返榮光？",
+          "title_en": "Copper Prices Drop About 20% From Their Peak! AI Boom Cools, Will It Reclaim Glory Next Year?",
+          "publish_at": 1797619268,
+          "url": "https://news.cnyes.com/news/id/6698752",
+          "paras": [
+            "據《CNBC》報導，曾因 AI 建設熱潮衝上歷史新高的銅價，目前已較 9 月高點回落約 2 成。摩根士丹利 (MS-US) 指出，銅的淨多頭部位降至 2024 年初以來最低，預估 2027 年銅價將小幅反彈，第四季倫敦銅價上看每噸 13,250 美元，但仍難回到今年高點。升息、美元走強、資料中心建設進度及美國精煉銅關稅，將左右反彈幅度。",
+            "銅價 9 月 9 日創下歷史新高，紐約 COMEX 期銅盤中一度觸及每磅 6.89 美元，倫敦金屬交易所 (LME) 三個月期銅則達每噸 14,858 美元。但隨著投資人在年底大舉轉為賣方，銅價和黃金、白銀及比特幣一樣漲勢未能延續。截至周五 (18 日) 上午，COMEX 期銅約報每磅 5.44 美元，LME 期銅約每噸 11,998 美元。",
+            "大摩金屬與礦業策略主管 Amy Gower 表示：「價格和部位都經歷了大幅修正。」她認為，這代表銅價有「小幅反彈的空間」，但大摩「不認為價格會回到今年的水準」。",
+            "升息與強勢美元壓抑需求\n\n聯準會本月稍早年內第二度升息，並暗示 2027 年可能再升息兩到三次。利率上升會抑制營建活動，並推高庫存融資成本。美元走強也讓非美元持有者購買銅的成本上升，ICE 美元指數 12 月 16 日一度突破 106.65，創 52 周新高。",
+            "AI 建設放緩、晶片出口管制添變數\n\n銅的導電性佳，是 AI 基礎建設的重要材料。Gower 指出，目前約 2% 的銅用於資料中心，但在大摩的模型中，資料中心貢獻了 2026 年約 25% 的需求成長。若 AI 相關股市情緒好轉，銅價可能有上行空間，但若資料中心建設預估持續下修，則會構成下行風險。",
+            "U.S. Bank Asset Management Group 資深投資策略總監 Rob Haworth 表示，市場目前處於觀望，想了解資料中心建設會延後多久。他指出，德州等州放慢資料中心審批，聯邦晶片出口管制也存在不確定性。「如果拿不到晶片，在確保晶片供應之前，就不會建置相關基礎設施。」",
+            "不過，力拓 (RIO-US) 計畫在未來幾年額外投入 40 億美元發展銅礦專案，執行長 Simon Trott 認為資料中心仍是成長機會。",
+            "精煉銅關稅成最大變數\n\n美國已對半成品銅課徵 50% 關稅，部分含銅製品也適用不同稅率。商務部並建議自 2027 年 1 月 1 日起對精煉銅分階段課徵 15% 關稅，2028 年提高至 30%，但最終決定尚未出爐。",
+            "大摩估計，美國今年將囤積約 90 萬噸銅，占精煉銅需求的 3.3%，但明年囤貨速度可能放緩。大摩在報告中指出，若關稅延後或分階段實施，囤貨將持續但速度減慢；若不課關稅或採單一稅率，美國進口將減少，使全球市場供應轉為寬鬆，銅價難以重返 2026 年高峰。",
+            "此外，中國作為全球最大銅消費國之一，可能趁機回補庫存，但營建放緩與房市下滑也可能拖累需求。",
+            "大摩預估明年 LME 銅價 12,800 至 13,250 美元\n\n大摩預估，LME 銅價 2027 年第一季為每噸 12,800 美元，第二、三季 13,200 美元，第四季 13,250 美元。由於預期明年礦場供給成長有限，市場將呈現供不應求，銅價可能因此略為走高。",
+            "VistaShares 投資長 David Fetherstonhaugh 則預估，銅價 2027 年將先回檔約 8%，再於年底前回升至每噸約 13,500 美元。他說：「2027 年初可能因美元和關稅而大幅波動，短期要謹慎，長期則看多。」"
+          ],
+          "paras_en": [
+            "According to CNBC, copper prices, which surged to historic highs amid the AI construction boom, have now fallen about 20% from the September peak. Morgan Stanley (MS-US) notes that net long positions in copper have slipped to their lowest since early 2024 and forecasts a modest rebound by 2027, with fourth‑quarter London copper prices projected up to $13,250 per tonne, though still unlikely to retake this year’s highs. Interest‑rate hikes, a stronger dollar, data‑center construction progress and U.S. refined‑copper tariffs will shape the rebound’s magnitude.",
+            "Copper hit a historic high on September 9, with New York COMEX futures briefly reaching $6.89 per pound and three‑month LME copper climbing to $14,858 per tonne. As investors turned sharply to the sell side at year‑end, copper’s rally stalled, mirroring gold, silver and Bitcoin. By Friday morning (the 18th), COMEX copper was around $5.44 per pound and LME copper about $11,998 per tonne.",
+            "Morgan Stanley metals and mining strategist Amy Gower said, “Prices and positions have undergone a major correction.” She believes this leaves “some room for a modest rebound,” but Morgan Stanley “doesn’t think prices will return to this year’s level.”",
+            "Higher rates and a strong dollar suppress demand. The Fed delivered its second rate hike of the year earlier this month and hinted at two to three more hikes by 2027. Rising rates curb construction activity and raise inventory financing costs. A stronger dollar also raises the cost for non‑dollar holders to buy copper; the ICE U.S. Dollar Index briefly broke 106.65 on Dec 16, a 52‑week high.",
+            "AI construction is slowing and chip export controls add uncertainty. Copper’s excellent conductivity makes it a key material for AI infrastructure. Gower notes that roughly 2% of copper is used in data centers today, yet Morgan Stanley’s model attributes about 25% of 2026 demand growth to data centers. If AI‑related equity sentiment improves, copper could rise, but continued downward revisions to data‑center build‑outs would pose downside risk.",
+            "U.S. Bank Asset Management Group senior investment strategist Rob Haworth said the market is now watching to see how long data‑center construction may be delayed. He pointed to slower approvals in states like Texas and lingering uncertainty around federal chip export controls, adding, “If chips can’t be obtained, infrastructure won’t be built until supply is secured.”",
+            "Nonetheless, Rio Tinto (RIO-US) plans to invest an additional $4 billion over the next few years in copper‑mining projects, and CEO Simon Trott still sees data centers as a growth opportunity.",
+            "Refined‑copper tariffs are the biggest variable. The United States has imposed a 50% tariff on semi‑finished copper, with varying rates on some copper‑containing products. The Commerce Department has proposed a phased tariff on refined copper of 15% starting Jan 1 2027, rising to 30% in 2028, though a final decision is pending.",
+            "Morgan Stanley estimates the U.S. will stockpile about 900,000 tonnes of copper this year, roughly 3.3% of refined‑copper demand, but expects the pace to slow next year. The firm notes that if tariffs are delayed or phased, stocking will continue but at a slower rate; if no tariff or a single rate is applied, U.S. imports would fall, loosening global supply and making it hard for copper to retake its 2026 peak.",
+            "China, as one of the world’s largest copper consumers, may use the opportunity to rebuild inventories, but slower construction and a weakening housing market could also drag demand down.",
+            "Morgan Stanley projects LME copper at $12,800 to $13,250 in 2027. It forecasts LME copper at $12,800 per tonne in Q1 2027, $13,200 in Q2 and Q3, and $13,250 in Q4, citing limited mine‑supply growth next year that could create a slight supply‑demand imbalance and modest price gains.",
+            "VistaShares chief investment officer David Fetherstonhaugh expects copper to dip about 8% in early 2027 before climbing back to roughly $13,500 per tonne by year‑end. He said, “Early 2027 may see sharp swings due to the dollar and tariffs; be cautious short‑term, but bullish long‑term.”"
+          ]
+        },
+        {
+          "news_id": "6698876",
+          "title": "微軟防AI破解加密！時程今年兩度提前 關鍵產品拚2027年底完成升級",
+          "title_en": "Microsoft Accelerates Post-Quantum Encryption to Counter AI Threats, Targeting End‑2027 Completion for Key Products",
+          "publish_at": 1797616805,
+          "url": "https://news.cnyes.com/news/id/6698876",
+          "paras": [
+            "《彭博》報導，微軟(MSFT-US)周五(18日)宣布，計劃在2027年底前，為關鍵產品與服務導入後量子密碼技術，較原定的2029年提前兩年。這是微軟今年第二度加快進度。除了防範未來量子電腦破解現行加密方法，微軟也擔心，AI模型愈來愈擅長數學推理，可能縮短企業準備的時間。",
+            "現行許多加密方法仰賴傳統電腦極難解開的數學問題來保護資料。後量子密碼技術的設計目標，則是讓未來具備強大運算能力的量子電腦也難以破解。微軟今年6月根據商用量子電腦可能問世的時間，才把導入目標從2033年提前至2029年，如今又將期限縮短至2027年底。",
+            "微軟Azure雲端事業技術長暨副資安長魯西諾維奇(Mark Russinovich)表示，公司掌握大量敏感資料，因此必須盡早部署。他也強調，微軟目前並不知道AI已在傳統密碼技術中找出足以破解加密的漏洞。眼前更迫切的壓力是，攻擊者已能利用AI加速尋找及利用軟體弱點，壓縮企業修補系統的時間。",
+            "亞馬遜(AMZN-US)旗下雲端服務AWS本周稍早也宣布，目標是在2027年3月底前為旗下服務導入後量子加密。亞馬遜資安長施密特(Steve Schmidt)表示，AI正在改變人們對加密背後數學原理的理解。本月稍早，微軟、亞馬遜與另外七家科技公司及AI實驗室罕見發表聯合聲明，呼籲各界加快採用後量子密碼技術。《彭博》先前報導，美國國家安全局(NSA)本月也曾就加密技術發展，向科技與資安業者舉行機密簡報。",
+            "微軟近來也面臨修補系統的壓力。過去一周，公司緊急更新網路基礎設施產品，並警告相關漏洞已遭利用。魯西諾維奇指出，過去只有國家級駭客才具備的系統探測能力，如今更多人透過AI工具就能取得。美東時間周五中午12時33分，微軟股價上漲2.5%。"
+          ],
+          "paras_en": [
+            "Bloomberg reported that Microsoft (MSFT-US) announced on Friday the 18th that it plans to integrate post‑quantum cryptography into its critical products and services by the end of 2027, two years earlier than the originally scheduled 2029. This is the second acceleration of the timeline this year. In addition to defending against future quantum computers that could break current encryption, Microsoft is also concerned that AI models are becoming increasingly adept at mathematical reasoning, potentially shortening the time companies have to prepare.",
+            "Many existing encryption schemes rely on mathematical problems that are extremely difficult for conventional computers to solve in order to protect data. Post‑quantum cryptography is designed so that even future quantum computers with massive computational power would find it hard to break. In June, Microsoft moved its rollout target forward from 2033 to 2029 based on the anticipated arrival of commercial quantum computers, and now it has further shortened the deadline to the end of 2027.",
+            "Microsoft Azure cloud CTO and deputy CISO Mark Russinovich said the company handles a huge amount of sensitive data and therefore must deploy the technology early. He also stressed that Microsoft does not yet know of any AI‑found vulnerabilities that can break current cryptographic algorithms. The more immediate pressure is that attackers are already using AI to speed up the discovery and exploitation of software weaknesses, compressing the time enterprises have to patch systems.",
+            "Amazon (AMZN-US) cloud service AWS announced earlier this week that it aims to deploy post‑quantum encryption across its services by the end of March 2027. AWS CISO Steve Schmidt said AI is changing how people understand the mathematics behind encryption. Earlier this month, Microsoft, Amazon and seven other tech firms and AI labs issued a rare joint statement urging faster adoption of post‑quantum cryptography. Bloomberg previously reported that the U.S. National Security Agency (NSA) this month held a classified briefing for tech and security companies on encryption developments.",
+            "Microsoft has also been under pressure to patch its systems. Over the past week the company rushed updates to its networking infrastructure products and warned that related vulnerabilities had already been exploited. Russinovich noted that capabilities once limited to nation‑state hackers for system detection are now accessible to many via AI tools. At 12:33 p.m. Eastern Time on Friday, Microsoft’s share price rose 2.5%."
+          ]
         }
       ]
     },
@@ -637,177 +735,217 @@
       "label": "國際財經",
       "items": [
         {
-          "news_id": "6698870",
-          "title": "盤中速報 - 康卡斯特(CMCSA-US)大漲5.01%，報26.82美元",
-          "title_en": "Intraday Update - Comcast (CMCSA-US) jumps 5.01% to $26.82",
-          "publish_at": 1797613312,
-          "url": "https://news.cnyes.com/news/id/6698870",
+          "news_id": "6698949",
+          "title": "美晶片黑名單加碼！台灣2企業遭祭更嚴出口管制 連海外製產品也受管制",
+          "title_en": "",
+          "publish_at": 1797629305,
+          "url": "https://news.cnyes.com/news/id/6698949",
           "paras": [
-            "康卡斯特(CMCSA-US)截至台北時間19日00:46股價上漲1.28美元，報26.82美元，漲幅5.01%，成交量13,205,857（股），盤中最高價26.82美元、最低價25.54美元。",
+            "美國川普政府週五 (18 日) 宣布將 47 個實體列入出口管制黑名單，其中台灣占 12 個，另有兩家台灣企業遭加註「註腳 4」(Footnote 4)，適用更嚴格的外國直接產品規則 (FDPR)，管制範圍延伸至特定美國境外製造的產品。",
+            "美國商務部工業暨安全局 (BIS) 此次新增的 47 個實體中，有 43 個涉及先進人工智慧 (AI) 晶片、伺服器或算力轉運，或存在相關風險。新規已於 12 月 18 日生效。",
+            "台灣兩家企業面臨更嚴格管制",
+            "根據美國商務部公布的文件，此次共有 19 個來自香港、馬來西亞、新加坡、南韓及台灣的實體遭加註「註腳 4」，台灣方面包括 Alprotek Technology Limited 及瑞仕通科技 (Redstone Auto Electrics)。",
+            "美國商務部指出，這些實體涉及先進運算產品的轉運或非法轉移，存在將相關產品轉供中國研發超級智慧 (Superintelligence，SI) 的不可接受風險。",
+            "美方進一步指控，這些業者在接受敏感先進製程積體電路 (IC) 及相關產品的最終用途查核時，曾就美國原產商品的進口事宜採取拖延、規避或誤導行為。",
+            "一般而言，企業一旦被列入美國出口管制實體清單 (Entity List)，供應商向其出口、再出口或境內移轉受美國《出口管理條例》(EAR) 管轄的產品，便須依規定申請許可。",
+            "然而，遭加註「註腳 4」的企業還須適用特定的外國直接產品規則，進一步擴大美國政府的管轄範圍。",
+            "根據美國《出口管理條例》第 734.9 條規定，若海外製造的產品直接源自美方指定的技術或軟體，或生產該產品的工廠及其主要設備本身為特定美國原產技術或軟體的直接產品，也可能受到管制。",
+            "美國商務部對此次新增實體的出口許可申請，均採取「推定拒絕」(Presumption of Denial) 的審查原則。",
+            "這意味著，即使晶片在台灣生產，只要符合上述產品及交易條件，且供應商知悉遭列管企業為買方、中間收貨人、最終收貨人或終端用戶，仍須取得美國政府許可。",
+            "台灣另10個實體涉先進晶片轉運",
+            "台灣其餘 10 個遭列入出口管制黑名單的實體，包括 8 家企業及 2 名個人，完整名單如下：",
+            "台灣天虎國際物流 (Air Tiger Express Logistics Taiwan)\n飛虎智能，原名飛虎科技 (Flying Tiger Technology)\n華運國際物流 (Fortune Global Logistics)\n長頴國際貿易 (Long Wins)\n商富有限公司 (Shang Fu)\n德晉科技 (Skardin Industrial Corporation)\n塞席爾商速朋科技 (Super Pendl Technology)\n優必達台灣 (Ubitus Taiwan Limited)\n彭志龍 (Peng Zhilong)，速朋科技台灣分公司經理\n王凱平 (Wang Kai-ngPi)，長頴公司業者\n\n\n美方認定，這 10 個台灣實體及另外 3 家日本企業，涉及將用於開發尖端超級智慧技術的先進半導體及伺服器，轉移至未獲授權的終端用戶。",
+            "此次出口管制也涵蓋遠端算力供應。",
+            "新加坡雲端業者 Megaspeed 旗下印尼公司，以及 Aolani Cloud、ZData 位於新加坡與馬來西亞的相關企業均遭列入黑名單。",
+            "美國商務部認為，這些業者存在將先進運算產品轉供受關注用途及終端用戶的重大風險，包括向受關注的遠端用戶提供大量算力。"
+          ],
+          "paras_en": []
+        },
+        {
+          "news_id": "6698930",
+          "title": "盤中速報 - T-Mobile US Inc(TMUS-US)大漲5.01%，報164.32美元",
+          "title_en": "Intraday Update - T-Mobile US Inc (TMUS-US) jumps 5.01% to $164.32",
+          "publish_at": 1797625131,
+          "url": "https://news.cnyes.com/news/id/6698930",
+          "paras": [
+            "T-Mobile US Inc(TMUS-US)截至台北時間19日04:03股價上漲7.84美元，報164.32美元，漲幅5.01%，成交量3,525,116（股），盤中最高價164.32美元、最低價158.89美元。",
             "美股指數盤中表現",
-            "道瓊指數：+1.77%S&P 500指數：+1.6%NASDAQ指數：+1.47%費城半導體指數：-0.86%康卡斯特(CMCSA-US)歷史漲跌幅",
-            "近 1 週：-2.63%    近 1 月：+1.11%    近 3 月：+11.7%    近 6 月：+12.78%    今年以來：-14.39%"
+            "道瓊指數：+1.47%S&P 500指數：+1.48%NASDAQ指數：+1.72%費城半導體指數：+0.15%T-Mobile US Inc(TMUS-US)歷史漲跌幅",
+            "近 1 週：-4.56%    近 1 月：-8.24%    近 3 月：-7.44%    近 6 月：-15.02%    今年以來：-24.12%"
           ],
           "paras_en": [
-            "Comcast (CMCSA-US) was up $1.28 to $26.82 as of 00:46 Taipei time on the 19th, a gain of 5.01% on volume of 13,205,857 shares, with an intraday high of $26.82 and a low of $25.54.",
-            "U.S. equity indices intraday performance",
-            "Dow Jones Industrial Average: +1.77% S&P 500 Index: +1.6% NASDAQ Index: +1.47% Philadelphia Semiconductor Index: -0.86% Comcast (CMCSA-US) historical price changes",
-            "1‑week: -2.63% 1‑month: +1.11% 3‑month: +11.7% 6‑month: +12.78% Year‑to‑date: -14.39%"
+            "T-Mobile US Inc (TMUS-US) as of 04:03 Taipei time on the 19th saw its share price rise by $7.84 to $164.32, up 5.01%, with a volume of 3,525,116 shares. The intraday high was $164.32 and the low was $158.89.",
+            "U.S. stock index performance intraday",
+            "Dow Jones Index: +1.47% S&P 500 Index: +1.48% NASDAQ Index: +1.72% Philadelphia Semiconductor Index: +0.15% T-Mobile US Inc (TMUS-US) historical price changes",
+            "1‑week: -4.56% 1‑month: -8.24% 3‑month: -7.44% 6‑month: -15.02% Year‑to‑date: -24.12%"
           ]
         },
         {
-          "news_id": "6698721",
-          "title": "價值股拚寫26年最大勝仗！AI時代哪些股票算便宜？標普要改算法了",
-          "title_en": "Value Stocks Aim for Their Biggest Victory in 26 Years! Which Stocks Are Cheap in the AI Era? S&P to Change Its Methodology",
-          "publish_at": 1797613203,
-          "url": "https://news.cnyes.com/news/id/6698721",
+          "news_id": "6698929",
+          "title": "鉅亨速報 - Factset 最新調查：BBB Foods, Inc. Class A(TBBB-US)EPS預估上修至-0.33元，預估目標價為72.66元",
+          "title_en": "Juheng Flash – FactSet Latest Survey: BBB Foods, Inc. Class A (TBBB-US) EPS Forecast Revised Up to -0.33, Target Price Estimated at 72.66",
+          "publish_at": 1797624938,
+          "url": "https://news.cnyes.com/news/id/6698929",
           "paras": [
-            "《彭博》周五(18日)報導，羅素1000價值指數今年以來領先成長指數24個百分點，有望寫下2000年以來最大年度勝差。就在價值股難得大幅領先之際，標普道瓊指數公司將從下周一(21日)起調整選股標準，富時羅素也在研議修改規則。對持有價值型ETF的投資人來說，即使追蹤的指數名稱相同，未來買到的科技股也可能不同。",
-            "美光年中「換隊」 價值型基金先享漲幅、少挨跌勢\n\n今年6月的美光(MU-US)，就是指數如何影響報酬的例子。羅素每半年重新檢視成分股，當時半導體股漲勢來到高點，美光等晶片商因獲利預期大幅上修，從價值指數轉入成長指數。追蹤價值指數的基金因此參與了上半年的晶片股漲勢，也避開了下半年AI行情降溫後的大部分跌勢。能源與醫療保健股占比較高，也為價值指數的表現加分。",
-            "標普500價值指數今年同樣跑贏成長指數。貝萊德iShares資深產品策略師Jamie Forbes指出，即使同樣投資科技股，持有哪些公司也會拉開報酬差距。價值股陣營從表現較強的美光獲益較多，成長股陣營則持有較多走勢疲弱的輝達(NVDA-US)等大型科技股。",
-            "研發支出有望加分 砸錢蓋資料中心卻可能扣分\n\n標普修改算法，要解決的是傳統估值指標的盲點。企業花錢蓋廠、買設備，通常能把支出列為資產；投入研發，卻多半得列為當期費用。因此，兩家公司即使投入同樣多的資金，靠專利、技術賺錢的那一家，帳面資產可能少得多。若拿帳面價值衡量股價是否便宜，它就容易顯得昂貴。",
-            "標普新規將無形資產、預估獲利與自由現金流納入計算。前兩項可能讓研發投入大、獲利成長快的AI公司更有機會被選為價值股，自由現金流卻可能帶來反效果。以Google母公司Alphabet(GOOGL-US)這類大舉興建資料中心的業者為例，資本支出愈高，剩下的現金就愈少，按新標準衡量，估值未必更有吸引力。標普尚未公布新制將如何改變個股或產業權重。",
-            "富時羅素研議調整的則是另一條規則。目前指數重編時，成長與價值兩類各占整體基準指數市值的一半。當少數科技巨頭占去成長指數的大半空間，其他具成長特質的企業就更容易被歸入價值指數。羅素考慮把限制放寬，讓任一類的市值占比最高可達60%，意見徵詢將於下周二(22日)截止。",
-            "依富時羅素試算，若先前已採用擬議新規，成長股家數會增加，價值股家數則會減少，羅素1000價值指數對微軟(MSFT-US)、Meta(META-US)等科技巨頭的曝險也會降低。換句話說，標普的新算法可能替部分AI公司打開價值指數的大門，羅素的提案卻可能讓價值型基金少持有一些大型科技股。"
-          ],
-          "paras_en": [
-            "Bloomberg reported on Friday (the 18th) that the Russell 1000 Value Index has outperformed the Growth Index by 24 percentage points so far this year, poised to record the largest annual spread since 2000. As value stocks enjoy a rare strong lead, S&P Dow Jones Indices will adjust its stock‑selection criteria starting Monday (the 21st), and FTSE Russell is also considering rule changes. For investors holding value‑style ETFs, even if the index name remains the same, the tech stocks they buy in the future may differ.",
-            "Micron’s mid‑year “team change” illustrates how index composition affects returns. In June, Russell re‑examines constituents semi‑annually; at that time semiconductor stocks were at a peak, and chip makers like Micron (MU‑US) saw profit forecasts sharply revised upward, moving from the value index to the growth index. Funds tracking the value index therefore participated in the chip rally in the first half of the year and avoided most of the decline that followed the AI hype cooling in the second half. A higher weighting of energy and healthcare stocks also boosted the value index’s performance.",
-            "The S&P 500 Value Index has also outperformed the Growth Index this year. BlackRock iShares senior product strategist Jamie Forbes noted that even when both styles invest in tech, the specific companies held create a return gap. The value‑style camp benefited more from strong performers like Micron, while the growth camp held a larger share of lagging large‑cap tech names such as Nvidia (NVDA‑US).",
-            "R&D spending could become a plus, while heavy spending on data‑center construction might be a minus. The S&P methodology change aims to address blind spots in traditional valuation metrics. Companies that spend money building factories or buying equipment can usually capitalize those expenditures as assets; R&D costs, however, are typically expensed immediately. Thus two firms investing the same amount of capital may have very different balance‑sheet asset levels, and measuring price against book value can make the R&D‑heavy firm appear overvalued.",
-            "The new S&P rules will incorporate intangible assets, earnings estimates and free cash flow into the valuation model. The first two factors could give AI companies with large R&D outlays and fast earnings growth a better chance of being classified as value stocks, while free cash flow could work against them. For example, Alphabet (GOOGL‑US), which is building massive data centers, sees capital expenditures rise and cash on hand fall; under the new standards its valuation may not look more attractive. S&P has not yet disclosed how the changes will affect individual stocks or sector weights.",
-            "FTSE Russell’s proposed adjustment concerns a different rule. Currently, when the index is rebalanced, growth and value each occupy half of the total market‑cap weight of the benchmark. When a few tech giants dominate the growth side, other growth‑oriented companies are more likely to be classified as value. Russell is considering loosening the restriction, allowing either side to account for up to 60% of market‑cap, with comments due by Tuesday (the 22nd).",
-            "According to FTSE Russell’s calculations, if the proposed rule had already been applied, the number of growth stocks would rise and the number of value stocks would fall, reducing the Russell 1000 Value Index’s exposure to tech giants such as Microsoft (MSFT‑US) and Meta (META‑US). In other words, S&P’s new methodology could open the value index to some AI companies, while Russell’s proposal might cause value‑style funds to hold fewer large‑cap tech stocks."
-          ]
-        },
-        {
-          "news_id": "6698860",
-          "title": "盤中速報 - CDW Corp(CDW-US)大漲5.06%，報189.42美元",
-          "title_en": "Intraday Update - CDW Corp (CDW-US) jumps 5.06% to $189.42",
-          "publish_at": 1797611980,
-          "url": "https://news.cnyes.com/news/id/6698860",
-          "paras": [
-            "CDW Corp(CDW-US)截至台北時間19日00:24股價上漲9.12美元，報189.42美元，漲幅5.06%，成交量307,148（股），盤中最高價189.42美元、最低價179.22美元。",
-            "美股指數盤中表現",
-            "道瓊指數：+1.58%S&P 500指數：+1.35%NASDAQ指數：+1.2%費城半導體指數：-1.44%CDW Corp(CDW-US)歷史漲跌幅",
-            "近 1 週：+1.29%    近 1 月：+6.59%    近 3 月：+16.49%    近 6 月：+37.18%    今年以來：+27.61%"
-          ],
-          "paras_en": [
-            "CDW Corp (CDW-US) was up $9.12 as of 00:24 Taipei time on the 19th, trading at $189.42, a 5.06% increase, with a volume of 307,148 shares. The intraday high was $189.42 and the low was $179.22.",
-            "U.S. equity indices intraday performance",
-            "Dow Jones Industrial Average: +1.58% S&P 500 Index: +1.35% NASDAQ Index: +1.2% Philadelphia Semiconductor Index: -1.44% CDW Corp (CDW-US) historical price changes",
-            "1‑week: +1.29% 1‑month: +6.59% 3‑month: +16.49% 6‑month: +37.18% Year‑to‑date: +27.61%"
-          ]
-        },
-        {
-          "news_id": "6698631",
-          "title": "民調領先范斯仍猶豫！《彭博》：盧比歐傾向不選2028美國總統",
-          "title_en": "Poll Lead for Vance Still Hesitant! Bloomberg: Rubio Leans Toward Skipping 2028 U.S. Presidential Race",
-          "publish_at": 1797611801,
-          "url": "https://news.cnyes.com/news/id/6698631",
-          "paras": [
-            "據《彭博》引述知情人士報導，儘管金主力勸參選，最新民調也顯示他具競爭力，美國國務卿盧比歐 (Marco Rubio) 目前傾向不參加 2028 年總統大選。川普政府聲望低迷、2032 年的政治環境可能更有利，以及他與副總統范斯 (JD Vance) 的友誼，都是他考量的因素。",
-            "知情人士指出，盧比歐與幕僚仍在評估是否參選，尚未做出最終決定，若川普出面勸進，他的想法可能改變。現年 55 歲、同時兼任國家安全顧問的盧比歐並不急於一時，先到民間企業待一段時間，既能有可觀收入，也有助與川普部分不受歡迎的政策保持距離。",
-            "親以色列金主力勸參選\n\n知情人士透露，親以色列的金主也在敦促盧比歐參選，因為他們認為范斯對以色列的支持不夠。城堡投資 (Citadel) 執行長格里芬 (Ken Griffin) 曾在 2024 年選舉週期捐款超過 1 億美元，今年夏天也表態，相較於范斯，他會支持盧比歐。",
-            "民調方面，艾默生學院 (Emerson College) 11 月民調顯示，在共和黨提名人選上，36% 受訪者支持盧比歐，范斯為 20%，佛州州長德桑提斯 (Ron DeSantis) 與川普各為 7%。一年前同一機構的民調中，盧比歐的支持度僅 6%，范斯則高達 54%。NBC 新聞與 Decision Desk 的最新民調則顯示，盧比歐與范斯在共和黨內的支持度大致不相上下。",
-            "國務院：純屬毫無根據的臆測\n\n國務院發言人 Edgar Vasquez 回應表示，盧比歐「專注於做好他的工作，任何相反的報導都是毫無根據的臆測」。",
-            "盧比歐上周在年終記者會被問到是否參選 2028 年大選時說：「我非常熱愛我的兩份工作，我樂在其中，這讓我的公職生涯有了目標。除此之外，我沒有任何其他計畫。」",
-            "盧比歐 2016 年曾與川普角逐共和黨提名。他與范斯是參議院時期的老友，也不太願意挑戰范斯，以免陷入激烈初選，傷及日後的參選機會。范斯被普遍預期將投入 2028 年大選。",
-            "川普低支持率考驗共和黨選情\n\n盧比歐的盤算凸顯共和黨人未來幾個月面臨的難題：既要追求政治抱負，又得與川普保持距離。上月期中選舉，選民以歷史性大敗表達對共和黨的不滿，民主黨同時拿下參眾兩院。曾經參選總統的副總統與內閣官員，向來難以說服選民相信他們會擺脫上司不受歡迎的政策。",
-            "盧比歐與范斯近期的舉動，都引發外界猜測兩人至少在為參選做準備。范斯先後在阿拉巴馬州與佛州發表演說，主打他認為共和黨未來勝選所需的經濟民粹主張；盧比歐則在 X 上發布一段更像競選廣告、針對國內選民的影片。其他可能角逐共和黨提名的人選，還包括德州參議員克魯茲 (Ted Cruz) 與密蘇里州參議員霍利 (Josh Hawley)。",
-            "共和黨策略專家麥登 (Kevin Madden) 表示，盧比歐「無論演說還是競選，都是一個世代才出一位的人才」，但「與政府的關係愈密切，難度就愈高」。他也提醒，不參選的風險之一是「其他人可能填補共和黨的權力真空」。"
-          ],
-          "paras_en": [
-            "According to Bloomberg, citing informed sources, even though major donors are urging him to run and the latest polls show he is competitive, U.S. Secretary of State Marco Rubio is currently leaning toward not entering the 2028 presidential race. The low popularity of the Trump administration, a potentially more favorable political environment in 2032, and his friendship with Vice President JD Vance are among the factors he is weighing.",
-            "Sources say Rubio and his staff are still evaluating a run and have not made a final decision; his stance could change if Trump personally persuades him. The 55‑year‑old, who also serves as national security adviser, is not in a hurry and plans to spend some time in the private sector, which would provide a sizable income and allow him to distance himself from some of Trump’s unpopular policies.",
-            "Pro‑Israel donors are also urging Rubio to run, arguing that Vance is not supportive enough of Israel. Citadel CEO Ken Griffin, who donated over $100 million during the 2024 election cycle, said this summer that he would back Rubio rather than Vance.",
-            "An Emerson College poll from November shows Rubio leading the Republican field with 36% support, Vance at 20%, Florida Governor Ron DeSantis and Trump each at 7%. A year earlier the same poll had Rubio at only 6% and Vance at 54%. NBC News and Decision Desk’s latest poll finds Rubio and Vance roughly tied among GOP voters.",
-            "State Department spokesperson Edgar Vasquez responded that Rubio “is focused on doing his job, and any contrary reporting is pure speculation with no basis.”",
-            "When asked at last week’s year‑end press conference whether he would run in 2028, Rubio said, “I love my two jobs very much, I enjoy them, and they give my public‑service career purpose. Beyond that, I have no other plans.”",
-            "Rubio ran against Trump for the GOP nomination in 2016. He and Vance are longtime Senate friends and are reluctant to challenge Vance, fearing a bruising primary that could hurt future prospects. Vance is widely expected to enter the 2028 race.",
-            "Rubio’s calculations highlight the dilemma GOP leaders face in the coming months: pursuing political ambition while keeping distance from Trump. In last month’s midterms, voters delivered a historic defeat to the GOP, handing both chambers to Democrats. Former presidential candidates who have served as vice president or cabinet members have historically struggled to convince voters they can break away from an unpopular boss’s policies.",
-            "Both Rubio and Vance’s recent moves have sparked speculation that they are at least preparing for a run. Vance has delivered speeches in Alabama and Florida touting the economic populism he says the GOP needs to win, while Rubio posted a campaign‑style video on X aimed at domestic voters. Other potential GOP contenders include Texas Senator Ted Cruz and Missouri Senator Josh Hawley.",
-            "Republican strategy expert Kevin Madden said Rubio “is a once‑in‑a‑generation talent, whether speaking or campaigning,” but added that “the closer you are to government, the harder it gets.” He warned that one risk of not running is that “others may fill the power vacuum in the GOP.”"
-          ]
-        },
-        {
-          "news_id": "6698859",
-          "title": "盤中速報 - 思科系統(CSCO-US)大漲5.01%，報131.49美元",
-          "title_en": "Intraday Update - Cisco Systems (CSCO-US) jumps 5.01% to $131.49",
-          "publish_at": 1797611781,
-          "url": "https://news.cnyes.com/news/id/6698859",
-          "paras": [
-            "思科系統(CSCO-US)截至台北時間19日00:21股價上漲6.27美元，報131.49美元，漲幅5.01%，成交量11,493,536（股），盤中最高價131.49美元、最低價125.68美元。",
-            "美股指數盤中表現",
-            "道瓊指數：+1.54%S&P 500指數：+1.32%NASDAQ指數：+1.14%費城半導體指數：-1.54%思科系統(CSCO-US)歷史漲跌幅",
-            "近 1 週：+3.51%    近 1 月：+26.33%    近 3 月：+8.99%    近 6 月：+2.4%    今年以來：+55.98%"
-          ],
-          "paras_en": [
-            "Cisco Systems (CSCO-US) as of Taipei time on the 19th at 00:21 was up $6.27 to $131.49, a gain of 5.01%, with a volume of 11,493,536 shares; the intraday high was $131.49 and the low $125.68.",
-            "US stock index performance intraday.",
-            "Dow Jones Index: +1.54% S&P 500 Index: +1.32% NASDAQ Index: +1.14% Philadelphia Semiconductor Index: -1.54% Cisco Systems (CSCO-US) historical price changes",
-            "1‑week: +3.51% 1‑month: +26.33% 3‑month: +8.99% 6‑month: +2.4% Year-to-date: +55.98%"
-          ]
-        },
-        {
-          "news_id": "6698848",
-          "title": "鉅亨速報 - Factset 最新調查：美光科技MU-US的目標價調降至1300元，幅度約13.33%",
-          "title_en": "Juheng Flash – FactSet latest survey: Micron Technology (MU‑US) target price cut to 1300 TWD, about 13.33%",
-          "publish_at": 1797610531,
-          "url": "https://news.cnyes.com/news/id/6698848",
-          "paras": [
-            "根據FactSet最新調查，共47位分析師，對美光科技(MU-US)提出目標價估值：中位數由1500元下修至1300元，調降幅度13.33%。其中最高估值3000元，最低估值760元。",
-            "綜合評級 - 共有55位分析師給予美光科技評價：積極樂觀50位、保持中立5位、保守悲觀0位。",
-            "美光科技今(19日)收盤價為776.6元。近5日股價上漲13.33%，標普指數上漲2.13%股價漲幅表現優於大盤。",
+            "根據FactSet最新調查，共11位分析師，對BBB Foods, Inc. Class A(TBBB-US)做出2026年EPS預估：中位數由-0.37元上修至-0.33元，其中最高估值-0.22元，最低估值-0.54元，預估目標價為72.66元。",
+            "※本篇提及EPS與營收的單位均為「美元」",
+            "市場預估EPS",
+            "市場預估營收",
+            "歷史獲利表現",
+            "詳細資訊請看美股內頁：",
+            "BBB Foods, Inc. Class A(TBBB-US)",
             "資料來源：Factset，數據僅供參考，不作為投資建議。"
           ],
           "paras_en": [
-            "According to FactSet’s latest survey, 47 analysts provided target‑price estimates for Micron Technology (MU‑US): the median was revised down from 1500 TWD to 1300 TWD, a decrease of 13.33%. The highest estimate is 3000 TWD and the lowest is 760 TWD.",
-            "Composite rating – a total of 55 analysts rated Micron: 50 bullish, 5 neutral, 0 bearish.",
-            "Micron closed today (the 19th) at 776.6 TWD. Over the past five days the stock rose 13.33%, while the S&P index rose 2.13%, so the stock outperformed the market.",
-            "Source: FactSet, data for reference only and not investment advice."
+            "According to FactSet’s latest survey, 11 analysts provided 2026 EPS estimates for BBB Foods, Inc. Class A (TBBB-US): the median was revised up from -0.37 to -0.33, with the highest estimate at -0.22 and the lowest at -0.54, and the target price is estimated at 72.66.",
+            "Note: The EPS and revenue figures in this article are expressed in US dollars.",
+            "Market EPS estimates",
+            "Market revenue estimates",
+            "Historical profit performance",
+            "For detailed information, see the US equities page:",
+            "BBB Foods, Inc. Class A (TBBB-US)",
+            "Source: FactSet, data for reference only, not investment advice."
           ]
         },
         {
-          "news_id": "6698845",
-          "title": "盤中速報 - 埃森哲(ACN-US)大漲5%，報224.68美元",
-          "title_en": "In‑Market Update – Accenture (ACN‑US) Surges 5% to $224.68",
-          "publish_at": 1797609976,
-          "url": "https://news.cnyes.com/news/id/6698845",
+          "news_id": "6698928",
+          "title": "鉅亨速報 - Factset 最新調查：BBB Foods, Inc. Class ATBBB-US的目標價調升至72.66元，幅度約4.1%",
+          "title_en": "Juheng Flash - FactSet latest survey: target price for BBB Foods, Inc. Class A (TBBB-US) raised to 72.66, about 4.1%",
+          "publish_at": 1797624929,
+          "url": "https://news.cnyes.com/news/id/6698928",
           "paras": [
-            "埃森哲(ACN-US)截至台北時間18日23:51股價上漲10.7美元，報224.68美元，漲幅5%，成交量1,827,707（股），盤中最高價224.70美元、最低價216.27美元。",
-            "美股指數盤中表現",
-            "道瓊指數：+1.25%S&P 500指數：+1%NASDAQ指數：+1.01%費城半導體指數：-1.49%埃森哲(ACN-US)歷史漲跌幅",
-            "近 1 週：-7.98%    近 1 月：-7.68%    近 3 月：+16.09%    近 6 月：+40.65%    今年以來：-17.67%"
+            "根據FactSet最新調查，共14位分析師，對BBB Foods, Inc. Class A(TBBB-US)提出目標價估值：中位數由69.8元上修至72.66元，調升幅度4.1%。其中最高估值90.94元，最低估值45.99元。",
+            "綜合評級 - 共有15位分析師給予BBB Foods, Inc. Class A評價：積極樂觀12位、保持中立3位、保守悲觀0位。",
+            "BBB Foods, Inc. Class A今(19日)收盤價為66.06元。近5日股價下跌4.1%，標普指數上漲2.13%短期股價無明顯表現。",
+            "資料來源：Factset，數據僅供參考，不作為投資建議。"
           ],
           "paras_en": [
-            "Accenture (ACN‑US) was trading at $224.68 as of 23:51 Taipei time on the 18th, up $10.70 or 5% from the previous close, with a volume of 1,827,707 shares. The intraday high was $224.70 and the low was $216.27.",
-            "U.S. equity indices in session",
-            "Dow Jones: +1.25% | S&P 500: +1% | NASDAQ: +1.01% | Philadelphia Semiconductor: -1.49% | Accenture (ACN‑US) historical performance",
-            "Over the past week: -7.98% | Past month: -7.68% | Past quarter: +16.09% | Past six months: +40.65% | Year‑to‑date: -17.67%"
+            "According to FactSet's latest survey, 14 analysts provided target price estimates for BBB Foods, Inc. Class A (TBBB-US): the median was revised up from 69.8 to 72.66, an increase of 4.1%. The highest estimate is 90.94, the lowest 45.99.",
+            "Consensus rating – 15 analysts rated BBB Foods, Inc. Class A: 12 were bullish, 3 neutral, 0 bearish.",
+            "BBB Foods, Inc. Class A closed at 66.06 today (19th). Over the past 5 days the stock fell 4.1%, while the S&P index rose 2.13%; short‑term price shows no clear trend.",
+            "Source: FactSet, data for reference only, not investment advice."
           ]
         },
         {
-          "news_id": "6698714",
-          "title": "AI需求先到、供給還沒跟上！紐約Fed總裁威廉斯估利率還得升",
-          "title_en": "AI demand arrives first, supply hasn't caught up! New York Fed President Williams says rates still need to rise",
-          "publish_at": 1797609604,
-          "url": "https://news.cnyes.com/news/id/6698714",
+          "news_id": "6698917",
+          "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
+          "title_en": "US Export Control Blacklist Surprises with Accton Technology Corporation Name! Hua Yun Listed, Accton Approved 454 Million NTD Warehouse Lease",
+          "publish_at": 1797624174,
+          "url": "https://news.cnyes.com/news/id/6698917",
           "paras": [
-            "紐約聯準銀行總裁威廉斯(John Williams)周五(18日)表示，大型科技業者明年的人工智慧(AI)投資計畫大致敲定，這波支出已經推升需求，供給卻需要時間才能跟上。面對眼前的通膨壓力，他認為，聯準會(Fed)可能還得進一步升息，才能讓美國經濟維持供需平衡。",
-            "威廉斯接受《CNBC》專訪時指出，儘管投資人近來重新評估AI建設熱潮能否延續，引發金融市場震盪，但從大型科技公司及其他主要業者的計畫來看，明年的龐大支出多已敲定。他說：「我們正經歷一波需求激增，這正在推升通膨。」就中短期而言，貨幣政策需要再緊縮一些。",
-            "拉長時間來看，威廉斯預期，AI投資將持續帶動生產力成長，也可能推高中性利率，也就是既不刺激、也不抑制經濟的利率水準。這意味著，即使日後AI帶來的生產力效益逐漸顯現，美國經濟維持平衡所需的利率，仍可能比過去更高。",
-            "Fed上周一致決議升息1碼，為今年第二度升息。美國通膨高於Fed的2%目標已近六年。物價漲勢一度從2022年的疫後高峰回落，但近兩年來，關稅、伊朗戰爭後的能源價格上漲，加上AI投資熱潮，又讓通膨壓力升溫。",
-            "威廉斯也回應了近期浮上檯面的退休時間爭議。他表示，自己2018年6月接掌紐約聯準銀行時，理解的任期是十年，因此預期會做到2028年6月。",
-            "不過，Fed官員仍在討論，依內部規定，威廉斯是否應在2027年6月年滿65歲時卸任，或可留任至十年期滿。若他明年便退休，Fed主席華許(Kevin Warsh)將提早一年有機會影響紐約聯準銀行繼任總裁的人選。"
+            "美國商務部工業暨安全局(BIS)周五(18日)宣布擴大出口管制實體清單(Entity List)，新增47個列管實體，其中包括台灣華運國際物流股份有限公司。值得注意的是，美方將與網通大廠智邦(2345-TW)英文公司名稱完全相同的「Accton Technology Corporation」列為華運的別名之一。根據智邦去年公告，該公司董事會曾通過向華運承租倉庫的計畫，預計交易金額約新台幣4.54億元。",
+            "根據美國《聯邦公報》預先公開的文件，新措施已於12月18日生效，預計12月22日正式刊登，涵蓋台灣、中國、日本、南韓、新加坡、馬來西亞及印尼等12個國家及地區，其中台灣共有12個實體及個人遭新增列管。",
+            "華運遭美列管 別名驚見智邦英文名稱\n\nBIS指出，包括華運在內的10個台灣實體及個人，涉及將用於開發尖端超級智慧(SI)技術的先進半導體及伺服器轉移至未經授權的終端使用者，美方認定這類活動有違美國國家安全及外交政策利益。",
+            "根據文件第23頁，華運國際物流(Fortune Global Logistics Co.)共有4個列管別名，其中包括「Accton Technology Corporation」，與智邦的英文公司名稱完全一致。",
+            "美方同時列出華運在桃園、新北及台北的7處地址，並規定所有受美國《出口管理條例》(EAR)管轄的品項均適用許可要求，相關許可申請原則上將遭拒絕。",
+            "根據公開公司登記資料，華運國際物流成立於2009年3月，實收資本額為新台幣1,000萬元，主要從事航空貨運承攬及報關服務，登記地址與美方文件所列其中一處地址相符。",
+            "智邦去年拍板4.54億元倉庫租賃案",
+            "值得注意的是，智邦曾於2025年12月18日在公開資訊觀測站發布重大訊息，宣布董事會通過桃園遠雄自貿港倉庫租賃案，交易相對人正是華運國際物流。",
+            "根據當時公告，智邦預計承租位於桃園市大園區航翔路85號、面積約4,738.93坪的倉庫，預計交易總金額約新台幣4.54億元(含稅)，租期自2026年1月1日至2031年1月31日。",
+            "智邦當時表示，這項交易是為了因應營運規劃，並在公告中明確將華運國際物流列為非關係人。",
+            "不過，美方文件並未具體說明為何將智邦英文公司名稱列為華運的別名，現有資料也不足以認定智邦本身遭到美國列管，或涉及美方所指的半導體及伺服器轉移活動。此次出口管制措施是否影響雙方租賃安排及智邦營運，仍有待相關企業及美方進一步說明。"
           ],
           "paras_en": [
-            "New York Federal Reserve Bank President John Williams said on Friday (the 18th) that large technology firms have largely finalized their artificial intelligence (AI) investment plans for next year, and this wave of spending has already boosted demand while supply will take time to catch up. Facing the current inflation pressure, he believes the Fed may still need to raise interest rates further to keep the U.S. economy in supply‑demand balance.",
-            "In an interview with CNBC, Williams noted that although investors have recently been reassessing whether the AI construction boom can be sustained, causing market turbulence, the massive expenditures planned by major tech companies and other key players for next year are already largely set. He said, \"We are experiencing a surge in demand, which is pushing inflation higher.\" In the near to medium term, monetary policy needs to tighten a bit more.",
-            "Looking further ahead, Williams expects AI investment to continue driving productivity growth and could raise the neutral interest rate—the level that neither stimulates nor restrains the economy. This means that even as the productivity gains from AI gradually materialize, the rate needed to keep the U.S. economy balanced may be higher than in the past.",
-            "The Fed voted unanimously last week to raise rates by one basis point, marking the second hike of the year. U.S. inflation has been above the Fed’s 2% target for almost six years. Price increases fell from the post‑pandemic peak of 2022 but have risen again in the past two years due to tariffs, higher energy prices after the Iran war, and the AI investment boom, reigniting inflationary pressure.",
-            "Williams also addressed the recent debate over his retirement timing. He said that when he took over the New York Fed in June 2018, he understood his term to be ten years, so he expects to serve until June 2028.",
-            "However, Fed officials are still discussing whether, under internal rules, Williams should step down when he turns 65 in June 2027 or remain until the ten‑year term ends. If he retires next year, Fed Chair Kevin Warsh would have an opportunity a year early to influence the selection of the next president of the New York Federal Reserve Bank."
+            "The U.S. Department of Commerce's Bureau of Industry and Security (BIS) announced on Friday (18th) that it is expanding its Entity List, adding 47 new entities, including Taiwan's Hua Yun International Logistics Co., Ltd. Notably, the U.S. has listed \"Accton Technology Corporation\"—the exact English name of the Taiwanese networking giant Accton (2345‑TW)—as one of Hua Yun’s aliases. According to Accton’s announcement last year, its board approved a plan to lease a warehouse from Hua Yun, with a projected transaction value of about NT$454 million.",
+            "According to a pre‑publication in the U.S. Federal Register, the new measure took effect on December 18 and is expected to be officially published on December 22. It covers 12 countries and regions, including Taiwan, China, Japan, South Korea, Singapore, Malaysia, and Indonesia, with 12 Taiwanese entities and individuals added to the list.",
+            "Hua Yun is listed by the U.S. and its alias is Accton’s English name.",
+            "BIS notes that the 10 Taiwanese entities and individuals, including Hua Yun, are involved in transferring advanced semiconductor and server technology used for developing cutting‑edge super‑intelligent (SI) technology to unauthorized end users, which the U.S. deems contrary to national security and foreign policy interests.",
+            "Page 23 of the document shows that Hua Yun International Logistics (Fortune Global Logistics Co.) has four listed aliases, one of which is \"Accton Technology Corporation,\" identical to Accton's English name.",
+            "The U.S. also lists seven addresses for Hua Yun in Taoyuan, New Taipei, and Taipei, and requires that all items subject to the U.S. Export Administration Regulations (EAR) be licensed, with licenses likely to be denied.",
+            "Public company registration data shows that Hua Yun International Logistics was founded in March 2009, has an authorized capital of NT$10 million, and primarily engages in air freight contracting and customs brokerage, with a registered address matching one of the U.S. listed locations.",
+            "Accton approved a 454 million NTD warehouse lease last year.",
+            "On December 18, 2025, Accton released a major announcement on the Open Information Observation Platform, stating that its board approved a lease of a warehouse at 85 Hangxiang Road, Dayuan District, Taoyuan City, with an area of about 4,738.93 ping, to Hua Yun International Logistics.",
+            "The announcement said the total transaction amount would be about NT$454 million (tax included), with a lease term from January 1, 2026 to January 31, 2031.",
+            "Accton stated that the transaction was to meet operational planning needs and explicitly listed Hua Yun International Logistics as a non‑affiliated party. However, the U.S. documents do not explain why Accton’s English name was listed as an alias of Hua Yun, and there is insufficient evidence to determine whether Accton itself is listed or involved in the semiconductor and server transfer activities cited by the U.S. Whether the export control measures will affect the lease arrangement or Accton's operations remains to be clarified by the companies and the U.S. authorities."
+          ]
+        },
+        {
+          "news_id": "6698921",
+          "title": "美光財報後一度崩跌近10% 為何反而是AI產業好兆頭？",
+          "title_en": "Why Micron's Stock Plummeted Nearly 10% After Its Earnings Yet Signals a Positive Outlook for the AI Industry",
+          "publish_at": 1797624023,
+          "url": "https://news.cnyes.com/news/id/6698921",
+          "paras": [
+            "儘管美光 (MU-US) 繳出創紀錄財報並宣布大規模股票回購計畫，股價週五 (18 日) 早盤仍暴跌近 10%。分析師指出，記憶體產業成長動能與毛利率見頂的疑慮升溫，但美光同步上修未來兩年資料中心記憶體需求預測，為人工智慧 (AI) 類股反彈行情提供支撐。",
+            "《巴隆周刊》(Barron's) 報導，投資電子報《Innovation Investor》分析師 Luke Lango 週五在報告中指出：「單看帳面數字，這又是一份極為亮眼的財報。」",
+            "截至 12 月 3 日止的 2027 會計年度第一季，美光營收年增 366% 至創紀錄的 636 億美元，每股盈餘年增 737% 至 39.93 美元，毛利率更高達 87%。",
+            "然而，美光 (MU-US) 週五早盤一度重挫 9.9%，恐創 11 月 24 日暴跌 11% 以來最大單日跌幅。其他記憶體類股也難逃賣壓，SanDisk (SNDK-US) 重挫近 10%，SK 海力士 (000660-KR) 下跌 6.5%。",
+            "營收季增率從 74% 降至 7% 記憶體景氣循環疑慮升溫",
+            "Lango 指出，美光營收季增率從今年稍早的 74%，先後降至 31% 和 17%，最新財測更顯示，下季營收季增率可能僅剩 7%。",
+            "他表示：「毛利率也已連續三季徘徊在 87% 左右。換句話說，營收成長動能連續四季放緩，毛利率也停滯不前。」",
+            "市場近期持續質疑 AI 及相關基礎建設支出的可持續性，記憶體零組件也在其中。在此背景下，投資人對記憶體產業景氣循環反轉的跡象格外敏感。",
+            "Lango 表示：「成長率和毛利率見頂，而在記憶體產業，這兩者通常會早於需求見頂。記憶體股的走勢取決於成長動能的方向，而這個方向已經改變。」",
+            "「記憶體業者必須交出完美的季度財報，才能抵銷市場對景氣下行週期的擔憂，而這一季並不完美。」他補充，美光股價在可預見的未來可能持續承壓。",
+            "美光上修兩年需求預測 HBM 市場明年估增至 2,000 億美元",
+            "不過，美光最新財報也為整體 AI 產業釋出正面訊號。",
+            "美光上修 2027 年及 2028 年全球資料中心動態隨機存取記憶體 (DRAM) 需求預測，並透露，直到 2028 年，客戶需求仍將超過可供應的數量。",
+            "美光預估，明年全球高頻寬記憶體 (HBM) 市場規模將擴大至目前的三倍，達約 2,000 億美元，伺服器出貨量至 2027 年也可望維持接近兩成的成長率。",
+            "儘管美光示警出口管制及資料中心融資等不利因素，《巴隆》指出，整體 AI 基礎建設前景依然樂觀，若投資人情緒轉趨正面，利多效應可能進一步擴散至美股大盤。",
+            "Lango 表示：「這份財報完整呈現了 AI 產業正經歷的轉變：支出增速略有放緩，但並未崩跌，支撐基礎建設擴張的需求依然非常強勁。」",
+            "「即使記憶體股在此止步，這仍足以讓近期 AI 類股的反彈行情暫時延續下去。」"
+          ],
+          "paras_en": [
+            "Despite Micron (MU-US) delivering a record-breaking earnings report and announcing a massive share‑buyback program, its stock fell almost 10% in early trading on Friday the 18th. Analysts say concerns are rising that growth momentum and gross margins in the memory sector may have peaked, but Micron’s upward revision of data‑center memory demand forecasts for the next two years provides support for a rebound in AI‑related stocks.",
+            "Barron’s reported that Innovation Investor analyst Luke Lango noted on Friday in his report: “Looking at the numbers alone, this is another exceptionally impressive earnings release.”",
+            "For the first quarter of its fiscal 2027 year ending December 3, Micron’s revenue jumped 366% year‑over‑year to a record $63.6 billion, earnings per share surged 737% to $39.93, and gross margin reached an astonishing 87%.",
+            "Nevertheless, Micron (MU-US) briefly tumbled 9.9% in early Friday trading, threatening to mark its biggest single‑day drop since the 11% plunge on November 24. Other memory stocks weren’t spared either, with SanDisk (SNDK-US) sliding nearly 10% and SK Hynix (000660‑KR) down 6.5%.",
+            "Revenue quarter‑over‑quarter growth fell from 74% to 7%, stoking worries about the memory‑industry cycle.",
+            "Lango pointed out that Micron’s quarterly revenue growth fell from 74% earlier this year to 31% and then 17%, and the latest outlook suggests next quarter’s growth could be as low as 7%.",
+            "He added: “Gross margin has also hovered around 87% for three consecutive quarters. In other words, revenue growth momentum has slowed for four quarters in a row, and margins have stalled.”",
+            "Markets have recently been questioning the sustainability of AI‑related and infrastructure spending, and memory components are part of that scrutiny. In this context, investors are especially sensitive to any signs of a reversal in the memory‑industry cycle.",
+            "Lango said: “Growth rates and margins have peaked, and in the memory business those two metrics usually top out before demand does. The trajectory of memory stocks depends on the direction of growth momentum, and that direction has now changed.”",
+            "“Memory makers need to deliver flawless quarterly results to offset market worries about a down‑turn cycle, and this quarter was not flawless,” he added, noting that Micron’s share price could remain under pressure in the foreseeable future.",
+            "Micron raises two‑year demand forecast; HBM market projected to reach $200 billion next year",
+            "However, Micron’s latest earnings also send a positive signal to the broader AI sector.",
+            "Micron upgraded its 2027 and 2028 global data‑center DRAM demand forecasts and disclosed that customer demand will continue to outstrip supply through 2028.",
+            "Micron estimates the global high‑bandwidth memory (HBM) market will triple by next year to roughly $200 billion, and server shipments are expected to maintain close to a 20% annual growth rate through 2027.",
+            "Although Micron warned of headwinds such as export controls and data‑center financing, Barron’s said the overall AI infrastructure outlook remains upbeat, and if investor sentiment turns positive, the tailwinds could spread to the broader US equity market.",
+            "Lango said: “The report fully reflects the shift the AI industry is undergoing: spending growth has eased slightly but has not collapsed, and demand for infrastructure expansion remains very strong.”",
+            "“Even if memory stocks pause here, that alone is enough to keep the recent AI‑sector rebound alive for the time being.”"
+          ]
+        },
+        {
+          "news_id": "6698879",
+          "title": "Nike下半財年擬凍結招募 財務長估未來12個月營收減40億美元",
+          "title_en": "Nike Plans Hiring Freeze for Second Half of Fiscal Year, CFO Predicts $4 B Revenue Decline Over Next 12 Months",
+          "publish_at": 1797620407,
+          "url": "https://news.cnyes.com/news/id/6698879",
+          "paras": [
+            "《彭博》報導，Nike(NKE-US)計劃在明年5月底結束的2027會計年度下半年凍結招募，僅持續招聘關鍵職位，並將縮減差旅。財務長Dave Denton在財報公布後的全員會議上透露，預估公司未來12個月營收將減少40億美元。讓他擔心的是，運動用品市場仍在成長，Nike的市占率卻持續流失。",
+            "根據《彭博》取得的會議錄音，Denton周四告訴員工，競爭對手的生意將增加50億美元。他說：「市場正在擴大，他們正在搶走我們的市占，還拿到了更多生意。」他表示，Nike目前沒有哪一塊業務的規模和成長力道，足以抵銷其他部門的疲弱表現。",
+            "執行長Elliott Hill主導的轉型仍面臨阻力。Nike的運動休閒產品、中國市場與Jordan品牌業務持續低迷，涵蓋跑步、籃球等項目的專業運動業務，上季銷售也轉為小幅下滑。管理層上月已在投資人日表示，預計營收至少還會下滑兩年，之後才有望恢復與整體市場相當的成長步調。",
+            "《路透》報導，Nike高層在周四的財報電話會議上也指出，關稅與北美出貨延誤將為下半財年增添壓力。公司先前已宣布，計劃透過裁減人力與調整組織架構，在五年內節省25億美元。Nike第二季營收低於華爾街預期，股價周五盤中一度下跌6.1%。",
+            "Denton當天特地穿了一雙紅鞋出席員工會議。他解釋，選紅色是因為財報上「有太多紅色」，也告訴員工，希望有一天能換上綠鞋。他還補了一句：「我也有黃色的。」"
+          ],
+          "paras_en": [
+            "Bloomberg reports that Nike (NKE-US) plans to freeze hiring for the second half of its 2027 fiscal year, which ends at the end of May next year, limiting recruitment to only critical positions and cutting travel expenses. CFO Dave Denton disclosed at an all‑hands meeting after the earnings release that the company expects revenue to drop by $4 billion over the next twelve months. He expressed concern that, while the sports‑apparel market is still growing, Nike’s market share continues to erode.",
+            "According to a recording of the meeting obtained by Bloomberg, Denton told employees on Thursday that competitors’ business will increase by $5 billion. He said, “The market is expanding, they are taking our share and winning more business.” He added that no Nike segment currently has the scale or growth momentum to offset the weakness in other areas.",
+            "CEO Elliott Hill’s transformation effort still faces resistance. Nike’s athleisure line, its China market and the Jordan brand remain sluggish, and professional‑sports categories such as running and basketball also saw a slight sales decline last quarter. Management told investors last month that revenue is expected to keep falling for at least two more years before it can return to a growth rate comparable with the overall market.",
+            "Reuters reported that senior Nike executives also noted at Thursday’s earnings call that tariffs and North‑American shipping delays will add pressure in the second half of the fiscal year. The company previously announced a plan to cut $2.5 billion in costs over five years through workforce reductions and organizational restructuring. Nike’s second‑quarter revenue missed Wall Street expectations, and the stock fell as much as 6.1% intraday on Friday.",
+            "Denton wore a pair of red shoes to the employee meeting that day. He explained that he chose red because the earnings report was “full of red,” and told staff he hopes to one day switch to green shoes. He added, “I also have yellow ones.”"
+          ]
+        },
+        {
+          "news_id": "6698898",
+          "title": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列",
+          "title_en": "U.S. Export Blacklist Adds 47 Entities, Taiwan Accounts for 12; Listed Companies Include Dejin Technology and Ubitus Taiwan",
+          "publish_at": 1797620375,
+          "url": "https://news.cnyes.com/news/id/6698898",
+          "paras": [
+            "美國商務部工業與安全局 (BIS) 周五 (18 日) 將 47 個實體列入出口管制「實體清單」，其中台灣名下新增 10 家企業及 2 名個人，包括上櫃公司德晉科技 (3466-TW) 與優必達台灣。新加坡資料中心業者 Megaspeed 的印尼子公司也在這次名單上。新規同日生效。",
+            "台灣名下新增 12 筆 德晉、優必達台灣入列\n\nBIS 在公告中指出，德晉科技 (Skardin Industrial Corporation)、優必達台灣 (Ubitus Taiwan Limited)、台灣天虎國際物流 (Air Tiger Express Logistics (Taiwan) Co., Ltd.)、飛虎智能 (Flying Tiger Technology Co., Ltd.)、華運國際物流 (Fortune Global Logistics Co.)、長頴國際貿易 (Long Wins Ltd.)、商富 (Shang Fu Co., Ltd.) 及塞席爾商速朋科技 (Super Pendl Technology Co., Ltd.) 等 8 家企業，以及 2 名個人，因被美方認定涉及將可用於超級智慧 (SI) 研發的先進半導體及伺服器轉供未經授權的終端用戶而入列。優必達的日本公司 Ubitus KK 也同時被列入日本名下。",
+            "另外兩家為 Alprotek Technology Limited 與瑞仕通科技有限公司 (Redstone Auto Electrics Co., Ltd.)。BIS 認定，兩家公司有將先進運算品項轉供中國用於超級智慧研發的風險，並在最終用途查核中有拖延、規避或誤導行為，因此入列。向這 12 個實體供應受美國《出口管理條例》管制的品項，須取得許可，美方原則上不予核准。",
+            "Megaspeed 印尼子公司入列 新加坡母公司上月已列名\n\n這次新增名單涵蓋 12 個司法管轄區，另修訂 3 筆既有項目。最終規則已預先公開，預定於 12 月 22 日正式刊登。",
+            "BIS 認定，Megaspeed 印尼子公司有重大風險涉及將先進運算產品轉供美方關切的用途或用戶，包括向境外受關切用戶提供大量遠端算力。Megaspeed 的新加坡母公司已於 11 月列入實體清單。",
+            "名單公布前一天，美國商務部長盧特尼克 (Howard Lutnick) 才因輝達 (NVDA-US) 先進晶片流入中國一事在參院接受質詢。民主黨籍參議員范霍倫 (Chris Van Hollen) 當時指出，在這一批名單公布前，商務部今年僅新增 7 個實體，遠少於 2024 年的 494 個。"
+          ],
+          "paras_en": [
+            "On Friday (the 18th), the U.S. Department of Commerce’s Bureau of Industry and Security (BIS) added 47 entities to the export control \"Entity List,\" including ten Taiwanese companies and two individuals. Among the Taiwanese additions are the over‑the‑counter listed company Dejin Technology (3466‑TW) and Ubitus Taiwan. Singapore‑based data‑center operator Megaspeed’s Indonesian subsidiary also appears on the list. The new rules take effect the same day.",
+            "The BIS announcement lists eight Taiwanese firms—Dejin Technology (Skardin Industrial Corporation), Ubitus Taiwan (Ubitus Taiwan Limited), Air Tiger Express Logistics (Taiwan) Co., Ltd., Flying Tiger Technology Co., Ltd., Fortune Global Logistics Co., Hong Long International Trade Ltd., Shang Fu Co., Ltd., and Super Pendl Technology Co., Ltd.—as well as two individuals, citing their involvement in the unauthorised re‑export of advanced semiconductors and servers that could be used for super‑intelligence (SI) research. Ubitus’s Japanese parent, Ubitus KK, was also added under Japan’s jurisdiction.",
+            "The other two entities are Alprotek Technology Limited and Redstone Auto Electrics Co., Ltd. BIS determined that both companies pose a risk of supplying advanced computing items to China for super‑intelligence development and have engaged in delays, evasion or misleading behavior during end‑use verification, leading to their inclusion. Supplying any U.S. Export Administration Regulation‑controlled items to these 12 entities now requires a licence, which the United States will generally deny.",
+            "Megaspeed’s Indonesian subsidiary was added to the list, following the inclusion of its Singapore parent last month. The latest additions cover 12 jurisdictions and revise three existing entries. The final rule has been pre‑published and is slated for formal publication on December 22.",
+            "BIS concluded that Megaspeed’s Indonesian subsidiary presents a significant risk of diverting advanced computing products to uses or users of U.S. concern, including providing large volumes of remote computing power to overseas entities under scrutiny. The Singapore parent company was placed on the Entity List in November.",
+            "The day before the list was released, U.S. Commerce Secretary Howard Lutnick was questioned in the Senate about Nvidia (NVDA‑US) advanced chips flowing into China. Democratic Senator Chris Van Hollen noted that, prior to this batch, the Commerce Department had added only seven entities this year—far fewer than the 494 added in 2024."
           ]
         }
       ]
