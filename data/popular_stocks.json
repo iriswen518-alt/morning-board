@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:01:37+08:00",
+  "generated_at": "2026-12-19T22:11:41+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -17,20 +17,6 @@
       "error": null
     },
     {
-      "symbol": "ANT",
-      "name_zh": "Anthropic, PBC",
-      "kind": "US",
-      "price": 155.07,
-      "change_pct": 12.78,
-      "mtd_pct": 45.67,
-      "ytd_pct": null,
-      "market_date": "2026-12-18",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ANT.US",
-      "error": null
-    },
-    {
       "symbol": "RGTI",
       "name_zh": "Rigetti Computing",
       "kind": "US",
@@ -42,6 +28,20 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=RGTI.US",
+      "error": null
+    },
+    {
+      "symbol": "ANT",
+      "name_zh": "Anthropic, PBC",
+      "kind": "US",
+      "price": 155.07,
+      "change_pct": 12.78,
+      "mtd_pct": 45.67,
+      "ytd_pct": null,
+      "market_date": "2026-12-18",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ANT.US",
       "error": null
     },
     {
@@ -59,20 +59,6 @@
       "error": null
     },
     {
-      "symbol": "QNT",
-      "name_zh": "Quantinuum",
-      "kind": "US",
-      "price": 67.7,
-      "change_pct": 16.24,
-      "mtd_pct": 83.22,
-      "ytd_pct": null,
-      "market_date": "2026-12-18",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=QNT.US",
-      "error": null
-    },
-    {
       "symbol": "VZ",
       "name_zh": "威訊",
       "kind": "US",
@@ -87,31 +73,31 @@
       "error": null
     },
     {
-      "symbol": "VTI",
-      "name_zh": "Vanguard Morningstar Total Stoc",
+      "symbol": "QNT",
+      "name_zh": "Quantinuum",
       "kind": "US",
-      "price": 359.8,
-      "change_pct": 1.44,
-      "mtd_pct": -0.35,
-      "ytd_pct": 7.32,
+      "price": 67.7,
+      "change_pct": 16.24,
+      "mtd_pct": 83.22,
+      "ytd_pct": null,
       "market_date": "2026-12-18",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=VTI.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=QNT.US",
       "error": null
     },
     {
-      "symbol": "RTX",
-      "name_zh": "雷神",
+      "symbol": "QBTS",
+      "name_zh": "D-Wave Quantum",
       "kind": "US",
-      "price": 201.7,
-      "change_pct": 2.6,
-      "mtd_pct": 1.35,
-      "ytd_pct": 9.98,
+      "price": 10.42,
+      "change_pct": 11.8,
+      "mtd_pct": 28.33,
+      "ytd_pct": -60.15,
       "market_date": "2026-12-18",
-      "per": 32.2803,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=RTX.US",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=QBTS.US",
       "error": null
     },
     {
@@ -168,6 +154,20 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DIA.US",
+      "error": null
+    },
+    {
+      "symbol": "VTI",
+      "name_zh": "Vanguard 全美股 ETF",
+      "kind": "US",
+      "price": 359.8,
+      "change_pct": 1.44,
+      "mtd_pct": -0.35,
+      "ytd_pct": 7.32,
+      "market_date": "2026-12-18",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=VTI.US",
       "error": null
     },
     {
