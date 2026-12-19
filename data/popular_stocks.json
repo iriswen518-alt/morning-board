@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-19T20:10:51+08:00",
+  "generated_at": "2026-12-19T21:18:43+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
+    {
+      "symbol": "BB",
+      "name_zh": "BlackBerry",
+      "kind": "US",
+      "price": 12.72,
+      "change_pct": 8.63,
+      "mtd_pct": 33.19,
+      "ytd_pct": 235.62,
+      "market_date": "2026-12-18",
+      "per": 85.6043,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BB.US",
+      "error": null
+    },
     {
       "symbol": "ANT",
       "name_zh": "Anthropic, PBC",
@@ -31,17 +45,17 @@
       "error": null
     },
     {
-      "symbol": "BB",
-      "name_zh": "BlackBerry",
+      "symbol": "IHAK",
+      "name_zh": "iShares Cybersecurity and Tech",
       "kind": "US",
-      "price": 12.72,
-      "change_pct": 8.63,
-      "mtd_pct": 33.19,
-      "ytd_pct": 235.62,
+      "price": 82.37,
+      "change_pct": 5.31,
+      "mtd_pct": 8.08,
+      "ytd_pct": 71.18,
       "market_date": "2026-12-18",
-      "per": 85.6043,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BB.US",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=IHAK.US",
       "error": null
     },
     {
@@ -73,34 +87,6 @@
       "error": null
     },
     {
-      "symbol": "QBTS",
-      "name_zh": "D-Wave Quantum",
-      "kind": "US",
-      "price": 10.42,
-      "change_pct": 11.8,
-      "mtd_pct": 28.33,
-      "ytd_pct": -60.15,
-      "market_date": "2026-12-18",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=QBTS.US",
-      "error": null
-    },
-    {
-      "symbol": "APP",
-      "name_zh": "AppLovin",
-      "kind": "US",
-      "price": 491.71,
-      "change_pct": 9.25,
-      "mtd_pct": 20.25,
-      "ytd_pct": -27.03,
-      "market_date": "2026-12-18",
-      "per": 32.4964,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=APP.US",
-      "error": null
-    },
-    {
       "symbol": "VTI",
       "name_zh": "Vanguard Morningstar Total Stoc",
       "kind": "US",
@@ -115,31 +101,17 @@
       "error": null
     },
     {
-      "symbol": "VOO",
-      "name_zh": "Vanguard S&P 500 ETF",
+      "symbol": "RTX",
+      "name_zh": "雷神",
       "kind": "US",
-      "price": 670.7,
-      "change_pct": 1.48,
-      "mtd_pct": -0.32,
-      "ytd_pct": 6.95,
+      "price": 201.7,
+      "change_pct": 2.6,
+      "mtd_pct": 1.35,
+      "ytd_pct": 9.98,
       "market_date": "2026-12-18",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=VOO.US",
-      "error": null
-    },
-    {
-      "symbol": "T",
-      "name_zh": "AT&T",
-      "kind": "US",
-      "price": 23.62,
-      "change_pct": 3.78,
-      "mtd_pct": 2.25,
-      "ytd_pct": -4.91,
-      "market_date": "2026-12-18",
-      "per": 11.6728,
+      "per": 32.2803,
       "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=T.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=RTX.US",
       "error": null
     },
     {
@@ -196,6 +168,20 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DIA.US",
+      "error": null
+    },
+    {
+      "symbol": "VOO",
+      "name_zh": "Vanguard S&P 500 ETF",
+      "kind": "US",
+      "price": 670.7,
+      "change_pct": 1.48,
+      "mtd_pct": -0.32,
+      "ytd_pct": 6.95,
+      "market_date": "2026-12-18",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=VOO.US",
       "error": null
     },
     {
