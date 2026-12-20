@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:07:38+08:00",
+  "generated_at": "2026-12-20T20:19:40+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -31,20 +31,6 @@
       "error": null
     },
     {
-      "symbol": "WM",
-      "name_zh": "Waste Management",
-      "kind": "US",
-      "price": 236.37,
-      "change_pct": 0.5,
-      "mtd_pct": -3.56,
-      "ytd_pct": 7.58,
-      "market_date": "2026-12-18",
-      "per": 31.587,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=WM.US",
-      "error": null
-    },
-    {
       "symbol": "AXP",
       "name_zh": "美國運通",
       "kind": "US",
@@ -59,17 +45,17 @@
       "error": null
     },
     {
-      "symbol": "SPCX",
-      "name_zh": "Space Exploration Technologies",
+      "symbol": "WM",
+      "name_zh": "Waste Management",
       "kind": "US",
-      "price": 154,
-      "change_pct": 1.04,
-      "mtd_pct": 11.66,
-      "ytd_pct": null,
+      "price": 236.37,
+      "change_pct": 0.5,
+      "mtd_pct": -3.56,
+      "ytd_pct": 7.58,
       "market_date": "2026-12-18",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SPCX.US",
+      "per": 31.587,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=WM.US",
       "error": null
     },
     {
@@ -84,6 +70,48 @@
       "per": 14.7349,
       "per_kind": "trailing",
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=GOOG.US",
+      "error": null
+    },
+    {
+      "symbol": "DELL",
+      "name_zh": "Dell Technologies",
+      "kind": "US",
+      "price": 354.25,
+      "change_pct": 1.28,
+      "mtd_pct": 7.87,
+      "ytd_pct": 181.42,
+      "market_date": "2026-12-18",
+      "per": 14.248,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=DELL.US",
+      "error": null
+    },
+    {
+      "symbol": "SLV",
+      "name_zh": "iShares Silver Trust",
+      "kind": "US",
+      "price": 38.51,
+      "change_pct": -1.99,
+      "mtd_pct": -0.75,
+      "ytd_pct": -40.22,
+      "market_date": "2026-12-18",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SLV.US",
+      "error": null
+    },
+    {
+      "symbol": "SPCX",
+      "name_zh": "Space Exploration Technologies",
+      "kind": "US",
+      "price": 154,
+      "change_pct": 1.04,
+      "mtd_pct": 11.66,
+      "ytd_pct": null,
+      "market_date": "2026-12-18",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SPCX.US",
       "error": null
     },
     {
