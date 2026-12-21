@@ -85,7 +85,7 @@
     {
       "name": "TAIEX 加權指數",
       "name_zh": null,
-      "close": 38437.38,
+      "close": 38437.37890625,
       "daily_pct": 0.44,
       "mtd_pct": -6.52,
       "ytd_pct": 32.71,
@@ -94,8 +94,17 @@
     {
       "name": "OTC 櫃買加權",
       "name_zh": null,
-      "close": 300.16,
-      "daily_pct": -1.14,
+      "close": null,
+      "daily_pct": null,
+      "mtd_pct": null,
+      "ytd_pct": null,
+      "closing_date": null
+    },
+    {
+      "name": "台指期(近月)",
+      "name_zh": null,
+      "close": 38757.0,
+      "daily_pct": 0.57,
       "mtd_pct": null,
       "ytd_pct": null,
       "closing_date": "2026-12-18"
@@ -149,7 +158,7 @@
       "name": "S&P/ASX 200",
       "name_zh": null,
       "close": 8788.2998046875,
-      "daily_pct": 0.0,
+      "daily_pct": 0.73,
       "mtd_pct": -1.58,
       "ytd_pct": 0.85,
       "closing_date": "2026-12-18"
@@ -174,19 +183,19 @@
     },
     {
       "name": "Germany 10-Year",
-      "yield_pct": 3.21,
-      "daily_bps": 6.16,
-      "mtd_bps": -9.51,
-      "ytd_bps": 26.59,
-      "closing_date": "2026-12-17"
+      "yield_pct": null,
+      "daily_bps": null,
+      "mtd_bps": null,
+      "ytd_bps": null,
+      "closing_date": null
     },
     {
       "name": "Japan 10-Year",
-      "yield_pct": 2.7,
-      "daily_bps": 8.7,
-      "mtd_bps": -0.9,
-      "ytd_bps": 63.5,
-      "closing_date": "2026-12-17"
+      "yield_pct": 2.73,
+      "daily_bps": 3.2,
+      "mtd_bps": 2.3,
+      "ytd_bps": 66.7,
+      "closing_date": "2026-12-18"
     },
     {
       "name": "UK 10-Year",
@@ -210,17 +219,17 @@
       "name": "DXY 美元指數",
       "close": 106.29000091552734,
       "daily_pct": 0.23,
-      "mtd_pct": 1.82,
-      "ytd_pct": 8.15,
+      "mtd_pct": 1.8,
+      "ytd_pct": 8.13,
       "closing_date": "2026-12-18"
     },
     {
       "name": "EUR/USD 歐元",
-      "close": 1.066894292831421,
-      "daily_pct": -0.58,
-      "mtd_pct": -2.42,
-      "ytd_pct": -9.18,
-      "closing_date": "2026-12-19"
+      "close": 1.0730650424957275,
+      "daily_pct": 0.55,
+      "mtd_pct": -1.85,
+      "ytd_pct": -8.65,
+      "closing_date": "2026-12-18"
     },
     {
       "name": "USD/JPY 日圓",
@@ -232,11 +241,11 @@
     },
     {
       "name": "GBP/USD 英鎊",
-      "close": 1.2772045135498047,
-      "daily_pct": -0.16,
-      "mtd_pct": -2.48,
-      "ytd_pct": -5.16,
-      "closing_date": "2026-12-19"
+      "close": 1.2792304754257202,
+      "daily_pct": 0.25,
+      "mtd_pct": -2.32,
+      "ytd_pct": -5.01,
+      "closing_date": "2026-12-18"
     },
     {
       "name": "USD/CNY 人民幣",
@@ -266,35 +275,35 @@
   "commodities": [
     {
       "name": "黃金 (USD/oz)",
-      "close": 3677.89990234375,
-      "daily_pct": -1.52,
-      "mtd_pct": 0.33,
-      "ytd_pct": -15.28,
-      "closing_date": "2026-12-18"
+      "close": 3701.300048828125,
+      "daily_pct": 0.64,
+      "mtd_pct": 0.97,
+      "ytd_pct": -14.74,
+      "closing_date": "2026-12-20"
     },
     {
       "name": "白銀 (USD/oz)",
-      "close": 43.138999938964844,
-      "daily_pct": -0.42,
-      "mtd_pct": 0.51,
-      "ytd_pct": -38.49,
-      "closing_date": "2026-12-18"
+      "close": 43.57500076293945,
+      "daily_pct": 1.94,
+      "mtd_pct": 1.53,
+      "ytd_pct": -37.87,
+      "closing_date": "2026-12-20"
     },
     {
       "name": "WTI 原油 (USD/bbl)",
-      "close": 80.69000244140625,
-      "daily_pct": -1.01,
-      "mtd_pct": -2.08,
-      "ytd_pct": 40.53,
-      "closing_date": "2026-12-18"
+      "close": 80.87999725341797,
+      "daily_pct": -0.46,
+      "mtd_pct": -1.84,
+      "ytd_pct": 40.86,
+      "closing_date": "2026-12-20"
     },
     {
       "name": "布蘭特原油 (USD/bbl)",
-      "close": 87.80000305175781,
-      "daily_pct": -2.07,
-      "mtd_pct": -8.22,
-      "ytd_pct": 44.29,
-      "closing_date": "2026-12-18"
+      "close": 87.98999786376953,
+      "daily_pct": -2.26,
+      "mtd_pct": -8.02,
+      "ytd_pct": 44.6,
+      "closing_date": "2026-12-20"
     },
     {
       "name": "比特幣 (USD)",
@@ -385,8 +394,8 @@
     "yield_curve_10y2y": 0.17,
     "yield_curve_10y2y_bps": 17,
     "curve_shape": "正斜率",
-    "dxy": 106.29000091552734,
-    "dxy_daily_pct": 0.23,
+    "dxy": 106.2770004272461,
+    "dxy_daily_pct": -0.01,
     "closing_date": "2026-12-18"
   },
   "fedwatch": [
@@ -400,5 +409,5 @@
       "is_reference": true
     }
   ],
-  "summary": "12/18 Nasdaq Composite +1.92%、12/18 S&P 500 +1.46%、12/18 Dow Jones +1.23% 領漲；12/18 OTC 櫃買加權 -1.14%、12/18 KOSPI -0.06% 走弱。"
+  "summary": "12/18 Nasdaq Composite +1.92%、12/18 S&P 500 +1.46%、12/18 Dow Jones +1.23% 領漲；12/18 KOSPI -0.06% 走弱。"
 }
