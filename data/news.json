@@ -1,11 +1,9 @@
 {
-  "news_date": "2026-12-21",
+  "news_date": "2026-12-22",
   "tldr": [
-    "台股上週五收在 38,437.38 點，上漲 170.15 點（+0.44%），因富時指數成分股調整生效，成交值放大至約新台幣 1.02 兆元。",
-    "央行將 2026 年經濟成長率預測上修至 13.50%（9 月為 11.48%），指 AI 與高效能運算帶動出口與投資，並估 2027 年成長 7.08%。",
-    "金管會 12/15 召開第 62 次本國銀行業務聯繫會議，聚焦電子銀行安控、消費者保護與防詐，警示帳戶數自 2025 年 11 月起持續下降。",
-    "主動式 ETF 與高資產需求續為台灣財富管理成長主引擎，主動式 ETF 前三季淨流入逾新台幣 6,140 億元。",
-    "美股科技股回神帶動主要指數收紅一週，輝達單日大漲約 12%，美股至上週五連三個交易日收高。"
+    "台股劇震，AI晶片疑慮與輝達傳暫停對中出貨的消息，使加權指數吐回盤中逾1,100點的漲幅。",
+    "台積電11月營收年增63.5%至約5,619億元，前11月累計突破5兆元，公司看AI需求未見放緩。",
+    "金控前11月累計獲利改寫年度新高（約年增23%），金管會加強裁罰，高資產財管規模突破2兆元。"
   ],
   "sections": [
     {
@@ -13,20 +11,20 @@
       "section_zh": "股市行情",
       "items": [
         {
-          "title_zh": "台股收 38,437 點、指數調整墊高成交量",
-          "title_en": "Taiwan shares edge up to 38,437 as index rebalancing lifts turnover",
-          "summary_zh": "加權指數最近交易日收在 38,437.38 點，上漲 170.15 點（+0.44%）。盤面開高走低、尾盤拉回收紅，成交值因富時指數成分股調整收盤生效而放大至約新台幣 1 兆 211.88 億元，資金集中於權值與指數成分股，顯示量能主要來自被動調整而非全面做多。",
-          "summary_en": "The Taiex closed the latest session at 38,437.38, up 170.15 points (+0.44%). The market opened higher then drifted, with a late-session bounce turning it green. Turnover ballooned to roughly NT$1.02 trillion as FTSE constituent-change adjustments took effect at the close, concentrating trading in index-linked large caps.",
-          "source_name": "經濟日報",
-          "source_url": "https://money.udn.com/money/story/5607/9948505"
+          "title_zh": "台股吐回逾千點漲幅 AI晶片疑慮重返",
+          "title_en": "TAIEX gives back most of a 1,100-point surge as AI-chip jitters return",
+          "summary_zh": "最近檢視交易日，加權指數盤中一度勁揚逾1,140點，終場僅收38,437.38點、漲170.15點，約吐回85%漲幅。市場因AI晶片需求雜音與輝達對中國出貨受阻的消息轉趨保守，記憶體與PCB材料類股跌勢最重，資金輪動加快，高檔震盪明顯加劇。",
+          "summary_en": "In the most recent reviewed session, Taiwan's benchmark TAIEX swung from an intraday gain of more than 1,140 points to close at 38,437.38, up just 170.15 points, retracing roughly 85% of its advance. The reversal followed renewed worries over AI-chip demand and reports of disrupted Nvidia shipments to China, with memory and PCB-materials names among the hardest hit.",
+          "source_name": "pocket.tw",
+          "source_url": "https://www.pocket.tw/school/articles/article-mxsnqvlx/"
         },
         {
-          "title_zh": "週中權值股強攻奠定多方基調",
-          "title_en": "Big tech-led rally earlier in the week set a firm tone",
-          "summary_zh": "本週稍早加權指數曾單日大漲 1,400.71 點（+3.8%）至 38,267.23 點，電子股全面走高、台積電報價約 2,090 元。此波強彈墊高全週基期，使指數在週末前進入高檔整理，AI 晶片與大型權值股仍是本地市場的核心題材與動能來源。",
-          "summary_en": "Mid-week the Taiex had surged 1,400.71 points (+3.8%) to 38,267.23 on a broad electronics advance, with TSMC quoted around NT$2,090. The powerful move lifted the weekly base and left the index consolidating gains into the weekend, keeping AI-chip and large-cap momentum at the centre of the local market narrative.",
+          "title_zh": "台積電單週跌50元 股東人數衝近8個月新高",
+          "title_en": "TSMC shareholder count nears an 8-month high as shares slip on the week",
+          "summary_zh": "台積電最新股東人數突破187萬人，創近8個月新高，當週股價則下跌50元。散戶基礎擴大，反映AI晶片族群波動加劇之際部分小額投資人逢回承接；股價在今年強勢後進入高檔整理，籌碼面出現散戶增、法人觀望的分化格局。",
+          "summary_en": "TSMC's registered shareholders climbed past 1.87 million, the most in nearly eight months, even as the stock fell NT$50 over the week. The broadening retail base came amid heavier volatility in the AI-chip complex, suggesting dip-buying by smaller investors while the share price consolidated after a strong year-to-date run.",
           "source_name": "中央社",
-          "source_url": "https://www.cna.com.tw/news/afe/202612170145.aspx"
+          "source_url": "https://www.cna.com.tw/news/afe/202512200084.aspx"
         }
       ]
     },
@@ -35,20 +33,20 @@
       "section_zh": "產業動態",
       "items": [
         {
-          "title_zh": "鴻海深化與 OpenAI 合作、明年拚資料中心模組化出貨",
-          "title_en": "Hon Hai deepens OpenAI tie-up, targets modular AI data-centre shipments next year",
-          "summary_zh": "鴻海擴大與 OpenAI 合作，規劃自明年起出貨模組化 AI 資料中心機組，加速雲端客戶建置速度。此舉延續鴻海由代工轉向高值 AI 基礎建設的布局，也反映伺服器與機櫃系統需求在 2027 年前仍然強勁，有利其雲端網路產品營收占比進一步拉高。",
-          "summary_en": "Foxconn parent Hon Hai is expanding its cooperation with OpenAI, planning to ship modularised AI data-centre units from next year to speed up build-out for cloud customers. The move extends Hon Hai's pivot from assembly toward high-value AI infrastructure and underscores robust server and rack-system demand heading into 2027.",
-          "source_name": "Yahoo 新聞",
-          "source_url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7-%E8%88%87openai%E5%90%88%E4%BD%9C-%E6%98%8E%E5%B9%B4%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E6%A8%A1%E7%B5%84%E5%8C%96%E6%8B%9A%E5%87%BA%E8%B2%A8-093116078.html"
+          "title_zh": "台積電11月營收維持高檔 AI訂單不歇",
+          "title_en": "TSMC's November revenue stays elevated on relentless AI orders",
+          "summary_zh": "台積電11月營收約5,619億元，年增63.5%、月減4.3%，前11月累計營收突破5兆元。公司重申AI需求強勁且未見放緩，先進製程產能續緊、明年能見度高。營收自高基期回落屬季節性，整體動能仍強，支撐供應鏈後市備貨與擴產規劃。",
+          "summary_en": "TSMC reported November sales of about NT$561.9 billion, up 63.5% year on year though down 4.3% from October, pushing 11-month cumulative revenue above NT$5 trillion. Management reiterated that AI demand remains very strong with no sign of slowing, keeping advanced-node capacity tightly booked well into next year.",
+          "source_name": "科技新報",
+          "source_url": "https://finance.technews.tw/2026/12/10/tsmcs-november-revenue-retreats-from-highs-down-4-3-month-on-month/"
         },
         {
-          "title_zh": "鴻海示警記憶體與零組件吃緊、估 AI 雲端營收占比逾六成",
-          "title_en": "Hon Hai flags tight memory and components, sees AI cloud topping 60% of sales",
-          "summary_zh": "董事長劉揚偉表示，晶片、記憶體與部分關鍵零組件仍供不應求，預期 AI 需求到 2027 年仍大於供給；並估未來 3 至 5 年 AI 相關雲端產品在集團營收占比將逾六成（法說會，2026-11）。此一展望凸顯供應鏈正加速向 AI 基礎建設重新配置，牽動電力、人力與記憶體供給。",
-          "summary_en": "Chairman Young Liu has said chips, memory and some key components remain in short supply and expects AI demand to outstrip supply through 2027. He projects AI-related cloud products will exceed 60% of Hon Hai's revenue within three to five years, a signal of how decisively the supply chain is reorienting around AI infrastructure.",
-          "source_name": "中央社",
-          "source_url": "https://cna.com.tw/news/afe/202611120245.aspx"
+          "title_zh": "輝達傳暫停對中出貨 衝擊晶片供應鏈",
+          "title_en": "Nvidia's reported China shipment pause rattles the chip supply chain",
+          "summary_zh": "外媒報導輝達暫停對部分中國客戶交付AI晶片，引發半導體族群新一輪疑慮，台積電股價盤中重挫、帶動加權指數一度劇震逾千點。對台積電訂單的實際財務影響仍不明朗，但凸顯地緣政治持續左右市場情緒，供應鏈短線波動難免。",
+          "summary_en": "Reports that Nvidia halted some AI-chip deliveries to Chinese customers triggered a fresh bout of concern across the semiconductor sector, contributing to a sharp intraday drop in TSMC and a brief 1,000-point swing in the TAIEX. The direct financial impact on TSMC's order book remains unclear, but the headlines underscore how geopolitics continues to drive sentiment.",
+          "source_name": "自由時報",
+          "source_url": "https://ec.ltn.com.tw/article/breakingnews/5673357"
         }
       ]
     },
@@ -57,18 +55,18 @@
       "section_zh": "金融業",
       "items": [
         {
-          "title_zh": "金管會第 62 次銀行業務聯繫會議聚焦電子銀行安控與防詐",
-          "title_en": "FSC's 62nd bankers' liaison meeting targets e-banking security and fraud",
-          "summary_zh": "金管會 12/15 由銀行局主持召開第 62 次本國銀行總經理業務聯繫會議，要求銀行強化電子銀行安全控管、金融消費者保護與防詐作為。官員表示臨櫃關懷攔阻成效良好，警示帳戶數自 2025 年 11 月起持續下降，顯示跨機構阻詐措施已見成效，後續將續推帳戶風險控管與民眾教育。",
-          "summary_en": "At the Dec 15 liaison meeting chaired by the Banking Bureau, the FSC pressed banks on electronic-banking controls, financial consumer protection and anti-fraud measures. Officials said counter-level intervention has worked well and that the number of warning (fraud-linked) accounts has kept falling since November 2025, evidence that coordinated anti-scam efforts are bearing fruit.",
-          "source_name": "工商時報",
+          "title_zh": "金控單月獲利降溫 累計仍改寫年度新高",
+          "title_en": "Financial holdings' cumulative profit hits a record even as monthly earnings cool",
+          "summary_zh": "國內上市金控11月單月獲利回落，但前11月累計獲利改寫年度新高、年增約23%。銀行子公司存放款利差與財富管理手續費穩定，抵消壽險端較弱表現，全年獲利動能維持；市場震盪下金融股基本面仍具支撐，惟壽險資本與匯率風險待觀察。",
+          "summary_en": "Taiwan's listed financial-holding companies saw November's monthly profit soften, yet their 11-month cumulative earnings set a yearly record, up about 23% from a year earlier. Banking units' steady net-interest and wealth-management income cushioned weaker insurance results, keeping the sector's full-year profitability on track despite recent market volatility.",
+          "source_name": "旺得富",
           "source_url": "https://wantrich.chinatimes.com/news/20261215900464-420501"
         },
         {
-          "title_zh": "金管會重罰銀行回扣與不動產授信缺失",
-          "title_en": "FSC penalises banks over kickbacks and property-lending lapses",
-          "summary_zh": "金管會 12 月初對涉及收受地政士回扣的 15 家銀行行員缺失作出行政處分，另針對臺灣新光商業銀行不動產授信及貸後管理缺失予以裁罰。相關案件顯示主管機關持續收緊行員操守與授信風險控管，金融業內控與不動產放款品質仍是監理重點，銀行須強化查核與問責機制。",
-          "summary_en": "In early-December actions the regulator sanctioned 15 banks' staff implicated in taking kickbacks from land agents, and separately penalised Shin Kong Commercial Bank for deficiencies in real-estate lending and post-loan management. The cases signal continued tightening of conduct and credit-risk oversight across the banking sector as the FSC steps up supervisory pressure.",
+          "title_zh": "金管會開罰 行員收回扣、不動產授信缺失挨罰",
+          "title_en": "FSC sanctions banks over kickbacks and property-lending lapses",
+          "summary_zh": "金管會公布行政處分，涉及15名銀行行員疑收受地政士回扣，另對銀行不動產授信業務缺失裁罰。主管機關同時預告來年金檢重點，並因近期資安事件要求業者加速強化防護。顯示監理聚焦授信紀律與作業風險，銀行內控與資安投入壓力升高。",
+          "summary_en": "The Financial Supervisory Commission disclosed administrative penalties tied to 15 bank employees over alleged kickbacks from land-registration agents, alongside action against a bank for deficiencies in its real-estate credit business. The regulator also flagged intensified examination priorities for the coming year and urged lenders to tighten cybersecurity after recent incidents.",
           "source_name": "金管會",
           "source_url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2"
         }
@@ -79,128 +77,20 @@
       "section_zh": "財富管理",
       "items": [
         {
-          "title_zh": "主動式 ETF 推升台灣財管、集中風險升高",
-          "title_en": "Active ETFs power Taiwan wealth growth, but concentration risk builds",
-          "summary_zh": "主動式 ETF 問世一年多即快速成長，今年前三季淨流入逾新台幣 6,140 億元，占整體 ETF 淨流入約 39%。惟統計顯示本土台股型 ETF 占比逾 60%、海外股票型不到 6%，資產過度集中於單一市場，業者建議投資人適度增配全球股票以分散風險，避免與台股連動過高。",
-          "summary_en": "Active ETFs have taken off since launching just over a year ago, drawing more than NT$614 billion of net inflows in the first three quarters—about 39% of all ETF net inflows. Industry data show local Taiwan-equity ETFs make up over 60% of holdings while overseas equity ETFs are under 6%, prompting managers to urge broader global diversification.",
-          "source_name": "經濟日報",
-          "source_url": "https://money.udn.com/money/story/5613/9221671"
-        },
-        {
-          "title_zh": "高資產人口續增、私銀與傳承需求升溫",
-          "title_en": "High-net-worth ranks keep expanding, lifting private-banking demand",
-          "summary_zh": "KPMG 與玉山調查估計，台灣資產逾新台幣 1 億元者 2026 年將增至約 12.4 萬人（2025 年為 11.8 萬人）。該客群偏好工具仍以債券、台股、海外股票及 ETF 為主，逾七成對跨境配置有興趣，帶動信託、私人銀行與財富傳承服務持續擴張，銀行積極布建海外股票及 ETF 平台搶客。",
-          "summary_en": "Research by KPMG and E.Sun estimates Taiwanese with assets above NT$100 million will rise to about 124,000 in 2026, from 118,000 in 2025. Surveys show this cohort still favours bonds, Taiwan and overseas equities and ETFs, with over 70% interested in cross-border allocation—underpinning sustained growth in trust and private-banking services.",
+          "title_zh": "高資產人口續增 ETF推升財管規模",
+          "title_en": "Taiwan's high-net-worth pool keeps expanding as ETFs drive AUM",
+          "summary_zh": "KPMG與玉山報告估計，資產逾1億元的高資產人數從2023年約9.3萬人增至2025年11.8萬人，2026年上看約12.4萬人。金管會數據顯示高資產財管AUM達2兆767億元、年增逾五成，ETF與跨區配置為主要成長引擎，債券、台股與海外股票仍為核心持有工具。",
+          "summary_en": "A KPMG/E.Sun study estimates the number of individuals with NT$100 million-plus in assets rose from about 93,000 in 2023 to 118,000 in 2025, with a projection near 124,000 for 2026. Regulator data put high-asset wealth-management AUM at NT$2.08 trillion, up more than 50% year on year, with ETFs and cross-region allocation cited as key growth engines.",
           "source_name": "KPMG",
           "source_url": "https://kpmg.com/tw/zh/media/press-releases/2026/06/2026-taiwan-wealth-management-trends-high-net-worth-growth.html"
-        }
-      ]
-    },
-    {
-      "section": "Tax & Regulations",
-      "section_zh": "稅務法規",
-      "items": [
-        {
-          "title_zh": "房地合一稅收估首度年減",
-          "title_en": "House-and-land tax revenue set for first-ever annual decline",
-          "summary_zh": "行政院明年度（2027）預算編列個人房地合一稅約新台幣 890 億元，為 2016 年制度上路以來首見負成長，主要受限貸令與房市前景不明影響。由於房地合一稅近年對綜所稅成長貢獻約四成，此一回落反映房市降溫與相關稅收走弱，後續須觀察交易量與短期持有比重變化。",
-          "summary_en": "The government's 2027 budget pencils in roughly NT$89 billion of individual house-and-land transaction income tax, the first fall since the regime began in 2016. Officials blame mortgage curbs and an uncertain housing outlook. With the tax contributing about 40% of personal income-tax growth in recent years, the pullback signals a cooling property market and softer related tax takings.",
-          "source_name": "聯合新聞網",
-          "source_url": "https://udn.com/news/story/7238/8955051"
         },
         {
-          "title_zh": "短期炒房明顯降溫",
-          "title_en": "Short-term property speculation cools sharply",
-          "summary_zh": "財政部統計，今年第二季個人房地合一稅中，持有 2 年內買賣、適用最高 45% 稅率者應繳稅額僅新台幣 9.72 億元，為 2021 年 2.0 新制上路以來首度單季不到 10 億元。數據顯示短期交易大幅萎縮，與限貸、投資信心轉弱的房市環境一致，投機性買賣獲利空間受到明顯壓縮。",
-          "summary_en": "Finance Ministry data show that in Q2 the house-and-land tax owed on properties flipped within two years at the top 45% rate was just NT$972 million—the first sub-NT$1 billion quarter since the 2.0 rules took effect in 2021. The sharp drop points to much reduced short-term trading, consistent with tighter credit and weaker investor sentiment in the housing market.",
-          "source_name": "自由時報",
-          "source_url": "https://ec.ltn.com.tw/article/breakingnews/5661493"
-        }
-      ]
-    },
-    {
-      "section": "Macro & Policy",
-      "section_zh": "總經政策",
-      "items": [
-        {
-          "title_zh": "央行大幅上修 2026 年成長率至 13.50%",
-          "title_en": "Central bank sharply raises 2026 growth forecast to 13.50%",
-          "summary_zh": "央行 12/17 理監事會後將 2026 全年經濟成長率預測由 9 月的 11.48% 上修至 13.50%，因前三季合計成長 14.36%，由 AI 與高效能運算帶動出口與投資。央行並估 2027 年可望續強勁成長 7.08%，研判 AI 應用深化、全球貿易趨穩可讓出口動能延續，為台灣景氣提供支撐。",
-          "summary_en": "At its Dec 17 board meeting the central bank lifted its full-year 2026 GDP growth forecast to 13.50%, up from 11.48% in September, after the economy expanded 14.36% in the first three quarters on AI and high-performance-computing-driven exports and investment. It projects a still-strong 7.08% expansion in 2027 as AI adoption deepens and global trade stabilises.",
-          "source_name": "中央銀行",
-          "source_url": "https://www.cbc.gov.tw/dl-231276-b46faf92bd19407b90203fcd0d1950f8.html"
-        },
-        {
-          "title_zh": "通膨估緩降至約 2%、Fed 續偏緊",
-          "title_en": "Inflation seen easing to around 2% as Fed tightens",
-          "summary_zh": "央行預估 2026 年通膨率 2.07%、2027 年 2.02%，其中國際油價、基本工資與軍公教薪資調升為主要變數。央行指出主要央行政策多偏向緊縮，美國 Fed 於 12 月升息 0.25 個百分點，點陣圖顯示明年可能再升息，凸顯外部利率環境仍是台灣貨幣政策與資金面須留意的關鍵。",
-          "summary_en": "The central bank forecasts 2026 inflation at 2.07% and 2027 at 2.02%, with international oil prices and rises in minimum and public-sector wages among the swing factors. It noted major central banks remain tilted toward tightening, with the US Fed raising rates 0.25 percentage point in December—framing the external backdrop for Taiwan's own policy settings.",
+          "title_zh": "銀行搶進家族治理 服務高資產傳承需求",
+          "title_en": "Banks push family-governance services for the ultra-wealthy",
+          "summary_zh": "針對資產逾1億元客群的私人銀行服務，正從商品銷售延伸至家族治理與傳承，調查顯示僅少數高資產家族對財富傳承達成共識。傳承工具涵蓋股權架構設計、保險與信託，銀行並提供保單質押等融資方案，反映財管競爭由收益率轉向長期顧問關係經營。",
+          "summary_en": "Private-banking offerings aimed at clients with NT$100 million-plus in assets are broadening from investment products toward family governance and succession, as surveys show only a minority of wealthy families have reached consensus on wealth transfer. Tools span equity-structure design, insurance and trusts, with lenders also offering policy-backed financing to the segment.",
           "source_name": "經濟日報",
-          "source_url": "https://money.udn.com/money/story/5599/9303112"
-        }
-      ]
-    },
-    {
-      "section": "Global Markets",
-      "section_zh": "國際財經",
-      "items": [
-        {
-          "title_zh": "科技股回神、美股收紅一週",
-          "title_en": "US indices log a winning week on tech rebound",
-          "summary_zh": "美國主要指數在科技股回神帶動下收高一週，自近期 AI 類股震盪中回穩。全週標普 500 漲 3.33%、那斯達克漲 5.51%、道瓊漲 1.19%，晶片與大型權值股領漲。投資人持續評估 AI 投資題材在年底前的續航力，市場風險情緒回暖但仍對估值與獲利展望保持審慎。",
-          "summary_en": "Major US benchmarks closed out the week higher as a technology rebound lifted sentiment, recovering from recent AI-driven turbulence. The S&P 500 gained 3.33% on the week, the Nasdaq rose 5.51% and the Dow added 1.19%, with chip and megacap names leading the advance as investors weighed the durability of the AI trade into year-end.",
-          "source_name": "TLDR Daily News",
-          "source_url": "https://tldrdailynews.com/news/business/business/us-stocks-close-winning-week-as-tech-rebound-lifts-major-indices-0ashrqyyre"
-        },
-        {
-          "title_zh": "通膨數據在即、Fed 疑慮仍壓市場",
-          "title_en": "Markets eye inflation data as Fed worries linger",
-          "summary_zh": "在 Fed 利率疑慮未消下，美股期指盤後走穩，靜待重要通膨數據；稍早紐約聯準銀行總裁威廉斯的鷹派談話曾推升美元、壓低金價。交易員圍繞數據布局以尋找政策路徑線索，使利率敏感族群波動加大，但大盤氛圍已較前波回暖，顯示市場在謹慎中偏多整理。",
-          "summary_en": "With Fed-rate angst still in play, index futures firmed overnight ahead of key inflation prints, after hawkish comments from New York Fed President Williams earlier lifted the dollar and pressured gold. Traders are positioning around the data for clues on the policy path, keeping rate-sensitive sectors volatile even as the broader tone improved.",
-          "source_name": "Yahoo Finance",
-          "source_url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032456981.html"
-        }
-      ]
-    },
-    {
-      "section": "International",
-      "section_zh": "國際",
-      "items": [
-        {
-          "title_zh": "美股連三日收高，美光拖累晶片漲勢（2026-12-18，最近交易日）",
-          "title_en": "US stocks close higher for a third day, but Micron weighs on chip rally (2026-12-18)",
-          "summary_zh": "美股上週五連續第三個交易日收高，道瓊收 49,574.63 點（+1.23%）、標普 500 收 7,301.33 點（+1.46%）、那斯達克綜合收 24,888.18 點（+1.92%）。漲勢廣泛，但美光財測偏弱抑制晶片股漲幅，Fed 利率疑慮亦限制指數上行空間。",
-          "summary_en": "Wall Street notched a third straight advance into Friday, with the Dow at 49,574.63 (+1.23%), the S&P 500 at 7,301.33 (+1.46%) and the Nasdaq Composite at 24,888.18 (+1.92%). Gains were broad but a soft Micron outlook tempered the chip-led rally, while lingering Fed-rate concerns capped the upside.",
-          "source_name": "Business Standard",
-          "source_url": "https://www.business-standard.com/amp/world-news/us-stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally-126122000092_1.html",
-          "published": "2026-12-18"
-        },
-        {
-          "title_zh": "輝達領軍科技股回神、美股走高（2026-12-19）",
-          "title_en": "Wall Street stocks rise as Nvidia and tech giants regain ground amid AI concerns (2026-12-19)",
-          "summary_zh": "輝達單日大漲約 11.9%，為 11 月 23 日以來最大單日漲幅，帶動大型科技股自 AI 賣壓中回穩。此前商務部長盧特尼克國會作證，未釋出新的晶片出口不利訊息，紓解類股一大疑慮，推升市場風險偏好。",
-          "summary_en": "Nvidia surged about 11.9%, its biggest daily percentage gain since Nov 23, helping tech megacaps recover after a bout of AI-driven selling. The move followed Commerce Secretary Lutnick's congressional testimony, which held no fresh damaging revelations on chip exports, easing a key overhang for the sector.",
-          "source_name": "Malay Mail",
-          "source_url": "https://www.malaymail.com/news/money/2026/12/19/wall-street-stocks-rise-as-nvidia-and-tech-giants-regain-ground-amid-ai-concerns/247748",
-          "published": "2026-12-19"
-        },
-        {
-          "title_zh": "AI 震盪後科技股回升，Anthropic 購晶片計畫助攻（2026-12-19）",
-          "title_en": "Tech rally lifts markets after AI turbulence, aided by Anthropic chip-buying plan (2026-12-19)",
-          "summary_zh": "科技股在 AI 投資情緒改善下重拾漲勢。市場傳出 Anthropic 計畫籌措約 170 億美元債務以採購輝達晶片，加上美中合作升溫跡象，共同推升漲幅。分析師提醒此波回升尚未完整，後續仍可能震盪，顯示市場信心雖回穩但基礎仍待鞏固。",
-          "summary_en": "Technology firms resumed gains as sentiment around the AI trade improved. Reports that Anthropic plans to arrange about $17 billion in debt to purchase Nvidia chips helped fuel the advance, alongside signs of greater US-China cooperation. Analysts cautioned the recovery looked incomplete and could stay choppy.",
-          "source_name": "Yahoo Finance",
-          "source_url": "https://finance.yahoo.com/technology/ai/articles/tech-firms-resume-gains-fresh-024656545.html",
-          "published": "2026-12-19"
-        },
-        {
-          "title_zh": "AI 行情帶動華爾街後、亞股多數走高（2026-12-18）",
-          "title_en": "Asian benchmarks mostly rise after AI rally lifts Wall Street (2026-12-18)",
-          "summary_zh": "美股 AI 行情領漲後，亞洲股市多數上揚，日本日經 225 指數早盤漲 1.2%。此一連動凸顯區域市場緊貼美國科技股走勢，晶片相關出口股與 AI 供應鏈個股再獲買盤青睞，帶動亞股風險情緒同步回溫，台股亦可望受惠於相同題材。",
-          "summary_en": "Asian equities mostly advanced after the AI-led rally on Wall Street, with Japan's Nikkei 225 up 1.2% in morning trading. The follow-through underscored how closely regional markets are tracking the US technology trade, with chip-related exporters and AI-supply-chain names drawing renewed buying interest across the region.",
-          "source_name": "ClickOrlando (AP)",
-          "source_url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
-          "published": "2026-12-18"
+          "source_url": "https://udn.com/news/story/7238/9585792"
         }
       ]
     }
