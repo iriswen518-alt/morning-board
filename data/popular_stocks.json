@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:40:35+08:00",
+  "generated_at": "2026-12-23T21:51:37+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -59,20 +59,6 @@
       "error": null
     },
     {
-      "symbol": "UUUU",
-      "name_zh": "Energy Fuels",
-      "kind": "US",
-      "price": 6.09,
-      "change_pct": 4.64,
-      "mtd_pct": -1.52,
-      "ytd_pct": -59.97,
-      "market_date": "2026-12-21",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=UUUU.US",
-      "error": null
-    },
-    {
       "symbol": "HOOD",
       "name_zh": "Robinhood",
       "kind": "US",
@@ -101,31 +87,31 @@
       "error": null
     },
     {
-      "symbol": "SN",
-      "name_zh": "SharkNinja",
+      "symbol": "CMPS",
+      "name_zh": "COMPASS Pathways Plc - American",
       "kind": "US",
-      "price": 235.76,
-      "change_pct": -6.95,
-      "mtd_pct": 7.49,
-      "ytd_pct": 126.42,
-      "market_date": "2026-12-21",
-      "per": 42.2576,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SN.US",
-      "error": null
-    },
-    {
-      "symbol": "BKSY",
-      "name_zh": "BlackSky Technology",
-      "kind": "US",
-      "price": 18.85,
-      "change_pct": -4.8,
-      "mtd_pct": 8.49,
-      "ytd_pct": 5.6,
+      "price": 11.17,
+      "change_pct": 0.27,
+      "mtd_pct": 15.08,
+      "ytd_pct": 61.45,
       "market_date": "2026-12-21",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BKSY.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=CMPS.US",
+      "error": null
+    },
+    {
+      "symbol": "UUUU",
+      "name_zh": "Energy Fuels",
+      "kind": "US",
+      "price": 6.09,
+      "change_pct": 4.64,
+      "mtd_pct": -1.52,
+      "ytd_pct": -59.97,
+      "market_date": "2026-12-21",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=UUUU.US",
       "error": null
     },
     {
@@ -143,34 +129,6 @@
       "error": null
     },
     {
-      "symbol": "KBH",
-      "name_zh": "KB Home",
-      "kind": "US",
-      "price": 38.7,
-      "change_pct": 2.65,
-      "mtd_pct": -22.35,
-      "ytd_pct": -33.17,
-      "market_date": "2026-12-21",
-      "per": 10.066,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=KBH.US",
-      "error": null
-    },
-    {
-      "symbol": "SNPS",
-      "name_zh": "Synopsys",
-      "kind": "US",
-      "price": 422.1,
-      "change_pct": -10.68,
-      "mtd_pct": 10.57,
-      "ytd_pct": 0.61,
-      "market_date": "2026-12-21",
-      "per": 113.8439,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SNPS.US",
-      "error": null
-    },
-    {
       "symbol": "SA",
       "name_zh": "Seabridge Gold",
       "kind": "US",
@@ -182,6 +140,20 @@
       "per": 45.8951,
       "per_kind": "trailing",
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SA.US",
+      "error": null
+    },
+    {
+      "symbol": "SN",
+      "name_zh": "SharkNinja",
+      "kind": "US",
+      "price": 235.76,
+      "change_pct": -6.95,
+      "mtd_pct": 7.49,
+      "ytd_pct": 126.42,
+      "market_date": "2026-12-21",
+      "per": 42.2576,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SN.US",
       "error": null
     },
     {
@@ -199,17 +171,31 @@
       "error": null
     },
     {
-      "symbol": "GILD",
-      "name_zh": "吉立亞",
+      "symbol": "KBH",
+      "name_zh": "KB Home",
       "kind": "US",
-      "price": 161.51,
-      "change_pct": 3.76,
-      "mtd_pct": -11.08,
-      "ytd_pct": 26.82,
+      "price": 38.7,
+      "change_pct": 2.65,
+      "mtd_pct": -22.35,
+      "ytd_pct": -33.17,
+      "market_date": "2026-12-21",
+      "per": 10.066,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=KBH.US",
+      "error": null
+    },
+    {
+      "symbol": "ASST",
+      "name_zh": "Strive",
+      "kind": "US",
+      "price": 10.8,
+      "change_pct": 14.89,
+      "mtd_pct": -36.79,
+      "ytd_pct": -36.31,
       "market_date": "2026-12-21",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=GILD.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ASST.US",
       "error": null
     },
     {
@@ -224,6 +210,48 @@
       "per": null,
       "per_kind": null,
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=AIIO.US",
+      "error": null
+    },
+    {
+      "symbol": "SNPS",
+      "name_zh": "Synopsys",
+      "kind": "US",
+      "price": 422.1,
+      "change_pct": -10.68,
+      "mtd_pct": 10.57,
+      "ytd_pct": 0.61,
+      "market_date": "2026-12-21",
+      "per": 113.8439,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SNPS.US",
+      "error": null
+    },
+    {
+      "symbol": "ALM",
+      "name_zh": "Almonty Industries",
+      "kind": "US",
+      "price": 8.35,
+      "change_pct": 0.6,
+      "mtd_pct": 11.56,
+      "ytd_pct": -5.79,
+      "market_date": "2026-12-21",
+      "per": 31.614,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ALM.US",
+      "error": null
+    },
+    {
+      "symbol": "BKSY",
+      "name_zh": "BlackSky Technology",
+      "kind": "US",
+      "price": 18.85,
+      "change_pct": -4.8,
+      "mtd_pct": 8.49,
+      "ytd_pct": 5.6,
+      "market_date": "2026-12-21",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BKSY.US",
       "error": null
     },
     {
