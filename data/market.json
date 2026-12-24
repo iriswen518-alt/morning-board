@@ -41,10 +41,10 @@
       "name": "Euro Stoxx 50",
       "name_zh": null,
       "close": 6241.5,
-      "daily_pct": 1.11,
+      "daily_pct": 0.0,
       "mtd_pct": 2.45,
       "ytd_pct": 7.68,
-      "closing_date": "2026-12-23"
+      "closing_date": "2026-12-24"
     },
     {
       "name": "DAX",
@@ -76,16 +76,16 @@
     {
       "name": "Nikkei 225",
       "name_zh": null,
-      "close": 60196.62890625,
-      "daily_pct": -1.34,
+      "close": 60615.390625,
+      "daily_pct": 0.7,
       "mtd_pct": 0.21,
       "ytd_pct": 19.58,
-      "closing_date": "2026-12-23"
+      "closing_date": "2026-12-24"
     },
     {
       "name": "TAIEX 加權指數",
       "name_zh": null,
-      "close": 38040.02,
+      "close": 38040.01953125,
       "daily_pct": 2.06,
       "mtd_pct": -9.36,
       "ytd_pct": 28.68,
@@ -94,11 +94,11 @@
     {
       "name": "OTC 櫃買加權",
       "name_zh": null,
-      "close": 290.22,
-      "daily_pct": 0.1,
+      "close": null,
+      "daily_pct": null,
       "mtd_pct": null,
       "ytd_pct": null,
-      "closing_date": "2026-12-24"
+      "closing_date": null
     },
     {
       "name": "台指期(近月)",
@@ -112,11 +112,11 @@
     {
       "name": "KOSPI",
       "name_zh": null,
-      "close": 5223.43994140625,
-      "daily_pct": 0.97,
+      "close": 5246.43017578125,
+      "daily_pct": 0.44,
       "mtd_pct": 0.04,
       "ytd_pct": 23.95,
-      "closing_date": "2026-12-23"
+      "closing_date": "2026-12-24"
     },
     {
       "name": "Hang Seng 恆生",
@@ -130,16 +130,16 @@
     {
       "name": "Shanghai 上證",
       "name_zh": null,
-      "close": 3578.626953125,
-      "daily_pct": -0.68,
+      "close": 3583.72412109375,
+      "daily_pct": 0.14,
       "mtd_pct": -2.61,
       "ytd_pct": -9.83,
-      "closing_date": "2026-12-23"
+      "closing_date": "2026-12-24"
     },
     {
       "name": "CSI 300 滬深300",
       "name_zh": null,
-      "close": 3919.470458984375,
+      "close": 3929.497314453125,
       "daily_pct": null,
       "mtd_pct": null,
       "ytd_pct": null,
@@ -148,11 +148,11 @@
     {
       "name": "Nifty 50",
       "name_zh": null,
-      "close": 25526.0,
-      "daily_pct": 0.24,
+      "close": 25263.650390625,
+      "daily_pct": -1.03,
       "mtd_pct": -2.39,
       "ytd_pct": -2.31,
-      "closing_date": "2026-12-23"
+      "closing_date": "2026-12-24"
     },
     {
       "name": "S&P/ASX 200",
@@ -217,10 +217,10 @@
   "fx": [
     {
       "name": "DXY 美元指數",
-      "close": 106.236,
-      "daily_pct": -0.13,
-      "mtd_pct": 1.77,
-      "ytd_pct": 8.1,
+      "close": 106.309,
+      "daily_pct": -0.06,
+      "mtd_pct": 1.84,
+      "ytd_pct": 8.17,
       "closing_date": "2026-12-24"
     },
     {
@@ -307,11 +307,11 @@
     },
     {
       "name": "比特幣 (USD)",
-      "close": 47983.51953125,
-      "daily_pct": 6.67,
-      "mtd_pct": -19.4,
-      "ytd_pct": -45.17,
-      "closing_date": "2026-12-22"
+      "close": 46998.78515625,
+      "daily_pct": -2.05,
+      "mtd_pct": -21.06,
+      "ytd_pct": -46.29,
+      "closing_date": "2026-12-23"
     }
   ],
   "bond_etfs": [
@@ -409,5 +409,5 @@
       "is_reference": true
     }
   ],
-  "summary": "12/24 TAIEX 加權指數 +2.06%、12/23 PHLX Semiconductor +1.75%、12/23 DAX +1.41% 領漲；12/23 台指期(近月) -3.94%、12/23 Nikkei 225 -1.34% 走弱。"
+  "summary": "12/24 TAIEX 加權指數 +2.06%、12/23 PHLX Semiconductor +1.75%、12/23 DAX +1.41% 領漲；12/23 台指期(近月) -3.94%、12/24 Nifty 50 -1.03% 走弱。"
 }

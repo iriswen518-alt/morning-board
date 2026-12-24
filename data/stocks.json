@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:46:55+08:00",
+  "generated_at": "2026-12-24T18:04:22+08:00",
   "source": "finnhub (US price+daily) + Yahoo (US MTD/YTD) + TWSE (TW)",
   "us_stocks": [
     {
@@ -93,10 +93,10 @@
       "kind": "US",
       "price": 730.22,
       "change_pct": -0.25,
-      "mtd_pct": 15.56,
-      "ytd_pct": 10.9,
-      "perf_1y": 10.66,
-      "perf_3y": 107.15,
+      "mtd_pct": 15.27,
+      "ytd_pct": 10.62,
+      "perf_1y": 9.82,
+      "perf_3y": 106.63,
       "perf_5y": 117.58,
       "market_date": "2026-12-23",
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=META.US",
@@ -437,14 +437,14 @@
       "change_pct": 2.66,
       "mtd_pct": -7.02,
       "ytd_pct": 36.77,
-      "perf_1y": 42.14,
-      "perf_3y": 265.75,
-      "perf_5y": 251.82,
+      "perf_1y": 41.81,
+      "perf_3y": 264.89,
+      "perf_5y": 250.99,
       "market_date": "2026-12-24",
       "source_url": "https://tw.stock.yahoo.com/quote/2330.TW",
       "error": null,
-      "per": null,
-      "per_kind": null
+      "per": 21.02,
+      "per_kind": "trailing"
     },
     {
       "symbol": "2317",
@@ -454,14 +454,14 @@
       "change_pct": 2.51,
       "mtd_pct": -1.1,
       "ytd_pct": -2.39,
-      "perf_1y": -0.22,
-      "perf_3y": 115.94,
-      "perf_5y": 114.9,
+      "perf_1y": 0.45,
+      "perf_3y": 117.39,
+      "perf_5y": 116.35,
       "market_date": "2026-12-24",
       "source_url": "https://tw.stock.yahoo.com/quote/2317.TW",
       "error": null,
-      "per": null,
-      "per_kind": null
+      "per": 13.28,
+      "per_kind": "trailing"
     },
     {
       "symbol": "2454",
@@ -471,14 +471,14 @@
       "change_pct": 0.14,
       "mtd_pct": -12.02,
       "ytd_pct": 145.8,
-      "perf_1y": 156.16,
-      "perf_3y": 255.28,
-      "perf_5y": 215.62,
+      "perf_1y": 154.71,
+      "perf_3y": 253.27,
+      "perf_5y": 213.84,
       "market_date": "2026-12-24",
       "source_url": "https://tw.stock.yahoo.com/quote/2454.TW",
       "error": null,
-      "per": null,
-      "per_kind": null
+      "per": 56.46,
+      "per_kind": "trailing"
     },
     {
       "symbol": "2308",
@@ -488,14 +488,14 @@
       "change_pct": 4.55,
       "mtd_pct": -11.16,
       "ytd_pct": 7.48,
-      "perf_1y": 9.42,
-      "perf_3y": 240.95,
-      "perf_5y": 286.32,
+      "perf_1y": 8.38,
+      "perf_3y": 237.68,
+      "perf_5y": 282.62,
       "market_date": "2026-12-24",
       "source_url": "https://tw.stock.yahoo.com/quote/2308.TW",
       "error": null,
-      "per": null,
-      "per_kind": null
+      "per": 29.73,
+      "per_kind": "trailing"
     },
     {
       "symbol": "2382",
@@ -505,14 +505,14 @@
       "change_pct": 2.25,
       "mtd_pct": 6.67,
       "ytd_pct": 8.82,
-      "perf_1y": 10.23,
-      "perf_3y": 35.03,
-      "perf_5y": 221.55,
+      "perf_1y": 12.12,
+      "perf_3y": 37.35,
+      "perf_5y": 227.07,
       "market_date": "2026-12-24",
       "source_url": "https://tw.stock.yahoo.com/quote/2382.TW",
       "error": null,
-      "per": null,
-      "per_kind": null
+      "per": 11.81,
+      "per_kind": "trailing"
     },
     {
       "symbol": "2891",
@@ -522,14 +522,14 @@
       "change_pct": 2.17,
       "mtd_pct": -18.02,
       "ytd_pct": 12.35,
-      "perf_1y": 12.52,
-      "perf_3y": 103.23,
-      "perf_5y": 118.96,
+      "perf_1y": 12.13,
+      "perf_3y": 102.51,
+      "perf_5y": 118.18,
       "market_date": "2026-12-24",
       "source_url": "https://tw.stock.yahoo.com/quote/2891.TW",
       "error": null,
-      "per": null,
-      "per_kind": null
+      "per": 13.4,
+      "per_kind": "trailing"
     },
     {
       "symbol": "1301",
@@ -539,14 +539,14 @@
       "change_pct": 1.37,
       "mtd_pct": -5.6,
       "ytd_pct": 51.28,
-      "perf_1y": 48.18,
-      "perf_3y": -25.16,
-      "perf_5y": -43.37,
+      "perf_1y": 48.43,
+      "perf_3y": -25.03,
+      "perf_5y": -43.27,
       "market_date": "2026-12-24",
       "source_url": "https://tw.stock.yahoo.com/quote/1301.TW",
       "error": null,
-      "per": null,
-      "per_kind": null
+      "per": 22.05,
+      "per_kind": "trailing"
     }
   ]
 }
