@@ -1,11 +1,9 @@
 {
-  "news_date": "2026-12-24",
+  "news_date": "2026-12-25",
   "tldr": [
-    "台股重挫1,396點（-3.61%）收37,271點，兩日累跌近2,250點，美晶片管制與輝達遭降評衝擊權值股。",
-    "隔夜美股反彈，道瓊重返5萬點、輝達彈升4.4%，美中貿易休兵延長至明年7月。",
-    "輝達重查台鏈出貨與新合規審查，仍恐使AI伺服器交付遞延。",
-    "金管會預告鬆綁保險商品定價、同步嚴管通路費用，最快2027年3月底上路。",
-    "央行12月17日升息半碼至2.125%並鬆綁第二戶房貸；2027綜所稅基本生活費調高至22萬元。"
+    "台股12月24日大漲768點重返3萬8，台積電與電子權值股領軍，連假前量縮反彈。",
+    "AI需求延續，台灣主要IT廠月營收守穩2兆元，WSTS上修2026全球晶片銷售至約1.8兆美元。",
+    "央行預防性升息半碼至2.125%帶動利差題材，金管會財管2.0推升高資產AUM至2.55兆元。"
   ],
   "sections": [
     {
@@ -13,20 +11,20 @@
       "section_zh": "股市行情",
       "items": [
         {
-          "title_zh": "台股重挫1,396點、失守3萬8",
-          "title_en": "Taiwan shares plunge 1,396 points, lose the 38,000 level",
-          "summary_zh": "加權指數12月23日收37,271.13點，下跌1,396.36點、跌幅3.61%，成交約7,081億元。這是連續第二個交易日大跌，兩日累計下挫逾2,249點，接連跌破3萬9000與3萬8000兩道關卡。市場分析指向美國擴大管制輸往輝達的晶片、輝達遭調降評等及美股科技股走弱，壓抑台股權值表現。",
-          "summary_en": "The TAIEX tumbled 1,396.36 points, or 3.61%, to close at 37,271.13 on Dec 23, with turnover near NT$708 billion. It was the second straight sharp drop, bringing the two-day loss to about 2,250 points as the index broke below both the 39,000 and 38,000 marks. Analysts pointed to tighter U.S. curbs on Nvidia-bound chips, a downgrade of Nvidia and weakness in U.S. tech.",
-          "source_name": "華視新聞／中央社",
-          "source_url": "https://news.cts.com.tw/cna/money/202612/202612233115015.html"
+          "title_zh": "台股強彈768點重返3萬8　台積電領軍",
+          "title_en": "TAIEX rebounds 768 points to reclaim 38,000 as TSMC leads",
+          "summary_zh": "台股12月24日加權指數大漲768.89點（+2.06%），收在38,040.02點，重新站回38,000點大關。台積電上漲55元（+2.66%）至2,120元，領軍電子權值股反攻。成交值縮至約5,732億元，較前一交易日減少逾千億元，屬連假前量縮的反彈行情。",
+          "summary_en": "Taiwan's benchmark index jumped 768.89 points (+2.06%) on Dec 24 to close at 38,040.02, back above the 38,000 mark. TSMC climbed NT$55 (+2.66%) to NT$2,120, spearheading electronics heavyweights. Turnover shrank to about NT$573.2 billion, over NT$100 billion lighter than the prior session—a low-volume rebound heading into the long weekend.",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/afe/202612240146.aspx"
         },
         {
-          "title_zh": "台積電跌80元至2,065元、領跌權值",
-          "title_en": "TSMC drops 3.7% as chip-curb fears hit heavyweights",
-          "summary_zh": "台積電12月23日收2,065元，下跌80元、跌幅3.73%，是大盤重挫的主要拖累之一。隨美方擴大管制輸往輝達的AI晶片並調降輝達評等，市場對台灣半導體與AI伺服器供應鏈前景轉趨保守，資金自高本益比科技權值股撤出，拖累指數連兩個交易日重挫。",
-          "summary_en": "TSMC fell NT$80, or 3.73%, to NT$2,065 on Dec 23, a key drag on the benchmark as the two-day sell-off deepened. The slide tracked escalating U.S. export controls on Nvidia-bound AI chips and a downgrade of Nvidia, prompting funds to retreat from high-multiple tech names and pressuring the island's semiconductor and AI-server supply chain.",
-          "source_name": "放言 New-Reporter",
-          "source_url": "https://new-reporter.com/news/337281"
+          "title_zh": "電子權值股帶動反攻　聯發科走弱、期指大漲",
+          "title_en": "Electronics heavyweights drive rebound; MediaTek lags, futures jump",
+          "summary_zh": "本波反彈由電子權值股帶動，散熱與PCB族群跟漲，聯發科則相對走弱。台指期1月合約收38,306點、大漲942點，顯示連假前買氣偏多。惟成交量縮，外資多觀望、由內資接棒推升，盤面以權值股撐盤為主。",
+          "summary_en": "The bounce was powered by large-cap tech, with cooling-solution and PCB names following TSMC higher while MediaTek relatively underperformed. The January TAIEX futures settled up 942 points at 38,306, signalling firm pre-holiday sentiment. Thin turnover suggested foreign investors stayed on the sidelines, with domestic funds taking the lead in propping up index heavyweights.",
+          "source_name": "經濟日報",
+          "source_url": "https://money.udn.com/money/story/5607/9960254"
         }
       ]
     },
@@ -35,20 +33,20 @@
       "section_zh": "產業動態",
       "items": [
         {
-          "title_zh": "美管制輝達晶片 台AI伺服器出貨恐遞延",
-          "title_en": "U.S. chip-export curbs cloud Taiwan's AI-server shipments",
-          "summary_zh": "經濟部長龔明鑫坦言，美方擴大管制輝達AI晶片，相關產品須經美國審查後才能出口，台灣AI伺服器雖仍可出貨，但交期可能延後。他表示，重要業者11月出貨維持正常、部分甚至創高，目前尚未看到明年景氣下修跡象，但提醒業界須正視地緣政治帶來的合規與查核壓力。",
-          "summary_en": "Economic affairs minister Kung Ming-hsin acknowledged that tighter U.S. controls on Nvidia AI chips require American review before export, which could delay Taiwan-made AI servers even as shipments continue. Major makers' November shipments stayed normal and even hit records, with no sign yet of a 2027 downturn, he said, while urging the industry to face geopolitical compliance risks.",
-          "source_name": "ETtoday財經",
-          "source_url": "https://finance.ettoday.net/news/3285750"
+          "title_zh": "AI需求撐住台廠　IT業者月營收守穩2兆元",
+          "title_en": "AI demand keeps Taiwan IT makers' revenue above NT$2 trillion",
+          "summary_zh": "台灣19家主要IT廠11月合計營收較去年同月大增，月營收規模維持在新台幣2兆元以上，僅次於10月歷史次高。顯示AI建置潮延續，持續拉抬台灣硬體供應鏈，年底前出貨動能不墜，為電子類股提供營收面支撐。",
+          "summary_en": "Taiwan's 19 major IT manufacturers posted a sharp year-on-year jump in November revenue, keeping combined monthly sales above NT$2 trillion—second only to October's record—as AI demand stays strong, according to a Nikkei-cited report. The data underscore that the AI build-out continues to drive the island's hardware supply chain through year-end.",
+          "source_name": "科技新報",
+          "source_url": "https://finance.technews.tw/2026/12/22/ai-boom-taiwan-it-manufacturers-revenue-surge-record-high/"
         },
         {
-          "title_zh": "輝達嚴查台鏈出貨 牽動AI供應鏈",
-          "title_en": "Nvidia tightens scrutiny of the Taiwan supply chain",
-          "summary_zh": "報導指出，輝達正重新檢視從晶圓代工到伺服器組裝的台灣出貨，以確認符合美國出口管制；客戶須重新接受全球貿易合規審查，通常需8週甚至更久，恐使伺服器交付延後數月。直供美系雲端大廠的鴻海、廣達等衝擊有限，出貨集中東南亞的中小廠則面臨訂單延宕與查核壓力。",
-          "summary_en": "Reports say Nvidia is reviewing shipments through Taiwan, from wafer foundry to server assembly, to ensure compliance with U.S. export rules, with customers facing fresh global trade-compliance checks that can take eight weeks or more. Firms shipping directly to U.S. cloud giants see limited impact, while smaller assemblers routed via Southeast Asia face order delays.",
-          "source_name": "工商時報",
-          "source_url": "https://www.ctee.com.tw/news/20261212700013-431003"
+          "title_zh": "WSTS上修2026全球晶片銷售至約1.8兆美元",
+          "title_en": "WSTS lifts 2026 global chip-sales forecast toward US$1.8 trillion",
+          "summary_zh": "半導體產業統計組織（WSTS）上修2026年全球晶片銷售額至約1.8兆美元，並預估2027年有望突破2兆美元。法人看好台積電2奈米產能於2026年底倍增，GPU與ASIC需求同步成長，可望帶動台積電、鴻海等供應鏈持續受惠。",
+          "summary_en": "The World Semiconductor Trade Statistics body raised its 2026 global chip-sales forecast to about US$1.80 trillion and projected 2027 sales could top US$2 trillion. Analysts expect TSMC's 2-nanometer capacity to roughly double by end-2026, with both GPU and ASIC demand lifting the broader Taiwan supply chain including TSMC and Hon Hai.",
+          "source_name": "科技新報",
+          "source_url": "https://finance.technews.tw/2026/12/22/ai-boom-taiwan-it-manufacturers-revenue-surge-record-high/"
         }
       ]
     },
@@ -57,20 +55,20 @@
       "section_zh": "金融業",
       "items": [
         {
-          "title_zh": "金管會預告鬆綁保險商品創新審查",
-          "title_en": "FSC floats looser rules for insurance-product innovation",
-          "summary_zh": "金管會12月22日預告修正保險商品銷售前程序作業準則，放寬新保單定價須參考近3至5年經驗統計的限制，給予保險公司更大的商品設計與定價彈性，以鼓勵創新。新制最快2027年3月底上路，被視為壽險商品開發的重要鬆綁，實際影響仍待子法與送審細節定案。",
-          "summary_en": "Taiwan's Financial Supervisory Commission on Dec 22 pre-announced amendments to insurance pre-sale procedures, easing the rule that new policies be priced on three-to-five years of experience data and giving insurers more design and pricing flexibility. Aimed at spurring product innovation, the change could take effect as early as end-March 2027, pending sub-rules and filing details.",
-          "source_name": "商傳媒／PChome新聞",
-          "source_url": "https://news.pchome.com.tw/finance/sunmedia/20261223/index-79799988678768329003.html"
+          "title_zh": "央行預防性升息半碼至2.125%　放寬房市管制",
+          "title_en": "Central bank delivers pre-emptive quarter-click hike to 2.125%",
+          "summary_zh": "中央銀行12月17日升息半碼（0.125%），重貼現率升至2.125%，並同步放寬4項房市信用管制，12月18日生效。總裁楊金龍將此次定調為預防性升息。市場認為小幅升息有利銀行利差，為金融股獲利增添想像空間，而放寬管制也使房市衝擊相對有限。",
+          "summary_en": "Taiwan's central bank raised its rediscount rate by a quarter-click (0.125%) to 2.125% on Dec 17 and eased four property-market credit controls, with the changes taking effect Dec 18. Governor Yang Chin-long framed the move as a pre-emptive hike—a modest tightening that banks expect to support net-interest margins while limiting the impact on the housing market.",
+          "source_name": "TVBS",
+          "source_url": "https://news.tvbs.com.tw/money/4067007"
         },
         {
-          "title_zh": "金管會嚴管保險通路費用、違規最高罰600萬",
-          "title_en": "Regulator to ring-fence insurance distribution fees",
-          "summary_zh": "配合商品準則鬆綁，金管會同步要求保險公司分別控管業務員、銀行及保經代等通路費用，不得相互流用；若送審內容與實際執行不一致，違規者可處新台幣60萬至600萬元罰鍰。此舉旨在強化通路行為管理與費用透明，避免過度競爭墊高銷售成本並轉嫁保戶。",
-          "summary_en": "Alongside the easing, the FSC said insurers must separately control commissions paid to in-house agents, banks and brokers, barring any cross-use of these fee pools. Where filed terms diverge from actual practice, violators face fines of NT$600,000 to NT$6 million, part of a drive to strengthen conduct and distribution oversight.",
+          "title_zh": "惠譽估台灣銀行業2026放款成長升向10%",
+          "title_en": "Fitch sees bank loan growth climbing toward 10% in 2026",
+          "summary_zh": "惠譽預期台灣銀行業2026年放款成長率升向10%（2025年約6%），海外逾放小幅上升。法人看好中信金、兆豐金、上海商銀等金融股，主因升息預期與放款成長可望帶動2027年淨利息收入增長；惟長天期殖利率走高，使部分金融機構OCI部位評價承壓。",
+          "summary_en": "Fitch expects Taiwan banks' loan growth to climb toward 10% in 2026, up from about 6% in 2025, with overseas non-performing loans edging slightly higher. Analysts favour Chinatrust, Mega and SinoPac among financials, citing rate-hike expectations and loan growth lifting net-interest income into 2027, though rising long-dated yields pressure some OCI positions.",
           "source_name": "經濟日報",
-          "source_url": "https://udn.com/news/story/7239/9956539"
+          "source_url": "https://money.udn.com/money/amp/story/5613/9641802"
         }
       ]
     },
@@ -79,124 +77,20 @@
       "section_zh": "財富管理",
       "items": [
         {
-          "title_zh": "2027保險定價新制 醫療險影響最大",
-          "title_en": "2027 pricing overhaul seen reshaping insurance products",
-          "summary_zh": "媒體報導，金管會鬆綁保單定價規定最快2027年3月底上路，保險公司可更彈性訂價，其中以醫療險受影響最大，未來醫療保單設計與費率可能更多元、更具競爭力。對高資產族群與一般家庭的保障與資產傳承規劃而言，是值得留意的商品面變化，宜留意新制上路後的保費與條款調整空間。",
-          "summary_en": "Media report the FSC's pricing deregulation could launch as early as end-March 2027, letting insurers set premiums with greater flexibility. Health insurance is expected to be most affected, opening room for more tailored or competitively priced medical policies—an important shift for protection and legacy planning for high-net-worth and ordinary households alike.",
-          "source_name": "風傳媒",
-          "source_url": "https://www.storm.mg/lifestyle/11193636"
+          "title_zh": "金管會財管2.0擴容　高資產AUM達2.55兆元",
+          "title_en": "FSC's Wealth Management 2.0 lifts high-asset AUM to NT$2.55 trillion",
+          "summary_zh": "金管會「財管2.0」持續擴容，截至2026年4月底全台高資產客戶突破2.4萬人、資產管理規模（AUM）達新台幣2.55兆元。因主管機關取消AUM門檻、全面開放銀行申辦，目前已核准25家銀行辦理，私人銀行與高資產理財競爭加劇，商品線也擴及境外私募基金。",
+          "summary_en": "Under the FSC's \"Wealth Management 2.0\" programme, Taiwan's high-asset clients topped 24,000 by end-April 2026 with assets under management reaching about NT$2.55 trillion. After regulators scrapped the AUM threshold to open the business to all banks, 25 lenders are now approved, deepening competition in private banking and broadening product lines into offshore private funds.",
+          "source_name": "自由時報",
+          "source_url": "https://ec.ltn.com.tw/article/breakingnews/5487559"
         },
         {
-          "title_zh": "保費管理新規 找業務員買保單有望更便宜",
-          "title_en": "New fee rules could make buying via agents cheaper",
-          "summary_zh": "金管會祭出保險通路費用管理新規，要求各通路費用分別控管、不得流用，有助壓低部分保單內含的銷售成本，透過業務員投保的保費有機會更親民。對理財族而言，建議留意新制上路後不同通路的費率差異，依保障需求與成本比較，選擇合適的商品與投保管道。",
-          "summary_en": "Under the FSC's new distribution-fee management, tighter control of commissions may trim the cost loaded into some policies, potentially making coverage bought through agents more affordable. Buyers are advised to compare channels and watch how the rules reshape pricing once they take effect.",
-          "source_name": "經濟日報",
-          "source_url": "https://money.udn.com/money/story/5613/9956328"
-        }
-      ]
-    },
-    {
-      "section": "Tax & Regulations",
-      "section_zh": "稅務法規",
-      "items": [
-        {
-          "title_zh": "財政部公告2027綜所稅標準、基本生活費調高至22萬",
-          "title_en": "Finance Ministry sets 2027 income-tax thresholds, raising the basic living allowance",
-          "summary_zh": "財政部12月1日公告，2027年適用的每人基本生活費調高至22萬元，較前一年21.3萬元增加7,000元；每人免稅額維持10.1萬元，標準扣除額單身13.6萬元、有配偶27.2萬元。此依消費者物價指數連動調整，預估整體減稅利益約233億元，有助減輕中低所得家庭負擔。",
-          "summary_en": "On Dec 1 the ministry announced that the per-person basic living expense for 2027 rises to NT$220,000 from NT$213,000, with the basic exemption held at NT$101,000 and the standard deduction at NT$136,000 (single) / NT$272,000 (married). The CPI-linked adjustment is estimated to cut taxes by about NT$23.3 billion.",
-          "source_name": "經濟日報",
-          "source_url": "https://money.udn.com/money/story/7307/9913605"
-        },
-        {
-          "title_zh": "2027遺產、贈與、綜所稅同步調整、律師提醒勿急著轉財產",
-          "title_en": "Lawyers flag 2027 changes to estate, gift and income taxes",
-          "summary_zh": "隨2027年免稅額、扣除額調整，遺產稅與贈與稅相關門檻亦有變動。律師提醒，民眾切勿僅為節省約一成稅負而倉促移轉財產，應通盤考量贈與時點、免稅額度與整體課稅規則，並留意資產傳承的長期規劃，避免因小失大或觸及其他稅負。",
-          "summary_en": "Reports on the 2027 adjustments to exemptions and deductions note shifts across estate and gift taxes as well, prompting advisers to caution against rushing asset transfers just to save roughly 10% in tax. Households are urged to weigh gift timing, allowances and the full rules before restructuring wealth.",
-          "source_name": "風傳媒",
-          "source_url": "https://www.storm.mg/article/11187026"
-        }
-      ]
-    },
-    {
-      "section": "Macro & Policy",
-      "section_zh": "總經政策",
-      "items": [
-        {
-          "title_zh": "央行升息半碼、結束連十凍",
-          "title_en": "Central bank raises rates for first time since early 2024",
-          "summary_zh": "中央銀行12月17日理監事會決議升息半碼（0.125個百分點），重貼現率由2%升至2.125%，12月18日起實施，為2024年3月以來首次調整政策利率，結束連續十次按兵不動；背景是通膨連七個月高於2%。同次會議並放寬多項選擇性信用管制，包括取消自然人第二戶房貸成數上限，房市管制同步鬆綁。",
-          "summary_en": "At its Dec 17 board meeting Taiwan's central bank lifted the discount rate by a quarter-point to 2.125%, effective Dec 18, ending ten straight holds amid inflation running above 2% for seven months. It also eased several selective credit controls, including scrapping the loan-to-value cap on individuals' second homes.",
-          "source_name": "經濟日報",
-          "source_url": "https://udn.com/news/story/7239/9946684"
-        },
-        {
-          "title_zh": "央行升息、國銀存款利率同步調升",
-          "title_en": "Banks lift deposit rates after the policy move",
-          "summary_zh": "政策利率調升後，國銀陸續跟進，台灣銀行自12月21日起調升新台幣各天期存款牌告利率。存戶可望獲得略高的存款報酬，房貸與企業融資等借款成本則同步走高，顯示本次升息效果正逐步透過銀行體系傳導至實體資金市場，民眾宜留意利率變動對理財與還款的影響。",
-          "summary_en": "Following the rate increase, domestic banks began adjusting, with Bank of Taiwan raising posted NT-dollar deposit rates across tenors from Dec 21. Savers gain modestly higher returns while borrowers face firmer funding costs as the tightening filters through the banking system.",
-          "source_name": "Yahoo奇摩股市",
-          "source_url": "https://tw.stock.yahoo.com/news/%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF-%E5%9C%8B%E9%8A%80%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%8712-21%E8%B5%B7%E8%AA%BF%E6%95%B4-112248161.html"
-        }
-      ]
-    },
-    {
-      "section": "Global Markets",
-      "section_zh": "國際財經",
-      "items": [
-        {
-          "title_zh": "道瓊重返5萬點、美中貿易休兵延長半年",
-          "title_en": "Dow reclaims 50,000 as U.S.-China truce is extended",
-          "summary_zh": "台灣媒體報導，美股12月23日全面收紅、道瓊重新站上5萬點，主因美方同意將美中貿易休戰協議再延長約半年至明年7月10日。貿易緊張緩解加上半導體類股領漲，避險情緒降溫，全球股市同步走揚；台股投資人亦關注此一外部利多能否稍解市場對晶片管制的疑慮。",
-          "summary_en": "Taiwan media reported that Wall Street closed broadly higher on Dec 23, with the Dow back above 50,000, after Washington agreed to extend the U.S.-China trade truce by about half a year to July 10. Easing trade tension and a chip-led tech rally lifted sentiment across global equities.",
-          "source_name": "民視財經網",
-          "source_url": "https://finance.ftvnews.com.tw/news/detail/2026C24W0064"
-        },
-        {
-          "title_zh": "輝達強彈逾4%、Anthropic飆近11%",
-          "title_en": "Nvidia rebounds over 4%, Anthropic jumps near 11%",
-          "summary_zh": "台灣媒體報導，同一交易日輝達自遭調降評等的跌勢中強彈逾4%、回到約140.81美元，AI公司Anthropic更勁揚近11%。指標AI股回神支撐那斯達克上漲1.14%，台積電等台股ADR同步走高，但市場仍關注美國對AI晶片出口管制的後續發展與對台灣供應鏈的影響。",
-          "summary_en": "In the same session Nvidia bounced more than 4% to about $140.81, recovering from a rating-cut-driven slide, while AI firm Anthropic surged close to 11%, Taiwan media said. The rebound in marquee AI names underpinned the Nasdaq's 1.14% gain and buoyed Taiwanese tech ADRs.",
-          "source_name": "Yahoo奇摩股市",
-          "source_url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E4%BC%91%E5%85%B5%E5%BB%B6%E9%95%B7%E5%8D%8A%E5%B9%B4-%E9%81%93%E7%93%8A%E9%87%8D%E8%BF%945%E8%90%AC%E9%BB%9E-%E8%BC%9D%E9%81%94%E5%BC%B7%E5%BD%88%E9%80%BE4-anthropic%E9%A3%86%E8%BF%9111-214315592.html"
-        }
-      ]
-    },
-    {
-      "section": "International",
-      "section_zh": "國際",
-      "items": [
-        {
-          "title_zh": "美股收高、道瓊站上5萬點",
-          "title_en": "U.S. stocks close higher; Dow tops 50,000",
-          "summary_zh": "美股週三收紅，道瓊上漲325.23點、0.65%，收50,106.46點；標普500漲0.82%至7,378.44點，那斯達克漲1.14%至25,028.96點。輝達大漲4.36%至140.81美元，領軍晶片股反彈，年底行情增溫。",
-          "summary_en": "Wall Street advanced on Wednesday, with the Dow up 325.23 points, or 0.65%, to 50,106.46, the S&P 500 up 0.82% to 7,378.44 and the Nasdaq up 1.14% to 25,028.96. Nvidia rose 4.36% to 140.81, leading a chip rebound as a year-end rally gathered pace.",
-          "source_name": "Investing.com",
-          "source_url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-065-5103017"
-        },
-        {
-          "title_zh": "標普調降輝達信評、科技股挫跌",
-          "title_en": "S&P cuts Nvidia's credit rating, sparking a tech sell-off",
-          "summary_zh": "標普全球將輝達長期信用評等由AA調降至AA-，美股週二收低。輝達下跌4.60%至134.93美元，拖累那斯達克下跌1.08%至24,745.98點；標普500跌0.42%，道瓊微跌0.04%至49,781.23點，晶片股成重災區。",
-          "summary_en": "Stocks slipped Tuesday after S&P Global lowered Nvidia's long-term credit rating to AA- from AA. Nvidia fell 4.60% to 134.93, dragging the Nasdaq down 1.08% to 24,745.98; the S&P 500 lost 0.42% and the Dow eased 0.04% to 49,781.23.",
-          "source_name": "Investing.com",
-          "source_url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-004-5101129"
-        },
-        {
-          "title_zh": "美10年期公債殖利率升至5.02%",
-          "title_en": "10-year Treasury yield rises to 5.02% as inflation stays elevated",
-          "summary_zh": "美國10年期公債殖利率小升至5.02%，2年期升至4.863%；據CME FedWatch，交易員押注聯準會下月升息1碼的機率約85%。通膨居高不下持續壓抑債市，殖利率維持在多年高檔。",
-          "summary_en": "The 10-year yield edged up to 5.02% and the 2-year to 4.863% as traders priced an 85% chance of a quarter-point Fed rate hike next month, per CME FedWatch. Persistently high inflation kept pressure on bonds.",
-          "source_name": "CNBC",
-          "source_url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
-        },
-        {
-          "title_zh": "德國DAX收漲1.44%、創一個月新高",
-          "title_en": "Germany's DAX closes up 1.44% at a one-month high",
-          "summary_zh": "歐股週三走高，德國DAX指數上漲1.44%、創一個月新高，MDAX漲1.20%、TecDAX漲1.04%。防務與工業股領漲，萊茵金屬（Rheinmetall）上漲3.56%至824.30歐元，帶動法蘭克福股市上漲家數明顯多於下跌。",
-          "summary_en": "European equities rallied Wednesday, with the DAX rising 1.44% to a fresh one-month high, the MDAX up 1.20% and the TecDAX up 1.04%. Rheinmetall led gainers, climbing 3.56% to 824.30 as defense and industrial names advanced.",
-          "source_name": "Investing.com",
-          "source_url": "https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-144-5102680"
+          "title_zh": "KPMG：台灣億元級高資產族群2026續增、ETF領軍",
+          "title_en": "KPMG: Taiwan's NT$100m-plus wealth cohort to grow in 2026, ETFs lead",
+          "summary_zh": "KPMG 2026台灣財富管理報告估計，資產逾新台幣1億元的高資產人士2025年約11.8萬人、合計持有43.7兆元，2026年將增至約12.4萬人。ETF與高資產理財仍是推升市場規模的主要引擎；超高資產客群跨境配置漸成常態，境內外基金、保險等財管業務資產規模同步成長。",
+          "summary_en": "KPMG's 2026 Taiwan wealth report estimates about 118,000 individuals held assets above NT$100 million in 2025, totalling NT$43.7 trillion, rising to roughly 124,000 in 2026. ETFs and high-net-worth services remain key growth engines, while cross-border allocation is becoming the norm among ultra-high-net-worth clients, with onshore and offshore funds and insurance all expanding.",
+          "source_name": "KPMG",
+          "source_url": "https://kpmg.com/tw/zh/insights/2026/06/taiwan-wealth-management-report-2026.html"
         }
       ]
     }
