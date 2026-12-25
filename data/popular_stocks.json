@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:11:35+08:00",
+  "generated_at": "2026-12-25T20:36:10+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -17,6 +17,20 @@
       "error": null
     },
     {
+      "symbol": "KLAC",
+      "name_zh": "科磊",
+      "kind": "US",
+      "price": 138.6,
+      "change_pct": -1.4,
+      "mtd_pct": -5.05,
+      "ytd_pct": 14.07,
+      "market_date": "2026-12-24",
+      "per": 34.8319,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=KLAC.US",
+      "error": null
+    },
+    {
       "symbol": "GME",
       "name_zh": "GameStop",
       "kind": "US",
@@ -28,6 +42,34 @@
       "per": 12.7187,
       "per_kind": "trailing",
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=GME.US",
+      "error": null
+    },
+    {
+      "symbol": "O",
+      "name_zh": "Realty Income",
+      "kind": "US",
+      "price": 59.93,
+      "change_pct": 1.4,
+      "mtd_pct": 0.52,
+      "ytd_pct": 6.32,
+      "market_date": "2026-12-24",
+      "per": 41.456,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=O.US",
+      "error": null
+    },
+    {
+      "symbol": "ONDS",
+      "name_zh": "Ondas",
+      "kind": "US",
+      "price": 5.17,
+      "change_pct": 10,
+      "mtd_pct": 26.72,
+      "ytd_pct": -47.03,
+      "market_date": "2026-12-24",
+      "per": 24.7154,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ONDS.US",
       "error": null
     },
     {
@@ -45,17 +87,17 @@
       "error": null
     },
     {
-      "symbol": "ONDS",
-      "name_zh": "Ondas",
+      "symbol": "ET",
+      "name_zh": "Energy Transfer LP",
       "kind": "US",
-      "price": 5.17,
-      "change_pct": 10,
-      "mtd_pct": 26.72,
-      "ytd_pct": -47.03,
+      "price": 19.63,
+      "change_pct": 2.13,
+      "mtd_pct": 2.08,
+      "ytd_pct": 19.04,
       "market_date": "2026-12-24",
-      "per": 24.7154,
+      "per": 12.0832,
       "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ONDS.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ET.US",
       "error": null
     },
     {
