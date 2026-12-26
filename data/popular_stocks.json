@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:42:34+08:00",
+  "generated_at": "2026-12-26T19:56:46+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -56,6 +56,34 @@
       "per": 16.7909,
       "per_kind": "trailing",
       "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BA.US",
+      "error": null
+    },
+    {
+      "symbol": "BE",
+      "name_zh": "Bloom Energy",
+      "kind": "US",
+      "price": 212.42,
+      "change_pct": -2.34,
+      "mtd_pct": 10.39,
+      "ytd_pct": 144.47,
+      "market_date": "2026-12-24",
+      "per": 121.1705,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=BE.US",
+      "error": null
+    },
+    {
+      "symbol": "TQQQ",
+      "name_zh": "ProShares UltraPro QQQ",
+      "kind": "US",
+      "price": 54.49,
+      "change_pct": 1.43,
+      "mtd_pct": 8.18,
+      "ytd_pct": 3.36,
+      "market_date": "2026-12-24",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=TQQQ.US",
       "error": null
     },
     {
