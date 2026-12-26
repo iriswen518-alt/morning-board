@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:56:46+08:00",
+  "generated_at": "2026-12-26T21:05:43+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -59,6 +59,34 @@
       "error": null
     },
     {
+      "symbol": "XOM",
+      "name_zh": "艾克森美孚",
+      "kind": "US",
+      "price": 160.16,
+      "change_pct": 0.62,
+      "mtd_pct": -0.83,
+      "ytd_pct": 33.09,
+      "market_date": "2026-12-24",
+      "per": 17.0507,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=XOM.US",
+      "error": null
+    },
+    {
+      "symbol": "CVX",
+      "name_zh": "雪佛龍",
+      "kind": "US",
+      "price": 209.73,
+      "change_pct": 0.59,
+      "mtd_pct": -1.07,
+      "ytd_pct": 37.61,
+      "market_date": "2026-12-24",
+      "per": 15.2805,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=CVX.US",
+      "error": null
+    },
+    {
       "symbol": "BE",
       "name_zh": "Bloom Energy",
       "kind": "US",
@@ -73,17 +101,31 @@
       "error": null
     },
     {
-      "symbol": "TQQQ",
-      "name_zh": "ProShares UltraPro QQQ",
+      "symbol": "ORCL",
+      "name_zh": "甲骨文",
       "kind": "US",
-      "price": 54.49,
-      "change_pct": 1.43,
-      "mtd_pct": 8.18,
-      "ytd_pct": 3.36,
+      "price": 120.04,
+      "change_pct": 1.88,
+      "mtd_pct": 8.69,
+      "ytd_pct": -38.41,
       "market_date": "2026-12-24",
-      "per": null,
-      "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=TQQQ.US",
+      "per": 21.3373,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ORCL.US",
+      "error": null
+    },
+    {
+      "symbol": "ABBV",
+      "name_zh": "艾伯維",
+      "kind": "US",
+      "price": 292.62,
+      "change_pct": 0.65,
+      "mtd_pct": 0.52,
+      "ytd_pct": 28.07,
+      "market_date": "2026-12-24",
+      "per": 50.0135,
+      "per_kind": "trailing",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ABBV.US",
       "error": null
     },
     {
