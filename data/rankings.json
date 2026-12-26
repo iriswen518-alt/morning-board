@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T20:02:34+08:00",
+  "generated_at": "2026-12-26T11:56:25+08:00",
   "tw": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "top_marketcap": [
       {
         "symbol": "2330",
@@ -646,7 +646,7 @@
     ]
   },
   "us": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "top_marketcap": [
       {
         "symbol": "AAPL",
@@ -1097,6 +1097,19 @@
         "source_url": "https://finance.yahoo.com/quote/XLF"
       },
       {
+        "symbol": "XLY",
+        "name": "State Street Consumer Discretio",
+        "price": 119.01,
+        "daily_pct": 3.16,
+        "market_cap": null,
+        "pe": null,
+        "pe_kind": null,
+        "mtd_pct": -1.06,
+        "ytd_pct": -0.33,
+        "yahoo": "XLY",
+        "source_url": "https://finance.yahoo.com/quote/XLY"
+      },
+      {
         "symbol": "VOO",
         "name": "Vanguard S&P 500 ETF",
         "price": 680.68,
@@ -1123,6 +1136,19 @@
         "source_url": "https://finance.yahoo.com/quote/ARKK"
       },
       {
+        "symbol": "SPY",
+        "name": "State Street SPDR S&P 500 ETF T",
+        "price": 740.23,
+        "daily_pct": 2.93,
+        "market_cap": null,
+        "pe": null,
+        "pe_kind": null,
+        "mtd_pct": 1.0,
+        "ytd_pct": 8.55,
+        "yahoo": "SPY",
+        "source_url": "https://finance.yahoo.com/quote/SPY"
+      },
+      {
         "symbol": "DIA",
         "name": "State Street SPDR Dow Jones Ind",
         "price": 504.53,
@@ -1147,32 +1173,6 @@
         "ytd_pct": 8.78,
         "yahoo": "VTI",
         "source_url": "https://finance.yahoo.com/quote/VTI"
-      },
-      {
-        "symbol": "XLB",
-        "name": "State Street Materials Select S",
-        "price": 49.73,
-        "daily_pct": 2.6,
-        "market_cap": null,
-        "pe": null,
-        "pe_kind": null,
-        "mtd_pct": -4.07,
-        "ytd_pct": 9.66,
-        "yahoo": "XLB",
-        "source_url": "https://finance.yahoo.com/quote/XLB"
-      },
-      {
-        "symbol": "XLU",
-        "name": "State Street Utilities Select S",
-        "price": 43.69,
-        "daily_pct": 2.27,
-        "market_cap": null,
-        "pe": null,
-        "pe_kind": null,
-        "mtd_pct": 0.3,
-        "ytd_pct": 2.34,
-        "yahoo": "XLU",
-        "source_url": "https://finance.yahoo.com/quote/XLU"
       }
     ],
     "sectors": [
@@ -1231,6 +1231,20 @@
         "yahoo": "XLF",
         "source_url": "https://finance.yahoo.com/quote/XLF",
         "name_zh": "金融"
+      },
+      {
+        "symbol": "XLY",
+        "name": "State Street Consumer Discretio",
+        "price": 119.01,
+        "daily_pct": 3.16,
+        "market_cap": null,
+        "pe": null,
+        "pe_kind": null,
+        "mtd_pct": -1.06,
+        "ytd_pct": -0.33,
+        "yahoo": "XLY",
+        "source_url": "https://finance.yahoo.com/quote/XLY",
+        "name_zh": "非必需消費"
       },
       {
         "symbol": "XLB",
