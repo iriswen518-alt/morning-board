@@ -1,5 +1,5 @@
 {
-  "closing_date": "2026-12-25",
+  "closing_date": "2026-12-28",
   "indices": [
     {
       "name": "S&P 500",
@@ -85,7 +85,7 @@
     {
       "name": "TAIEX 加權指數",
       "name_zh": null,
-      "close": 38040.02,
+      "close": 38040.01953125,
       "daily_pct": 2.06,
       "mtd_pct": -7.49,
       "ytd_pct": 31.34,
@@ -94,11 +94,11 @@
     {
       "name": "OTC 櫃買加權",
       "name_zh": null,
-      "close": 290.22,
-      "daily_pct": 0.1,
+      "close": null,
+      "daily_pct": null,
       "mtd_pct": null,
       "ytd_pct": null,
-      "closing_date": "2026-12-24"
+      "closing_date": null
     },
     {
       "name": "台指期(近月)",
@@ -112,20 +112,20 @@
     {
       "name": "KOSPI",
       "name_zh": null,
-      "close": 5246.43017578125,
-      "daily_pct": 0.44,
+      "close": 5064.32,
+      "daily_pct": -3.47,
       "mtd_pct": 0.48,
       "ytd_pct": 24.49,
-      "closing_date": "2026-12-24"
+      "closing_date": "2026-12-25"
     },
     {
       "name": "Hang Seng 恆生",
       "name_zh": null,
-      "close": 22697.41015625,
-      "daily_pct": 0.46,
+      "close": 22227.41,
+      "daily_pct": -2.07,
       "mtd_pct": -0.9,
       "ytd_pct": -11.44,
-      "closing_date": "2026-12-24"
+      "closing_date": "2026-12-25"
     },
     {
       "name": "Shanghai 上證",
@@ -139,11 +139,11 @@
     {
       "name": "CSI 300 滬深300",
       "name_zh": null,
-      "close": 3902.84228515625,
+      "close": 3901.923583984375,
       "daily_pct": null,
       "mtd_pct": null,
       "ytd_pct": null,
-      "closing_date": "2026-12-25"
+      "closing_date": "2026-12-28"
     },
     {
       "name": "Nifty 50",
@@ -175,35 +175,35 @@
     },
     {
       "name": "US 2-Year",
-      "yield_pct": 4.85,
-      "daily_bps": -1.0,
+      "yield_pct": 4.84,
+      "daily_bps": -2.0,
       "mtd_bps": 11.0,
       "ytd_bps": 138.0,
-      "closing_date": "2026-12-24"
+      "closing_date": "2026-12-28"
     },
     {
       "name": "Germany 10-Year",
-      "yield_pct": 3.3,
-      "daily_bps": 1.55,
+      "yield_pct": 3.26,
+      "daily_bps": 0.6,
       "mtd_bps": -1.37,
       "ytd_bps": 34.73,
-      "closing_date": "2026-12-23"
+      "closing_date": "2026-12-28"
     },
     {
       "name": "Japan 10-Year",
-      "yield_pct": 2.77,
-      "daily_bps": 0.0,
-      "mtd_bps": 6.4,
-      "ytd_bps": 70.8,
-      "closing_date": "2026-12-24"
+      "yield_pct": 2.72,
+      "daily_bps": -0.2,
+      "mtd_bps": 5.5,
+      "ytd_bps": 69.9,
+      "closing_date": "2026-12-28"
     },
     {
       "name": "UK 10-Year",
       "yield_pct": 5.04,
-      "daily_bps": 6.88,
+      "daily_bps": -2.1,
       "mtd_bps": -12.84,
       "ytd_bps": 46.86,
-      "closing_date": "2026-12-17"
+      "closing_date": "2026-12-28"
     },
     {
       "name": "TW 10-Year",
@@ -219,8 +219,8 @@
       "name": "DXY 美元指數",
       "close": 105.72,
       "daily_pct": -0.32,
-      "mtd_pct": 1.6,
-      "ytd_pct": 7.92,
+      "mtd_pct": 1.81,
+      "ytd_pct": 8.14,
       "closing_date": "2026-12-25"
     },
     {
@@ -257,11 +257,11 @@
     },
     {
       "name": "USD/TWD 新台幣",
-      "close": 32.983001708984375,
-      "daily_pct": -0.21,
-      "mtd_pct": -0.01,
-      "ytd_pct": 5.57,
-      "closing_date": "2026-12-26"
+      "close": 33.0536994934082,
+      "daily_pct": -0.07,
+      "mtd_pct": 0.2,
+      "ytd_pct": 5.79,
+      "closing_date": "2026-12-24"
     },
     {
       "name": "JPY/TWD 日圓兌台幣",
@@ -275,35 +275,35 @@
   "commodities": [
     {
       "name": "黃金 (USD/oz)",
-      "close": 3651.5,
-      "daily_pct": 0.91,
-      "mtd_pct": -0.39,
-      "ytd_pct": -15.89,
-      "closing_date": "2026-12-24"
+      "close": 3625.10009765625,
+      "daily_pct": -0.59,
+      "mtd_pct": -1.11,
+      "ytd_pct": -16.49,
+      "closing_date": "2026-12-27"
     },
     {
       "name": "白銀 (USD/oz)",
-      "close": 42.810001373291016,
-      "daily_pct": 3.25,
-      "mtd_pct": -0.25,
-      "ytd_pct": -38.96,
-      "closing_date": "2026-12-24"
+      "close": 42.31999969482422,
+      "daily_pct": -0.25,
+      "mtd_pct": -1.39,
+      "ytd_pct": -39.66,
+      "closing_date": "2026-12-27"
     },
     {
       "name": "WTI 原油 (USD/bbl)",
-      "close": 80.62999725341797,
-      "daily_pct": -0.81,
-      "mtd_pct": -2.15,
-      "ytd_pct": 40.42,
-      "closing_date": "2026-12-24"
+      "close": 80.86000061035156,
+      "daily_pct": -0.09,
+      "mtd_pct": -1.87,
+      "ytd_pct": 40.82,
+      "closing_date": "2026-12-27"
     },
     {
       "name": "布蘭特原油 (USD/bbl)",
-      "close": 87.94000244140625,
-      "daily_pct": -2.99,
-      "mtd_pct": -8.07,
-      "ytd_pct": 44.52,
-      "closing_date": "2026-12-24"
+      "close": 88.08999633789062,
+      "daily_pct": -2.98,
+      "mtd_pct": -7.91,
+      "ytd_pct": 44.77,
+      "closing_date": "2026-12-27"
     },
     {
       "name": "比特幣 (USD)",
@@ -394,8 +394,8 @@
     "yield_curve_10y2y": 0.18,
     "yield_curve_10y2y_bps": 18,
     "curve_shape": "正斜率",
-    "dxy": 106.05999755859375,
-    "dxy_daily_pct": -0.29,
+    "dxy": 106.2750015258789,
+    "dxy_daily_pct": 0.2,
     "closing_date": "2026-12-24"
   },
   "fedwatch": [
@@ -409,5 +409,5 @@
       "is_reference": true
     }
   ],
-  "summary": "12/24 台指期(近月) +2.52%、12/24 TAIEX 加權指數 +2.06%、12/23 DAX +1.41% 領漲；12/24 Nifty 50 -0.96%、12/24 PHLX Semiconductor -0.90% 走弱。"
+  "summary": "12/24 台指期(近月) +2.52%、12/24 TAIEX 加權指數 +2.06%、12/23 DAX +1.41% 領漲；12/25 KOSPI -3.47%、12/25 Hang Seng 恆生 -2.07% 走弱。"
 }
