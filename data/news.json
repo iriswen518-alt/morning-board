@@ -3,7 +3,9 @@
   "tldr": [
     "台股12月28日量縮收37,870點、跌169.68點，台積電平盤守2,120元。",
     "上市金控11月獲利年減逾6成，惟前11月累計6,906億元創同期新高。",
-    "AI供應鏈因材料與記憶體成本上揚續受矚目，高股息與債券ETF年底持續吸引收益型資金。"
+    "美股週一收黑（道瓊50,481.92、標普7,418.97、那指25,090.63），受晶片管制疑慮與美軍攻擊古巴拖累。",
+    "央行12月17日升息至2.125%，預估通膨破2%，並示警AI時代五大風險。",
+    "布蘭特原油因中東供應風險守在約91美元，全球債市賣壓推升美10年期殖利率逼近5%。"
   ],
   "sections": [
     {
@@ -91,6 +93,114 @@
           "summary_en": "Bond ETFs that went ex-dividend in early December carried annualized yields ranging roughly 4.6% to 8.7%, though some sub-scale products face delisting—a risk investors are warned to watch. Fund flows favored investment-grade credit, with IG bond ETFs attracting about NT$133.8 billion of net inflows, as yield-seeking capital leaned toward credit over long-dated US Treasuries amid an uncertain rate path.",
           "source_name": "今周刊",
           "source_url": "https://www.businesstoday.com.tw/article/category/183013/post/202612100010/"
+        }
+      ]
+    },
+    {
+      "section": "Tax & Regulations",
+      "section_zh": "稅務法規",
+      "items": [
+        {
+          "title_zh": "金管會預告TISA租稅優惠 每人年投2.4萬可抵稅",
+          "title_en": "FSC floats tax breaks for new Taiwan Individual Savings Accounts",
+          "summary_zh": "金管會預告《證券投資信託及顧問法》修法草案，將台灣個人投資儲蓄帳戶(TISA)納入租稅優惠：納稅義務人本人、配偶及受扶養未成年子女，每人每年投資上限2.4萬元，可自當年度綜合所得總額減除，優惠暫訂自2027年元旦起、仍待立法院審議，盼深化長期理財與退休準備。",
+          "summary_en": "The FSC has previewed amendments to the Securities Investment Trust and Consulting Act to grant tax incentives for Taiwan Individual Savings Accounts (TISA). Taxpayers, spouses and dependent minor children could each deduct up to NT$24,000 of annual investment from gross consolidated income, tentatively from Jan 1, 2027, pending legislative approval—aimed at deepening long-term retail investment.",
+          "source_name": "經濟日報",
+          "source_url": "https://money.udn.com/money/story/5613/9817553"
+        },
+        {
+          "title_zh": "證交稅停徵擬延長10年 擴及主動式債券ETF",
+          "title_en": "Cabinet backs extending securities-transaction-tax waiver for bond ETFs",
+          "summary_zh": "行政院會通過《證券交易稅條例》修正草案，將公司債、金融債券及被動式債券ETF受益憑證停徵證交稅的實施期間再延長10年，並擴大納入主動式債券ETF。另當沖交易稅減半（千分之1.5）優惠延長至2027年底，兩項措施有助維繫債市與現股當沖的交易動能及市場流動性。",
+          "summary_en": "The Executive Yuan approved draft amendments to the Securities Transaction Tax Act, extending for 10 years the suspension of the transaction tax on corporate bonds, financial debentures and passive bond-ETF beneficiary certificates, and broadening it to cover active bond ETFs. Separately, the halved day-trading tax rate (0.15%) runs through end-2027, supporting market liquidity.",
+          "source_name": "經濟日報",
+          "source_url": "https://money.udn.com/money/story/5613/9913816"
+        }
+      ]
+    },
+    {
+      "section": "Macro & Policy",
+      "section_zh": "總經政策",
+      "items": [
+        {
+          "title_zh": "央行再升息 重貼現率升至2.125% 通膨估破2%",
+          "title_en": "Taiwan's central bank raises rates again and flags inflation above 2%",
+          "summary_zh": "央行12月17日理監事會議升息半碼，重貼現率升至2.125%，並指AI與高效能運算帶動的出口與投資動能強勁。央行預估今明兩年通膨率均逾2%；彭博報導指市場已充分反映2027年底前再升息半碼的預期，顯示升息循環延續、政策維持偏緊基調，資金成本上行將牽動股債評價。",
+          "summary_en": "At its Dec 17 board meeting, Taiwan's central bank (CBC) raised the discount rate by a quarter-point to 2.125%, citing strong AI- and HPC-driven exports and investment. It projected inflation above 2% for both this year and next, and markets—per Bloomberg—have fully priced another half-point of tightening by end-2027, signaling a prolonged hawkish stance that will keep lifting funding costs.",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/afe/202612233004.aspx"
+        },
+        {
+          "title_zh": "央行示警AI五大風險 憂中國排擠台廠訂單",
+          "title_en": "CBC warns of five AI-era risks, including order diversion from China",
+          "summary_zh": "央行揭示AI發展的五大風險，提醒中國積極擴張非美市場恐排擠台廠訂單。另包括AI投資報酬能否與投入規模相符、美國加強科技出口管制，以及主要央行緊縮程度等變數，均可能影響台灣出口動能。央行總裁認為近期AI產業風波應不致改變整體出口需求，但提醒須留意結構性變化。",
+          "summary_en": "Taiwan's central bank highlighted five risks tied to the AI boom, warning that China's push to expand in non-US markets could crowd out orders for Taiwanese suppliers. It also cited uncertainty over whether AI investment returns will match outlays, tighter US tech-export controls, and major central banks' tightening—factors that could temper Taiwan's export momentum into 2027.",
+          "source_name": "中央社",
+          "source_url": "https://www.cna.com.tw/news/afe/202612210081.aspx"
+        }
+      ]
+    },
+    {
+      "section": "Global Markets",
+      "section_zh": "國際財經",
+      "items": [
+        {
+          "title_zh": "美通膨使Fed維持鷹派 亞股承壓",
+          "title_en": "US inflation keeps the Fed on a hawkish path, pressuring Asian equities",
+          "summary_zh": "台灣媒體報導，美國11月CPI月減0.1%、核心CPI月增0.2%，通膨仍高於目標，期貨市場對2027年初聯準會升息的押注升至近八成。降息預期轉冷削弱風險胃納，亞股（含台股）走弱。市場聚焦美債殖利率、匯率與外資動向，Fed政策路徑成為左右全球股市年底表現的關鍵變數。",
+          "summary_en": "Taiwan media report that US November CPI fell 0.1% month-on-month while core CPI rose 0.2%, keeping inflation above target and pushing futures-market bets on a Fed rate hike by early 2027 toward 80%. The cooling of easing hopes dented risk appetite, with Asian equities—including Taiwan shares—turning softer as investors tracked yields, the currency and foreign fund flows.",
+          "source_name": "Yahoo奇摩股市",
+          "source_url": "https://tw.stock.yahoo.com/news/fed%E9%99%8D%E6%81%AF%E9%A0%90%E6%9C%9F%E8%BD%89%E5%86%B7-%E4%BA%9E%E8%82%A1%E5%85%A8%E5%80%92-201000831.html"
+        },
+        {
+          "title_zh": "美中貿易休兵延長6個月 激勵亞股",
+          "title_en": "US–China trade-truce extension buoyed Asian markets this holiday week",
+          "summary_zh": "耶誕假期週稍早，在美中同意將貿易休兵延長六個月至2027年7月、加上美股走揚帶動下，亞股一度走高。此一緩和降低出口導向亞洲市場對關稅升級的疑慮；惟隨後晶片出口管制與債券殖利率走高重新主導盤勢，市場情緒再度轉趨保守，顯示貿易與科技政策仍是區域股市主軸。",
+          "summary_en": "Earlier in the holiday-shortened week, Asian shares advanced after Washington and Beijing agreed to extend their trade truce by six months to July 2027, alongside a rally on Wall Street. The détente eased tariff-escalation fears across export-reliant Asian markets, though sentiment later cooled as chip-export restrictions and rising bond yields returned to the fore.",
+          "source_name": "U.S. News",
+          "source_url": "https://www.usnews.com/news/business/articles/2026-12-24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks"
+        }
+      ]
+    },
+    {
+      "section": "International",
+      "section_zh": "國際",
+      "items": [
+        {
+          "title_zh": "晶片管制與美攻擊古巴 美股收黑 (2026-12-28)",
+          "title_en": "Wall Street slips as chip-curb worries and a US strike on Cuba sap risk appetite (2026-12-28)",
+          "summary_zh": "美股週一收低，道瓊跌0.11%至50,481.92點、標普500跌0.16%至7,418.97點、那斯達克跌0.38%至25,090.63點。市場消化中國晶片管制即將立法生效的衝擊，科技股領跌；加上美軍對古巴發動攻擊、升高地緣政治不確定性，年底避險情緒升溫。",
+          "summary_en": "US stocks closed lower Monday: the Dow eased 0.11% to 50,481.92, the S&P 500 fell 0.16% to 7,418.97 and the Nasdaq dropped 0.38% to 25,090.63. Tech led the retreat as traders weighed impending China chip restrictions becoming law, while US military strikes on Cuba added geopolitical uncertainty into the year-end.",
+          "source_name": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+          "published": "2026-12-28"
+        },
+        {
+          "title_zh": "荷莫茲風險撐盤 布蘭特守在91美元 (2026-12-28)",
+          "title_en": "Oil holds near $91 Brent as Hormuz risks offset US–Iran diplomacy (2026-12-28)",
+          "summary_zh": "布蘭特原油週一約在每桶90.7至91美元、西德州中質油約81美元；儘管美伊持續外交斡旋，中東荷莫茲海峽供應風險仍支撐油價。近兩週油價走高，布蘭特2026年全年漲幅上看約48%，為2021年以來最大年度漲幅，反映地緣與供需拉鋸下能源價格仍具韌性。",
+          "summary_en": "Brent crude traded around $90.7–$91 and WTI near $81 on Monday, steadied by persistent Middle East supply risks around the Strait of Hormuz even as US–Iran diplomatic efforts continued. Prices have climbed over the past two weeks, leaving Brent on track for a roughly 48% gain in 2026, its biggest annual rise since 2021.",
+          "source_name": "HDFC Sky",
+          "source_url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push",
+          "published": "2026-12-28"
+        },
+        {
+          "title_zh": "川普放行晶片出口法案 亞股科技領跌 (2026-12-27)",
+          "title_en": "Asian stocks slide on chip curbs as Trump lets export bill become law (2026-12-27)",
+          "summary_zh": "川普表示將不簽署但放行一項收緊晶片出口規則的法案後，亞股走低、晶片股領跌。日本日經225指數跌0.4%至60,009.59點、香港恆生指數跌1.0%至22,474.41點，投資人調節區域科技股部位，反映市場對出口管制升級與供應鏈影響的疑慮升高。",
+          "summary_en": "Asian shares fell with chip names leading losses after President Trump said he would not sign but would allow a bill tightening chip export rules to become law. Tokyo's Nikkei 225 slipped 0.4% to 60,009.59 and Hong Kong's Hang Seng dropped 1.0% to 22,474.41, as investors trimmed risk across the region's technology sector.",
+          "source_name": "Yahoo Finance UK",
+          "source_url": "https://uk.finance.yahoo.com/news/asian-stocks-sink-trump-allow-024553879.html",
+          "published": "2026-12-27"
+        },
+        {
+          "title_zh": "全球債市賣壓 美10年期殖利率逼近5% (2026-12-27)",
+          "title_en": "Global bond sell-off lifts 10-year yield near 5% as inflation lingers (2026-12-27)",
+          "summary_zh": "在全球債券遭拋售、油價回落下亞股漲跌互見，美國10年期公債殖利率逼近5%，高於一週前約4.98%。通膨仍高於聯準會目標，使殖利率續承上行壓力、收緊金融環境，並壓抑利率敏感的成長股。年底資金對利率路徑與通膨黏性保持高度警覺。",
+          "summary_en": "Asian shares were mixed after a global bond sell-off and a pullback in oil prices, with the US 10-year Treasury yield hovering near 5% versus about 4.98% a week earlier. Inflation remaining above the Federal Reserve's target kept upward pressure on yields, tightening financial conditions and weighing on rate-sensitive equities heading into year-end.",
+          "source_name": "WUSA9 / AP",
+          "source_url": "https://www.wusa9.com/article/syndication/associatedpress/asian-shares-are-mixed-after-global-bond-sell-off-and-drop-in-oil-prices/616-dae8d73f-4762-437a-b771-ecd0a01898f1",
+          "published": "2026-12-27"
         }
       ]
     }
