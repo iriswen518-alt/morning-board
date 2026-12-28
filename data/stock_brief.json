@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T20:39:22+08:00",
-  "week_of": "2026-12-06 ~ 2026-12-13",
-  "week_of_start": "2026-12-06",
-  "week_of_end": "2026-12-13",
+  "generated_at": "2026-12-27T20:34:50+08:00",
+  "week_of": "2026-12-20 ~ 2026-12-27",
+  "week_of_start": "2026-12-20",
+  "week_of_end": "2026-12-27",
   "watchlist": [
     "NVDA",
     "AAPL",
@@ -18,47 +18,47 @@
     {
       "symbol": "NVDA",
       "name_zh": "輝達",
-      "weekly_change_pct": -8.13,
+      "weekly_change_pct": 2.95,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [
         {
-          "headline_zh": "輝達財務擔保引發外界關注",
-          "headline_en": "Nvidia Looks “a Little Bit Less Generous” With Financial Support, per a Closing Bell Guest. CoreWeave Feels It First",
+          "headline_zh": "川普為支持黃仁勳辯護：我不想主持蕭條",
+          "headline_en": "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=27a2d19e168850e66cac3e3a47f230d3aa691ab010addaa305442d2a7349076d",
-          "published": "2026-12-13",
+          "url": "https://finnhub.io/api/news?id=fa1269f90127cbbba8b80d2b84d4483390d300d4b6b794d85c23d65afa0ac440",
+          "published": "2026-12-27",
           "importance": "HIGH"
         },
         {
-          "headline_zh": "基金經理人首度對AI資本支出預估產生質疑",
-          "headline_en": "Today “Is the First Time” a Fund Manager Doubts AI Capex Estimates. Nvidia Holders Should Listen",
+          "headline_zh": "AMD執行長蘇姿丰稱AI算力在4到5年內將再成長100倍",
+          "headline_en": "“Another 100x” in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=22d589a8f803dacfddc67cd3efa73a83e9cb48b361cce4408d3c977a3b143800",
-          "published": "2026-12-13",
-          "importance": "HIGH"
-        },
-        {
-          "headline_zh": "輝達面臨監管與治理疑慮但營收成長強勁",
-          "headline_en": "Nvidia “Has Its Problems Right Now. Broadcom Does Not,” per Stephanie Link. Sometime to Switch?",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c526ee1d8cd1792a6a2d73f63892c4a899de1a902a76edb8d01813adcc5b6a25",
-          "published": "2026-12-13",
+          "url": "https://finnhub.io/api/news?id=183f382ac5110bfbb2c6c8e8b88c92d34b90979838cb892774d1bce769ab5cc8",
+          "published": "2026-12-27",
           "importance": "MED"
+        },
+        {
+          "headline_zh": "華爾街對輝達2027年目標價差距達220美元",
+          "headline_en": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=327bfa7f2e39ef5efb74e0972adb469255cd40fc4962f4eeace106a0aa7b1e7e",
+          "published": "2026-12-27",
+          "importance": "LOW"
         }
       ],
-      "thesis_check": "本週新聞指出市場對AI資本支出預估出現質疑，且輝達面臨財務擔保與監管等相關討論，投資論點需留意基礎設施支出的持續性。",
+      "thesis_check": "本週新聞報導指出川普對支援黃仁勳的發言，以及市場對於未來AI算力與長期評等的討論，核心投資論點維持不變。",
       "next_week_catalyst": null
     },
     {
       "symbol": "AAPL",
       "name_zh": "蘋果",
-      "weekly_change_pct": -2.09,
+      "weekly_change_pct": 5.15,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [],
       "thesis_check": "本週無重大新聞，論點維持不變。",
@@ -67,96 +67,121 @@
     {
       "symbol": "MSFT",
       "name_zh": "微軟",
-      "weekly_change_pct": -2.24,
+      "weekly_change_pct": 6.25,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [
         {
-          "headline_zh": "美國開放模型面臨華府監管風險",
-          "headline_en": "Open Models Are “an Endangered Species in Washington,” Says David Sacks. That’s a Problem for Nvidia",
+          "headline_zh": "Paychex將WISE勞動力智慧功能引入更多日常AI工具",
+          "headline_en": "Paychex (PAYX) Brings WISE Workforce Intelligence Into More Everyday AI Tools",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=2997c22012184dcdecba9f1bf0d4302fab57635ddffc13752ad81b5da9c96c39",
-          "published": "2026-12-13",
+          "url": "https://finnhub.io/api/news?id=32cc41b5d85aae1c9c766740dd37a05d4f85c5afa77ff92e74d275cbb51605f0",
+          "published": "2026-12-27",
           "importance": "MED"
         },
         {
-          "headline_zh": "OpenAI估值下滑對微軟造成的影響討論",
-          "headline_en": "OpenAI’s Value Is Slipping to “$1.2 or $1.1” Trillion, per Dan Nathan. That’s Bad News for Microsoft",
+          "headline_zh": "蘋果產生的自由現金流為微軟、Meta、字母與亞馬遜總和的兩倍",
+          "headline_en": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=65f81ddff6287e9c3664a0893190ebbee41bd26501b3a3c0ea535e86b92102ca",
-          "published": "2026-12-13",
-          "importance": "HIGH"
+          "url": "https://finnhub.io/api/news?id=7256d4f2d939f1ceedd51cb72d9c4187ac682a99ea891612abc17214252ebc64",
+          "published": "2026-12-27",
+          "importance": "LOW"
         },
         {
-          "headline_zh": "微軟總裁表示失去對AI的控制不再是理論風險",
-          "headline_en": "Losing Control of AI Is “No Longer a Theoretical Risk,” Says Microsoft’s Brad Smith. Rules Are Coming for Microsoft Too",
+          "headline_zh": "摩根士丹利預期美國超大型雲端業者2027年資本支出約1.7兆美元",
+          "headline_en": "Opinion: US Hyperscalers to Spend “Around $1.7 Trillion” in 2027, per Morgan Stanley’s Serena Tang. So Who Collects the Most?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=9a898ec971aeea4a4e718612e4e205ea0d9b196fa0a237d3d740e1b3c0682774",
-          "published": "2026-12-13",
+          "url": "https://finnhub.io/api/news?id=16c571fb133fb8df581d0682b4456b91c2b52960a5a2bcf3c2e3c65f03951c29",
+          "published": "2026-12-27",
           "importance": "HIGH"
         }
       ],
-      "thesis_check": "本週新聞提及OpenAI估值變化及AI治理與法規制定呼籲，相關發展可能牽動微軟在人工智慧領域的策略佈局。",
+      "thesis_check": "本週訊息包含關於超大型雲端業者資本支出的預估與整合AI工具相關報導，未改變核心投資論點。",
       "next_week_catalyst": null
     },
     {
       "symbol": "GOOGL",
       "name_zh": "字母",
-      "weekly_change_pct": -5.8,
+      "weekly_change_pct": 4.64,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
-      "news_highlights": [],
-      "thesis_check": "本週無重大新聞，論點維持不變。",
+      "news_highlights": [
+        {
+          "headline_zh": "特斯拉在2027年前將Cybercab交到一般人手中，空頭失去討論點",
+          "headline_en": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=85bb0f973ea7167d125c24399430176845f334f957dcd63ad785bb3d4ea0ac07",
+          "published": "2026-12-27",
+          "importance": "LOW"
+        },
+        {
+          "headline_zh": "字母與蘋果：哪檔巴菲特持股是2027年的更好買選擇？",
+          "headline_en": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=ff79e1f27400a4b3b9af51572010550cf8f9e00d7696691abb4624dc11aa0251",
+          "published": "2026-12-27",
+          "importance": "LOW"
+        },
+        {
+          "headline_zh": "馬斯克稱Grok 4.8採用1.8T迴圈模型，表現遠超1.7T",
+          "headline_en": "Musk: Grok 4.8 Gets the 1.8T Looped Model That “Far Outperformed” the 1.7T. Anthropic Faces It Sooner Than Planned",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c084b5dba4af1b0cd0895dadb9d0417816c02029d0c0c00a55fcd020db47de6c",
+          "published": "2026-12-27",
+          "importance": "MED"
+        }
+      ],
+      "thesis_check": "本週新聞涵蓋市場對AI模型競爭與長期展望的討論，核心投資論點維持不變。",
       "next_week_catalyst": null
     },
     {
       "symbol": "AMZN",
       "name_zh": "亞馬遜",
-      "weekly_change_pct": -0.84,
-      "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
-      "weekly_source": "yahoo_chart",
+      "weekly_change_pct": null,
+      "weekly_definition": null,
+      "weekly_as_of": null,
+      "weekly_start": null,
+      "weekly_source": null,
       "news_highlights": [
         {
-          "headline_zh": "長期持有的三檔股票分析",
-          "headline_en": "3 Stocks I'm Never Selling",
+          "headline_zh": "NLRB第13區域局發布申訴稱亞馬遜為快遞司機之共同雇主",
+          "headline_en": "Should Joint Employer Ruling Require Action From Amazon (AMZN) Investors?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=6e9e7aeb8c88e4bc42ba97f4f4d3509e4366c2cba51b548c6df7e84ddd1a6bcc",
-          "published": "2026-12-13",
-          "importance": "LOW"
+          "url": "https://finnhub.io/api/news?id=fb8676f06aea791a578fef5e4c28a67dcc8d248d24b47c9c10be2e3c2aac8ed3",
+          "published": "2026-12-27",
+          "importance": "HIGH"
         },
         {
-          "headline_zh": "人工智慧資本支出摩擦與市場討論",
-          "headline_en": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
+          "headline_zh": "SemiAnalysis預期SpaceX在2027年的建設規模將超過亞馬遜",
+          "headline_en": "SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3e3a4bd6213baea5cc2fb86c92f08e5a6755ad74b220689f9090459b39ac016c",
-          "published": "2026-12-13",
+          "url": "https://finnhub.io/api/news?id=567bd28d9e0612bc6341a26289ed022b9cdb2d19cffff362c8bb778db7061a14",
+          "published": "2026-12-27",
           "importance": "MED"
         },
         {
-          "headline_zh": "大型雲端業者資本支出成長放緩預期",
-          "headline_en": "Hyperscaler Capex Growth Slows to “About 45%” After 110% This Year, per an Investor on Bloomberg. Nvidia Feels the Downshift",
+          "headline_zh": "亞馬遜的晶片業務正成為自身的護城河",
+          "headline_en": "Amazon's Chip Business Is Becoming a Moat of Its Own",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d3f0e0d036d885559e347640a7bddf2b01c949d91d22330bb7eca2f4a0632540",
-          "published": "2026-12-13",
-          "importance": "HIGH"
+          "url": "https://finnhub.io/api/news?id=598828821420622077ce84d716192999251011d66a3572deca9f64b8aea5c867",
+          "published": "2026-12-27",
+          "importance": "MED"
         }
       ],
-      "thesis_check": "本週新聞關注大型雲端服務商資本支出成長放緩及AI基礎設施支出的市場看法，對亞馬遜的雲端業務動能具參考價值。",
+      "thesis_check": "本週新聞提及勞動法規監管機關的共同雇主申訴以及雲端與晶片業務發展，未對核心長期論點造成結構性改變。",
       "next_week_catalyst": null
     },
     {
       "symbol": "META",
       "name_zh": "Meta",
-      "weekly_change_pct": 9.85,
+      "weekly_change_pct": 4.7,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [],
       "thesis_check": "本週無重大新聞，論點維持不變。",
@@ -165,338 +190,415 @@
     {
       "symbol": "TSLA",
       "name_zh": "特斯拉",
-      "weekly_change_pct": -14.97,
+      "weekly_change_pct": 4.65,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [
         {
-          "headline_zh": "特斯拉與SpaceX合併破局的相關預測",
-          "headline_en": "The Tesla-SpaceX Merger Is Off. Here's My Tesla Stock Prediction for 2027.",
+          "headline_zh": "特斯拉、優步與Lyft的自動駕駛計程車可能導致更多交通堵塞",
+          "headline_en": "Tesla, Uber And Lyft’s Robotaxis Could Leave You Stuck In More Traffic — Why ARK Invest Sees Elon Musk’s Tunnels Winning",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ab74fc8248cf05f4ed06d06316329281d8e87c005af8e53a35a202efa0641378",
-          "published": "2026-12-13",
+          "url": "https://finnhub.io/api/news?id=244ff61fe919a00d6a3ee497fc93a0ee03f66516db03d7846bd7d510472a06b5",
+          "published": "2026-12-27",
+          "importance": "LOW"
+        },
+        {
+          "headline_zh": "特斯拉在2027年前將Cybercab交到一般人手中，空頭失去討論點",
+          "headline_en": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=85bb0f973ea7167d125c24399430176845f334f957dcd63ad785bb3d4ea0ac07",
+          "published": "2026-12-27",
           "importance": "HIGH"
         },
         {
-          "headline_zh": "分析師評論特斯拉機器計程車與人形機器人發展",
-          "headline_en": "Forget the SpaceX deal. Tesla's real jackpot could be robotaxis and humanoid robots.",
+          "headline_zh": "卡車司機一直在等待電動重卡，如今特斯拉的重卡準備上路",
+          "headline_en": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=d0a3764a4b708b7359cbb22c1a5f820c34423605adc4c1025eb0888727a9cb24",
-          "published": "2026-12-13",
+          "url": "https://finnhub.io/api/news?id=e9afad4fa8f169b78d92cae2c9b1982eac06df060419af51e2896574b01ec3c6",
+          "published": "2026-12-27",
           "importance": "MED"
-        },
-        {
-          "headline_zh": "歐盟預備進行FSD投票與歐洲市場進展",
-          "headline_en": "Elon Musk’s Tesla Nears Major Europe Breakthrough as EU Prepares Crucial FSD Vote Next Week: German Transport Minister Reportedly Expects Decision in Coming Days",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ecdd4299512105d8e6b7e83ef95ac6c2b3b6c350ab4f367ea5b464c72b34f65e",
-          "published": "2026-12-13",
-          "importance": "HIGH"
         }
       ],
-      "thesis_check": "本週特斯拉與SpaceX終止合併談話成為市場焦點，投資人目光重新轉回其自身本業、機器計程車規劃及即將到來的歐洲FSD審查進展。",
-      "next_week_catalyst": "歐盟預計將對特斯拉Full Self-Driving技術進行投票表決"
+      "thesis_check": "本週報導了Cybercab交付予外部客戶以及電動重卡準備推出的進展，核心投資論點維持不變。",
+      "next_week_catalyst": null
     },
     {
       "symbol": "AVGO",
       "name_zh": "博通",
-      "weekly_change_pct": 10.6,
+      "weekly_change_pct": 2.4,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [
         {
-          "headline_zh": "博通人工智慧半導體營收大幅成長",
-          "headline_en": "Nvidia “Has Its Problems Right Now. Broadcom Does Not,” per Stephanie Link. Is It Time to Switch?",
+          "headline_zh": "台積電為輝達、超微、蘋果與博通製造晶片，這正是其強大優勢所在",
+          "headline_en": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c526ee1d8cd1792a6a2d73f63892c4a899de1a902a76edb8d01813adcc5b6a25",
-          "published": "2026-12-13",
-          "importance": "HIGH"
-        },
-        {
-          "headline_zh": "博通執行長預期人工智慧客戶將逐漸成長",
-          "headline_en": "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=cd0fd53c1aee4bf135063f139873bf06855cfe5f8d6142a4004f0852687d04b7",
-          "published": "2026-12-13",
-          "importance": "HIGH"
-        },
-        {
-          "headline_zh": "博通執行長對資料中心上線時程保守評估",
-          "headline_en": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=21eebb64651b1b397271ee74f1e97458a14b622d1459dbc325dcb7b020e70ef6",
-          "published": "2026-12-13",
+          "url": "https://finnhub.io/api/news?id=0dcb24e09efd6f4084cba586ea714e78fe9a352764f152962eb9ee2e8f178e40",
+          "published": "2026-12-27",
           "importance": "MED"
+        },
+        {
+          "headline_zh": "博通股息持續成長，它是最佳的AI收益股票嗎？",
+          "headline_en": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=12a350e385cc9d130dd074bf7db804b7eacbc3206d553498d0ba1eddcec09599",
+          "published": "2026-12-27",
+          "importance": "LOW"
+        },
+        {
+          "headline_zh": "麥可貝瑞對Netflix交易提出警告，並轉為看好博通",
+          "headline_en": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=2354ceb493fb5e1cfb751017d67cc45ca2bd2a91b9ecd146e90198f9a477aa03",
+          "published": "2026-12-27",
+          "importance": "HIGH"
         }
       ],
-      "thesis_check": "本週博通發布財報顯示AI半導體營收強勁成長，並調高AI營收預測，同時管理層對未來資料中心上線進度採取審慎假設，有助於評估客製化晶片的成長動能。",
+      "thesis_check": "本週新聞提及市場對其晶片業務的討論與機構動向，核心投資論點維持不變。",
       "next_week_catalyst": null
     },
     {
       "symbol": "TSM",
       "name_zh": "台積電ADR",
-      "weekly_change_pct": -7.66,
+      "weekly_change_pct": -2.51,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [
         {
-          "headline_zh": "人工智慧晶片股票面臨輝達波動的連帶影響",
-          "headline_en": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+          "headline_zh": "台積電為輝達、超微、蘋果與博通製造晶片，這正是其強大優勢所在",
+          "headline_en": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ba42a12051e732be9f56c2d2b65a4b5327239188390bb1529448a60e32210d06",
-          "published": "2026-12-13",
-          "importance": "MED"
-        },
-        {
-          "headline_zh": "台積電11月營收較去年同期成長但股價回檔",
-          "headline_en": "TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=a349bc5e6951af1a226a62224fb5efcd7045f77948ccbb3d07c154e39621ee16",
-          "published": "2026-12-13",
+          "url": "https://finnhub.io/api/news?id=0dcb24e09efd6f4084cba586ea714e78fe9a352764f152962eb9ee2e8f178e40",
+          "published": "2026-12-27",
           "importance": "HIGH"
         },
         {
-          "headline_zh": "台積電在人工智慧浪潮中的角色與相關風險探討",
-          "headline_en": "The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron",
+          "headline_zh": "台積電股票呈現統計上的反彈契機",
+          "headline_en": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3fe5a4ac3ebd9ad8b09a64ac9b0536cc8624780574bef8227ede42775db2b9a7",
-          "published": "2026-12-13",
+          "url": "https://finnhub.io/api/news?id=c5318ee9f94964531b49da7a04e5515563b95d975eaf4da216032455a9335733",
+          "published": "2026-12-27",
+          "importance": "MED"
+        },
+        {
+          "headline_zh": "方舟投資增持台積電股票，削減Anthropic持股",
+          "headline_en": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=2e531877814dc52f5f047640dc91c27c05a853eef80219f4f1104ec95a84d017",
+          "published": "2026-12-27",
           "importance": "MED"
         }
       ],
-      "thesis_check": "本週新聞顯示台積電11月營收表現強勁，但受整體AI半導體板塊波動影響而出現股價修正，基本面動能維持穩健。",
+      "thesis_check": "本週新聞報導了機構投資人增持動作與晶片代工地位的探討，核心投資論點維持不變。",
       "next_week_catalyst": null
     }
   ],
   "popular_symbols_snapshot": [
-    "JBL",
-    "PEP",
-    "NKE",
-    "CMG",
-    "SCHD",
-    "BAC",
-    "ADBE",
-    "ORCL",
-    "MCD",
-    "WFC"
+    "COIN",
+    "FDVV",
+    "BA",
+    "VOO",
+    "PANW",
+    "MRVL",
+    "PLTR",
+    "TEST",
+    "SPY",
+    "QQQ"
   ],
   "popular_stocks": [
     {
-      "symbol": "JBL",
-      "name_zh": "Jabil",
-      "weekly_change_pct": -5.16,
+      "symbol": "COIN",
+      "name_zh": "Coinbase",
+      "weekly_change_pct": 9.53,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [
         {
-          "headline_zh": "我12月首選買進的AI股票是這個便宜的基礎設施供應商",
-          "headline_en": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia)",
+          "headline_zh": "Coinbase 聖誕節遭駭損失約 8000 萬美元公司資金",
+          "headline_en": "Not Good: Coinbase Lost an Estimated $80 Million of Corporate Cash to a Bug. Customer Trust Is the Bigger Bill",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=2f0e0734b090bbf666d849029dd3b5491356826fcbf52869060d0d3467e93061",
-          "published": "2026-10-13",
-          "importance": "MED"
+          "url": "https://finnhub.io/api/news?id=f4786ead5e6aae9289ff1439f4c1e3c95400273df86de50156adc388bbe30688",
+          "published": "2026-12-28",
+          "importance": "HIGH"
         },
         {
-          "headline_zh": "Jabil準備公布第一季財報：買進、賣出或持有該檔股票？",
-          "headline_en": "Jabil Set to Report Q1 Earnings: Buy, Sell or Hold the Stock?",
+          "headline_zh": "比特幣一個月內跌近 19%",
+          "headline_en": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=fc300d959fa4ccfedc09852ea390c332f6d2fb97cda5155f8e98d3382f4960bf",
-          "published": "2026-10-11",
-          "importance": "HIGH"
+          "url": "https://finnhub.io/api/news?id=e2976173e7418b5d658d26317049b26b189ffc3dd666de2e84917ebc9e8a920a",
+          "published": "2026-12-28",
+          "importance": "MED"
         }
       ],
-      "thesis_check": "本週有關於第一季財報即將公布及AI資料中心合約製造需求的資訊，基本面焦點集中於即將到來的財報表現。",
+      "thesis_check": "Coinbase 確認在聖誕節遭到攻擊，透過存款漏洞損失約 8000 萬至 8600 萬美元的公司現金，但表示客戶資金未受影響。",
       "next_week_catalyst": null
     },
     {
-      "symbol": "PEP",
-      "name_zh": "百事",
-      "weekly_change_pct": -3.04,
+      "symbol": "FDVV",
+      "name_zh": "Fidelity High Dividend ETF",
+      "weekly_change_pct": 2.85,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
-      "weekly_source": "yahoo_chart",
-      "news_highlights": [],
-      "thesis_check": "本週無重大新聞，論點維持不變",
-      "next_week_catalyst": null
-    },
-    {
-      "symbol": "NKE",
-      "name_zh": "Nike",
-      "weekly_change_pct": -1.67,
-      "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [
         {
-          "headline_zh": "本週市場展望：ORCL、MU、NKE、BB、ACN財報等",
-          "headline_en": "What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More",
+          "headline_zh": "FDV：低科技股息 ETF 落後同業",
+          "headline_en": "FDV: Low-Tech Dividend ETF Lagging Its Peers",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=64158e9b5732ded3b464bee13f189008cf52bcae8318e4c56fa40f4c9287e0d7",
+          "published": "2026-12-27",
+          "importance": "LOW"
+        },
+        {
+          "headline_zh": "SCHD 沒有蘋果或輝達。富達高股息 ETF 兩者皆有",
+          "headline_en": "SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=45c42916a499961a82b8c93c1996d116d336fa33db98368f138dca139236176f",
-          "published": "2026-10-14",
+          "url": "https://finnhub.io/api/news?id=3e74623ab9bbb8ad4605f270eabfb9a0ff5fc60a5aae54ffdb2bdfef4d0128e2",
+          "published": "2026-12-26",
+          "importance": "MED"
+        }
+      ],
+      "thesis_check": "本週有報導指出該 ETF 同時持有蘋果與輝達，殖利率約 3%，自 2016 年起平均年化報酬率近 13%。",
+      "next_week_catalyst": null
+    },
+    {
+      "symbol": "BA",
+      "name_zh": "波音",
+      "weekly_change_pct": 6.58,
+      "weekly_definition": "5 個交易日 close-to-close",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
+      "weekly_source": "yahoo_chart",
+      "news_highlights": [
+        {
+          "headline_zh": "馬斯克：真相是戰爭中的第一個犧牲品",
+          "headline_en": "Musk: “Truth Is the First Casualty in War.” A Bill to Pause SpaceX’s Federal Funds Is the Bigger Risk",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c29c89d839ea8151c4bcfeb2d8e8f661073dfe6eab1e44617ac388fb3f6ded71",
+          "published": "2026-12-28",
+          "importance": "LOW"
+        },
+        {
+          "headline_zh": "為什麼波音贏得全新的夢幻客機訂單如此重要？",
+          "headline_en": "Why Is Boeing (BA) Winning Fresh Dreamliner Orders So Important Now?",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c0a724c8ee005da80673c0acc84d31d5db72ed477403caeb269e1821bb9d5bfd",
+          "published": "2026-12-26",
+          "importance": "MED"
+        }
+      ],
+      "thesis_check": "波音獲得來自長榮航空與印度航空的新一批 787-9 夢幻客機訂單，進一步擴充寬體機訂單儲備。",
+      "next_week_catalyst": null
+    },
+    {
+      "symbol": "VOO",
+      "name_zh": "Vanguard S&P 500 ETF",
+      "weekly_change_pct": 2.99,
+      "weekly_definition": "5 個交易日 close-to-close",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
+      "weekly_source": "yahoo_chart",
+      "news_highlights": [
+        {
+          "headline_zh": "先鋒最便宜的 ETF 之一正悄悄打敗標普 500",
+          "headline_en": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=71e6ad83b0b374970f4991b98bf15d0bfcdbb33bba7a8e14cbfabed2b39e4ae7",
+          "published": "2026-12-28",
+          "importance": "LOW"
+        },
+        {
+          "headline_zh": "2027 年的流動性風暴可能引發 2022 年以來的首次熊市",
+          "headline_en": "A 2027 Liquidity Storm Could Trigger The First Bear Market Since 2022",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=7fbcca99724b8139a21fc02dd6979d2ac4f09f722d1cd7db299d96e614162060",
+          "published": "2026-12-28",
+          "importance": "MED"
+        }
+      ],
+      "thesis_check": "本週無重大個股新聞，宜參考總經與資金流向。",
+      "next_week_catalyst": null
+    },
+    {
+      "symbol": "PANW",
+      "name_zh": "Palo Alto Networks",
+      "weekly_change_pct": 7.5,
+      "weekly_definition": "5 個交易日 close-to-close",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
+      "weekly_source": "yahoo_chart",
+      "news_highlights": [
+        {
+          "headline_zh": "預測：Palo Alto Networks 2027 年底價值將超過 Palantir",
+          "headline_en": "Prediction: Palo Alto Networks Will Be Worth More Than Palantir by the End of 2027",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=c3dc857ca1a561c4e196bc6f588e414057dd404145f340c6b0e5321ffd219041",
+          "published": "2026-12-28",
           "importance": "MED"
         },
         {
-          "headline_zh": "在12月17日之前你應該買進Nike股票嗎？",
-          "headline_en": "Should You Buy Nike Stock Before Dec. 17?",
+          "headline_zh": "Palo Alto 股票正在飆升。以下是它在 2027 年能漲多高",
+          "headline_en": "Palo Alto Stock is Soaring. Here’s How High It Can Go in 2027",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=b29e708d853d27b6efedb9c63306287b29de3931e047ec298e77fac6e5042fed",
-          "published": "2026-10-14",
+          "url": "https://finnhub.io/api/news?id=7cfb00d4a4aefb985b679244bc1cf1ea71955aa8bc2be133eb19e7f5596335b4",
+          "published": "2026-12-26",
+          "importance": "MED"
+        }
+      ],
+      "thesis_check": "Palo Alto Networks 首次收在 500 美元上方，今年以來漲幅顯著，市場對其後續展望保持關注。",
+      "next_week_catalyst": null
+    },
+    {
+      "symbol": "MRVL",
+      "name_zh": "邁威爾",
+      "weekly_change_pct": -9.1,
+      "weekly_definition": "5 個交易日 close-to-close",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
+      "weekly_source": "yahoo_chart",
+      "news_highlights": [
+        {
+          "headline_zh": "不是蘋果、不是輝達，這可能是 2027 年最大的股票贏家",
+          "headline_en": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=a9cadf433d70f98b36aefe42c265f29c88f9a1e8fc5d8d12722634f445c07902",
+          "published": "2026-12-28",
+          "importance": "MED"
+        },
+        {
+          "headline_zh": "看多邁威爾，對持有 2 倍槓桿 ETF 保持謹慎",
+          "headline_en": "MVLL: Bullish On Marvell, Cautious On Holding The 2x ETF",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=a1e400a2a5b619be46f20d189386d46cf5354e63a3a0fa8a38b2d2a03deea642",
+          "published": "2026-12-27",
           "importance": "LOW"
         }
       ],
-      "thesis_check": "本週新聞提及即將到來的財報及市場對該藍籌股轉機的討論，營運復甦路徑持續受到市場關注。",
+      "thesis_check": "分析指出其擬議中的收購案有助於強化共封裝光學元件以應對從銅纜轉型的趨勢，但中國出口管制等因素仍可能影響其股價走勢。",
       "next_week_catalyst": null
     },
     {
-      "symbol": "CMG",
-      "name_zh": "Chipotle Mexican Grill",
-      "weekly_change_pct": 3.52,
+      "symbol": "PLTR",
+      "name_zh": "Palantir",
+      "weekly_change_pct": 6.86,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
-      "weekly_source": "yahoo_chart",
-      "news_highlights": [],
-      "thesis_check": "本週無重大新聞，論點維持不變",
-      "next_week_catalyst": null
-    },
-    {
-      "symbol": "SCHD",
-      "name_zh": "Schwab US Dividend Equity ETF",
-      "weekly_change_pct": -4.73,
-      "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [
         {
-          "headline_zh": "你應該忘掉SCHD改買這檔股息成長ETF嗎？",
-          "headline_en": "Should You Forget SCHD and Buy This Dividend Growth ETF Instead?",
+          "headline_zh": "摩根大通看好 Palantir 至 262 美元，麥可貝瑞做空，新合約將分出勝負",
+          "headline_en": "JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=3288c53d5ae0241b3a03e5daa5f3e23261dd501b4f9763334f92c58fc44162d6",
-          "published": "2026-10-13",
-          "importance": "MED"
-        },
-        {
-          "headline_zh": "SCHD在2026年上漲33%。華爾街分析師認為它在2027年將走向何方？",
-          "headline_en": "SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027.",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=0c4c61db4a0b7057a0f36332162bbb6525d6f65b65a7c8665c71180725bc20bb",
-          "published": "2026-10-13",
-          "importance": "HIGH"
-        }
-      ],
-      "thesis_check": "本週有關於創紀錄的12月分派金額以及延伸15年股息成長紀錄的報導，維持其作為股息成長ETF的市場焦點。",
-      "next_week_catalyst": null
-    },
-    {
-      "symbol": "BAC",
-      "name_zh": "美國銀行",
-      "weekly_change_pct": -3.14,
-      "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
-      "weekly_source": "yahoo_chart",
-      "news_highlights": [],
-      "thesis_check": "本週無重大新聞，論點維持不變",
-      "next_week_catalyst": null
-    },
-    {
-      "symbol": "ADBE",
-      "name_zh": "Adobe",
-      "weekly_change_pct": -4.9,
-      "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
-      "weekly_source": "yahoo_chart",
-      "news_highlights": [
-        {
-          "headline_zh": "Adobe的新執行長剛預測公司多年來最慢成長。以下是我對這檔股票的看法。",
-          "headline_en": "Adobe's New CEO Just Forecast the Company's Slowest Growth in Years. Here's What I Think of the Stock Now.",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=c36f6f92601cad6f02a96e58f4e53acffe672c5496ca856a12ee7fd67a8350ee",
-          "published": "2026-10-13",
+          "url": "https://finnhub.io/api/news?id=011aa422ef4943c487100aecd6f3234251e871d93089fd8e6a2bed5abcd951a3",
+          "published": "2026-12-28",
           "importance": "HIGH"
         },
         {
-          "headline_zh": "Adobe股票與2檔推動生產力成長的AI軟體領導者",
-          "headline_en": "Adobe Stock And 2 AI Software Leaders Helping Drive Productivity Growth",
+          "headline_zh": "Palantir 剛剛創下歷史新高。這是 2027 年的買入標的嗎？",
+          "headline_en": "Palantir Just Set an All-Time High. Is It a Buy for 2027?",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=987571cd4c765906b328ba11b53aa30072227706c1ed4344fd9961c0471436c7",
-          "published": "2026-10-13",
+          "url": "https://finnhub.io/api/news?id=7f3d0171bee38677a09f4b39aab0e500b0902fa88e761736a14a266eb3bf1fbd",
+          "published": "2026-12-28",
           "importance": "MED"
         }
       ],
-      "thesis_check": "本週新執行長釋出的成長指引低於預期，引發軟體類股走弱及市場對其成長動能的重新評估。",
+      "thesis_check": "摩根大通將 Palantir 列為 2027 年首選軟體股，而市場上同步出現做空聲音，股價近期於 52 週高點附近波動。",
       "next_week_catalyst": null
     },
     {
-      "symbol": "ORCL",
-      "name_zh": "甲骨文",
-      "weekly_change_pct": -0.35,
+      "symbol": "TEST",
+      "name_zh": "YieldMax TSLA Performance & Dis",
+      "weekly_change_pct": 2.97,
       "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
-      "weekly_source": "yahoo_chart",
-      "news_highlights": [],
-      "thesis_check": "本週無重大新聞，論點維持不變",
-      "next_week_catalyst": null
-    },
-    {
-      "symbol": "MCD",
-      "name_zh": "麥當勞",
-      "weekly_change_pct": -0.3,
-      "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
       "weekly_source": "yahoo_chart",
       "news_highlights": [
         {
-          "headline_zh": "份量較小、蛋白質更多：美國速食業適應減肥藥趨勢",
-          "headline_en": "Smaller bites, more protein: US fast food adapts to weight-loss drugs",
+          "headline_zh": "YieldMax® ETF 宣布 MSST、NVIT 與 TEST 的配息",
+          "headline_en": "YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST",
           "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=ebbb6c0db7a904edc118e8dfe030412455c2d2a1f95ccad154876d705c6ac741",
-          "published": "2026-10-14",
+          "url": "https://finnhub.io/api/news?id=efc4f19ab831cff4d0d80ec297bd812c8b09e3bfb1d403820c4935a51911ff4c",
+          "published": "2026-12-21",
+          "importance": "HIGH"
+        }
+      ],
+      "thesis_check": "YieldMax 於本週公告該 ETF 之配息資訊，除息與記錄日為 12 月 22 日，發放日為 12 月 23 日。",
+      "next_week_catalyst": null
+    },
+    {
+      "symbol": "SPY",
+      "name_zh": "SPDR S&P 500 ETF",
+      "weekly_change_pct": 2.93,
+      "weekly_definition": "5 個交易日 close-to-close",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
+      "weekly_source": "yahoo_chart",
+      "news_highlights": [
+        {
+          "headline_zh": "葛雷阿貝爾掌舵波克夏的第一年將 1,000 美元變成超過 1,100 美元，表現遠超標普 500",
+          "headline_en": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+          "source": "Yahoo",
+          "url": "https://finnhub.io/api/news?id=59982429548591704978f43c953240530be58cd63e9a2369475ed854977c7923",
+          "published": "2026-12-28",
+          "importance": "LOW"
+        },
+        {
+          "headline_zh": "2027 年的流動性風暴可能引發 2022 年以來的首次熊市",
+          "headline_en": "A 2027 Liquidity Storm Could Trigger The First Bear Market Since 2022",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=7fbcca99724b8139a21fc02dd6979d2ac4f09f722d1cd7db299d96e614162060",
+          "published": "2026-12-28",
+          "importance": "MED"
+        }
+      ],
+      "thesis_check": "本週無重大個股新聞，宜參考總經與資金流向。",
+      "next_week_catalyst": null
+    },
+    {
+      "symbol": "QQQ",
+      "name_zh": "Invesco 那斯達克 100 ETF",
+      "weekly_change_pct": 2.02,
+      "weekly_definition": "5 個交易日 close-to-close",
+      "weekly_as_of": "2026-12-24",
+      "weekly_start": "2026-12-17",
+      "weekly_source": "yahoo_chart",
+      "news_highlights": [
+        {
+          "headline_zh": "2027 年的流動性風暴可能引發 2022 年以來的首次熊市",
+          "headline_en": "A 2027 Liquidity Storm Could Trigger The First Bear Market Since 2022",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=7fbcca99724b8139a21fc02dd6979d2ac4f09f722d1cd7db299d96e614162060",
+          "published": "2026-12-28",
           "importance": "MED"
         },
         {
-          "headline_zh": "為什麼麥當勞在將近50年后下架了一項熱門菜單品項",
-          "headline_en": "Why McDonald’s dropped a popular menu item after almost 50 years",
-          "source": "Yahoo",
-          "url": "https://finnhub.io/api/news?id=74b0e54f75da176f25e8bb61f89918283019cc64e0049c0a6f4ee05ecf1c9b3d",
-          "published": "2026-10-13",
+          "headline_zh": "為什麼 GPIQ 成為我最喜歡的混合涵蓋性買權 ETF",
+          "headline_en": "Why GPIQ Has Become My Favorite Hybrid Covered Call ETF (Rating Downgrade)",
+          "source": "SeekingAlpha",
+          "url": "https://finnhub.io/api/news?id=743590f38b27cff4ea0b6f1eb070fec06019d068e0b9b44a69b570438cdf0b71",
+          "published": "2026-12-28",
           "importance": "LOW"
         }
       ],
-      "thesis_check": "本週新聞報導了菜單調整及速食業因應減肥藥趨勢的市場環境變化，核心營運與股息地位維持穩定。",
-      "next_week_catalyst": null
-    },
-    {
-      "symbol": "WFC",
-      "name_zh": "富國銀行",
-      "weekly_change_pct": -6.18,
-      "weekly_definition": "5 個交易日 close-to-close",
-      "weekly_as_of": "2026-12-11",
-      "weekly_start": "2026-12-04",
-      "weekly_source": "yahoo_chart",
-      "news_highlights": [],
-      "thesis_check": "本週無重大新聞，論點維持不變",
+      "thesis_check": "本週無重大個股新聞，宜參考總經與資金流向。",
       "next_week_catalyst": null
     }
   ],
   "sources_status": {
-    "finnhub_news_curated": "partial (6/9)",
+    "finnhub_news_curated": "partial (7/9)",
     "claude_curated": "ok",
-    "finnhub_news_popular": "partial (5/10)",
+    "finnhub_news_popular": "ok",
     "claude_popular": "ok",
     "popular_pass": "ok"
   }
