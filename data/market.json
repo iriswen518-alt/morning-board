@@ -41,10 +41,10 @@
       "name": "Euro Stoxx 50",
       "name_zh": null,
       "close": 6311.31982421875,
-      "daily_pct": 0.23,
+      "daily_pct": 0.0,
       "mtd_pct": 3.6,
       "ytd_pct": 8.89,
-      "closing_date": "2026-12-30"
+      "closing_date": "2026-12-31"
     },
     {
       "name": "DAX",
@@ -130,16 +130,16 @@
     {
       "name": "Shanghai 上證",
       "name_zh": null,
-      "close": 3583.569091796875,
-      "daily_pct": 0.59,
+      "close": 3610.9716796875,
+      "daily_pct": 0.76,
       "mtd_pct": -2.47,
       "ytd_pct": -9.71,
-      "closing_date": "2026-12-30"
+      "closing_date": "2026-12-31"
     },
     {
       "name": "CSI 300 滬深300",
       "name_zh": null,
-      "close": 3964.57080078125,
+      "close": 3985.79736328125,
       "daily_pct": null,
       "mtd_pct": null,
       "ytd_pct": null,
@@ -148,11 +148,11 @@
     {
       "name": "Nifty 50",
       "name_zh": null,
-      "close": 25078.650390625,
-      "daily_pct": -0.78,
+      "close": 25309.900390625,
+      "daily_pct": 0.92,
       "mtd_pct": -4.1,
       "ytd_pct": -4.02,
-      "closing_date": "2026-12-30"
+      "closing_date": "2026-12-31"
     },
     {
       "name": "S&P/ASX 200",
@@ -219,8 +219,8 @@
       "name": "DXY 美元指數",
       "close": 107.0,
       "daily_pct": 0.18,
-      "mtd_pct": 2.52,
-      "ytd_pct": 8.89,
+      "mtd_pct": 2.5,
+      "ytd_pct": 8.87,
       "closing_date": "2026-12-30"
     },
     {
@@ -307,11 +307,11 @@
     },
     {
       "name": "比特幣 (USD)",
-      "close": 48033.078125,
-      "daily_pct": -1.9,
-      "mtd_pct": -19.32,
-      "ytd_pct": -45.11,
-      "closing_date": "2026-12-29"
+      "close": 49938.203125,
+      "daily_pct": 3.97,
+      "mtd_pct": -16.12,
+      "ytd_pct": -42.93,
+      "closing_date": "2026-12-30"
     }
   ],
   "bond_etfs": [
@@ -409,5 +409,5 @@
       "is_reference": true
     }
   ],
-  "summary": "12/31 OTC 櫃買加權 +0.75%、12/30 Shanghai 上證 +0.59%、12/30 Nikkei 225 +0.50% 領漲；12/30 PHLX Semiconductor -1.49%、12/30 KOSPI -1.16% 走弱。"
+  "summary": "12/31 Nifty 50 +0.92%、12/31 Shanghai 上證 +0.76%、12/31 OTC 櫃買加權 +0.75% 領漲；12/30 PHLX Semiconductor -1.49%、12/30 KOSPI -1.16% 走弱。"
 }
