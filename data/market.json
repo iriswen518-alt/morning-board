@@ -13,7 +13,7 @@
     {
       "name": "Nasdaq Composite",
       "name_zh": null,
-      "close": 24493.16796875,
+      "close": 24493.169921875,
       "daily_pct": -0.96,
       "mtd_pct": 0.06,
       "ytd_pct": null,
@@ -31,7 +31,7 @@
     {
       "name": "PHLX Semiconductor",
       "name_zh": null,
-      "close": 9339.9208984375,
+      "close": 9339.919921875,
       "daily_pct": -1.6,
       "mtd_pct": -1.05,
       "ytd_pct": null,
@@ -142,7 +142,7 @@
       "close": 25309.900390625,
       "daily_pct": 0.92,
       "mtd_pct": -3.21,
-      "ytd_pct": -3.14,
+      "ytd_pct": null,
       "closing_date": "2026-12-31"
     },
     {
@@ -167,34 +167,34 @@
     {
       "name": "US 2-Year",
       "yield_pct": 4.98,
-      "daily_bps": 15.0,
+      "daily_bps": -0.3,
       "mtd_bps": 24.0,
       "ytd_bps": null,
-      "closing_date": "2026-12-31"
+      "closing_date": "2027-01-01"
     },
     {
       "name": "Germany 10-Year",
-      "yield_pct": 3.34,
-      "daily_bps": 2.86,
+      "yield_pct": 3.29,
+      "daily_bps": -0.5,
       "mtd_bps": 2.9,
       "ytd_bps": 39.0,
-      "closing_date": "2026-12-29"
+      "closing_date": "2027-01-01"
     },
     {
       "name": "Japan 10-Year",
-      "yield_pct": 2.77,
-      "daily_bps": -0.9,
+      "yield_pct": 2.78,
+      "daily_bps": 0.0,
       "mtd_bps": 5.5,
       "ytd_bps": 69.9,
-      "closing_date": "2026-12-25"
+      "closing_date": "2027-01-01"
     },
     {
       "name": "UK 10-Year",
-      "yield_pct": 5.04,
-      "daily_bps": 6.88,
+      "yield_pct": 5.14,
+      "daily_bps": 6.6,
       "mtd_bps": -12.84,
       "ytd_bps": null,
-      "closing_date": "2026-12-17"
+      "closing_date": "2027-01-01"
     },
     {
       "name": "TW 10-Year",
@@ -208,11 +208,11 @@
   "fx": [
     {
       "name": "DXY 美元指數",
-      "close": 107.0,
-      "daily_pct": 0.18,
-      "mtd_pct": 2.93,
-      "ytd_pct": 9.33,
-      "closing_date": "2026-12-30"
+      "close": 107.44000244140625,
+      "daily_pct": 0.41,
+      "mtd_pct": 2.92,
+      "ytd_pct": null,
+      "closing_date": "2026-12-31"
     },
     {
       "name": "EUR/USD 歐元",
@@ -266,34 +266,34 @@
   "commodities": [
     {
       "name": "黃金 (USD/oz)",
-      "close": 3588.89990234375,
-      "daily_pct": 1.56,
-      "mtd_pct": -2.1,
-      "ytd_pct": -17.33,
+      "close": 3596.699951171875,
+      "daily_pct": 1.79,
+      "mtd_pct": -1.88,
+      "ytd_pct": null,
       "closing_date": "2026-12-31"
     },
     {
       "name": "白銀 (USD/oz)",
-      "close": 42.540000915527344,
-      "daily_pct": 5.63,
-      "mtd_pct": -0.88,
-      "ytd_pct": -39.34,
+      "close": 42.44200134277344,
+      "daily_pct": 5.38,
+      "mtd_pct": -1.11,
+      "ytd_pct": null,
       "closing_date": "2026-12-31"
     },
     {
       "name": "WTI 原油 (USD/bbl)",
-      "close": 80.63999938964844,
-      "daily_pct": 5.61,
-      "mtd_pct": -2.14,
-      "ytd_pct": 40.44,
+      "close": 80.87000274658203,
+      "daily_pct": 5.91,
+      "mtd_pct": -1.86,
+      "ytd_pct": null,
       "closing_date": "2026-12-31"
     },
     {
       "name": "布蘭特原油 (USD/bbl)",
-      "close": 90.26000213623047,
-      "daily_pct": 3.71,
-      "mtd_pct": -5.64,
-      "ytd_pct": 48.33,
+      "close": 90.33000183105469,
+      "daily_pct": 3.79,
+      "mtd_pct": -5.57,
+      "ytd_pct": null,
       "closing_date": "2026-12-31"
     },
     {
@@ -385,8 +385,8 @@
     "yield_curve_10y2y": 0.22,
     "yield_curve_10y2y_bps": 22,
     "curve_shape": "正斜率",
-    "dxy": 107.4469985961914,
-    "dxy_daily_pct": 0.42,
+    "dxy": 107.44000244140625,
+    "dxy_daily_pct": 0.41,
     "closing_date": "2026-12-31"
   },
   "fedwatch": [
