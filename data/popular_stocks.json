@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:55:12+08:00",
+  "generated_at": "2027-01-01T21:57:28+08:00",
   "source": "Yahoo trending + 主流 ETF 清單；price=finnhub, MTD/YTD=Yahoo",
   "stocks": [
     {
@@ -17,34 +17,6 @@
       "error": null
     },
     {
-      "symbol": "NVO",
-      "name_zh": "Novo Nordisk A/S",
-      "kind": "US",
-      "price": 39.7,
-      "change_pct": -0.33,
-      "mtd_pct": -3.5,
-      "ytd_pct": -21.97,
-      "market_date": "2026-12-31",
-      "per": 11.0922,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=NVO.US",
-      "error": null
-    },
-    {
-      "symbol": "ADBE",
-      "name_zh": "Adobe",
-      "kind": "US",
-      "price": 202.2,
-      "change_pct": 0.2,
-      "mtd_pct": -10.7,
-      "ytd_pct": -42.23,
-      "market_date": "2026-12-31",
-      "per": 10.7688,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=ADBE.US",
-      "error": null
-    },
-    {
       "symbol": "SLS",
       "name_zh": "SELLAS Life Sciences",
       "kind": "US",
@@ -59,31 +31,45 @@
       "error": null
     },
     {
-      "symbol": "NKE",
-      "name_zh": "Nike",
+      "symbol": "SPYI",
+      "name_zh": "NEOS S&P 500 High Income ETF",
       "kind": "US",
-      "price": 32.44,
-      "change_pct": -0.09,
-      "mtd_pct": -10.56,
-      "ytd_pct": -49.08,
-      "market_date": "2026-12-31",
-      "per": 16.9578,
-      "per_kind": "trailing",
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=NKE.US",
-      "error": null
-    },
-    {
-      "symbol": "TEST",
-      "name_zh": "YieldMax TSLA Performance & Dis",
-      "kind": "US",
-      "price": 37.8,
-      "change_pct": 0.4,
-      "mtd_pct": -6.6,
-      "ytd_pct": -28.49,
+      "price": 50.08,
+      "change_pct": -0.87,
+      "mtd_pct": -1.14,
+      "ytd_pct": -4.66,
       "market_date": "2026-12-31",
       "per": null,
       "per_kind": null,
-      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=TEST.US",
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=SPYI.US",
+      "error": null
+    },
+    {
+      "symbol": "LUNR",
+      "name_zh": "Intuitive Machines",
+      "kind": "US",
+      "price": 8.94,
+      "change_pct": -2.51,
+      "mtd_pct": -18.43,
+      "ytd_pct": -44.92,
+      "market_date": "2026-12-31",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=LUNR.US",
+      "error": null
+    },
+    {
+      "symbol": "VXUS",
+      "name_zh": "Vanguard Total International St",
+      "kind": "US",
+      "price": 77.28,
+      "change_pct": -0.38,
+      "mtd_pct": -3.5,
+      "ytd_pct": 2.44,
+      "market_date": "2026-12-31",
+      "per": null,
+      "per_kind": null,
+      "source_url": "https://bopfund.moneydj.com/w/wj/iQuoteChart.djhtm?a=VXUS.US",
       "error": null
     },
     {
