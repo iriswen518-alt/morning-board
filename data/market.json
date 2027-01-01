@@ -1,5 +1,5 @@
 {
-  "closing_date": "2026-12-31",
+  "closing_date": "2027-01-01",
   "indices": [
     {
       "name": "S&P 500",
@@ -139,11 +139,11 @@
     {
       "name": "Nifty 50",
       "name_zh": null,
-      "close": 25309.900390625,
-      "daily_pct": 0.92,
+      "close": 25275.5,
+      "daily_pct": -0.14,
       "mtd_pct": -3.21,
       "ytd_pct": null,
-      "closing_date": "2026-12-31"
+      "closing_date": "2027-01-01"
     },
     {
       "name": "S&P/ASX 200",
@@ -167,34 +167,34 @@
     {
       "name": "US 2-Year",
       "yield_pct": 4.98,
-      "daily_bps": -0.3,
+      "daily_bps": 15.0,
       "mtd_bps": 24.0,
       "ytd_bps": null,
-      "closing_date": "2027-01-01"
+      "closing_date": "2026-12-31"
     },
     {
       "name": "Germany 10-Year",
-      "yield_pct": 3.29,
-      "daily_bps": -0.5,
+      "yield_pct": 3.34,
+      "daily_bps": 2.86,
       "mtd_bps": 2.9,
       "ytd_bps": 39.0,
-      "closing_date": "2027-01-01"
+      "closing_date": "2026-12-29"
     },
     {
       "name": "Japan 10-Year",
-      "yield_pct": 2.78,
-      "daily_bps": 0.0,
+      "yield_pct": 2.77,
+      "daily_bps": -0.9,
       "mtd_bps": 5.5,
       "ytd_bps": 69.9,
-      "closing_date": "2027-01-01"
+      "closing_date": "2026-12-25"
     },
     {
       "name": "UK 10-Year",
-      "yield_pct": 5.14,
-      "daily_bps": 6.6,
+      "yield_pct": 5.04,
+      "daily_bps": 6.88,
       "mtd_bps": -12.84,
       "ytd_bps": null,
-      "closing_date": "2027-01-01"
+      "closing_date": "2026-12-17"
     },
     {
       "name": "TW 10-Year",
@@ -298,11 +298,11 @@
     },
     {
       "name": "比特幣 (USD)",
-      "close": 49938.203125,
-      "daily_pct": 3.97,
-      "mtd_pct": -16.12,
+      "close": 49323.1875,
+      "daily_pct": -1.23,
+      "mtd_pct": -17.15,
       "ytd_pct": null,
-      "closing_date": "2026-12-30"
+      "closing_date": "2026-12-31"
     }
   ],
   "bond_etfs": [
@@ -400,5 +400,5 @@
       "is_reference": true
     }
   ],
-  "summary": "12/31 Nifty 50 +0.92%、12/31 Shanghai 上證 +0.76%、12/31 OTC 櫃買加權 +0.75% 領漲；12/31 PHLX Semiconductor -1.60%、12/30 KOSPI -1.16% 走弱。"
+  "summary": "12/31 Shanghai 上證 +0.76%、12/31 OTC 櫃買加權 +0.75%、12/30 Nikkei 225 +0.50% 領漲；12/31 PHLX Semiconductor -1.60%、12/30 KOSPI -1.16% 走弱。"
 }
