@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:16:49+08:00",
+  "generated_at": "2027-01-01T16:50:30+08:00",
   "source": "manual curation (targets.json)",
   "version": 3,
   "updated": "2027-01-01",
@@ -179,16 +179,19 @@
       "ytd": "+strong (S&P 500 YTD +7.1%)",
       "stats": [
         {
-          "k": "S&P 500 YTD",
-          "v": "+7.10%",
-          "sub": "MTD -0.18%・今日 -0.84%・截至 12/30",
-          "url": "https://finance.yahoo.com/quote/%5EGSPC"
+          "k": "S&P 500 1d%",
+          "v": "-0.84%",
+          "sub": "美股標普500指數單日回檔0.84%收7,331.44點，承壓於偏鷹貨幣政策。"
         },
         {
-          "k": "Nasdaq Composite YTD",
-          "v": "+6.40%",
-          "sub": "MTD +1.02%・今日 -0.83%・截至 12/30",
-          "url": "https://finance.yahoo.com/quote/%5EIXIC"
+          "k": "Nasdaq Composite 1d%",
+          "v": "-0.83%",
+          "sub": "那斯達克指數下挫0.83%收24,729.82點，科技股面臨強勢美元與利率壓抑。"
+        },
+        {
+          "k": "聯準會12月紀要",
+          "v": "偏鷹立場壓抑",
+          "sub": "聯準會會議紀要顯示偏鷹態度，加重科技股與高估值資產的修正壓力。"
         }
       ],
       "market_status": [
@@ -392,8 +395,8 @@
       "stats": [
         {
           "k": "Euro Stoxx 50 YTD",
-          "v": "+8.89%",
-          "sub": "MTD +3.60%・今日 -0.17%・截至 12/31",
+          "v": "+8.71%",
+          "sub": "MTD +3.43%・今日 -0.17%・截至 12/31",
           "url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
         },
         {
@@ -556,8 +559,8 @@
       "stats": [
         {
           "k": "Shanghai 上證 YTD",
-          "v": "-9.71%",
-          "sub": "MTD -2.47%・今日 +0.76%・截至 12/31",
+          "v": "-9.02%",
+          "sub": "MTD -1.73%・今日 +0.76%・截至 12/31",
           "url": "https://finance.yahoo.com/quote/000001.SS"
         }
       ],
